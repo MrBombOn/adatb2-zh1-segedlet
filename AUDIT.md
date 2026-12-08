@@ -1,0 +1,23 @@
+# Forráslefedettség és ellenőrzés
+
+[Vissza](README.md) · [Szabályok](SZABALYOK.md) · [Gyakorlás](GYAKORLAS.md)
+
+## Leltár
+
+- A Moodle-export 15 belső ZIP-et tartalmaz. Ezekből 12 órai gyakorlati csomag, három próba-ZH export. A két ZH3-próba négy kibontott fájlja páronként azonos SHA-256 lenyomatú.
+- Kicsomagolás után 24 PDF, 90 SQL vagy PL/SQL szkript és kliensfájl, négy sémaábra és egy félév végi szöveges tájékoztató szerepelt. A 24 PDF között 14 előadás, egy tárgykövetelmény, egy ZH-szabályzat és nyolc feladatlap van. A feladatlapokból hét különböző. Az init és tesztállományokhoz tartozó objektum- és futtatási sorrendet a gyakorlási útvonal követi.
+- A hivatalos tárgykövetelmény képként tárolt oldalait megjelenítve ellenőriztem. A kurzus saját ZH-szabályzata és félév végi tájékoztatója, valamint az oktatói levelezés adta a szabályok és az időpontok ellenőrzési alapját. Ezek teljes tartalma és a Moodle fájljai a saját kurzuskörnyezetben érhetők el.
+- A korábbi repóban szereplő ZH1 mintákat összevetettem az eredeti ZH1 és mindkét pótlás feladatlapjával. A korábbi struktúra és Git-történet visszakereshető az archivált ágon. [Korábbi változat](https://github.com/MrBombOn/adatb2-zh1-segedlet/tree/archive/zh1-2026-12-08)
+
+## Előadások, gyakorlatok és ZH-típusok
+
+- **00–04. előadás.** Környezet, relációs modell, séma, SQL, DDL, DML, jogok, tábla, nézet, index, partíció. Az első gyakorlatoktól a nézetes gyakorlatig, valamint a ZH1 három változatához. [Környezet](KORNYEZET.md) · [SQL](SQL.md)
+- **05–07. előadás.** Programok, paraméterek, output, csomag, elágazás, ciklus, kurzor, objektum, gyűjtemény, LOB. A függvényes, eljárásos, kurzoros és típusos gyakorlatokhoz, valamint a ZH2 három változatához. [PL/SQL](PLSQL.md)
+- **08–10. előadás.** Zárolás, deadlock, tranzakció, szekvencia, trigger, kivételek, napló, job. A zárolásos, triggeres és jobos gyakorlatokhoz, valamint a ZH3-próbához. [Haladó](HALADO.md)
+- **11–13. előadás.** Speciális nézetek, ideiglenes és külső táblák, dinamikus SQL, XML és NoSQL. A dinamikus SQL a ZH3-próbában is szerepel. A függőségek, referencia és értékátadás, kollekció és XML/CLOB a decemberi kiegészítő gyakorlatokban is felbukkannak. [PL/SQL](PLSQL.md) · [Haladó](HALADO.md)
+
+## Ellenőrzési határ
+
+Az ellenőrzés 54 belső linkre és horgonypontjaikra, a Markdown kódblokkok lezárására és a közzétett fájlok személyes adataira is kiterjedt. Hét SQLite-ellenőrzés lefedte az SQL közös részéből a pár nélküli sorokat, csoportszűrést, analitikus számítást, első hely kiválasztását és a módosítás visszavonását. Az Oracle-specifikus szintaxist az Oracle 11g Release 2 referenciával vetettem össze. A szögletes helyőrzőkkel jelölt vázak behelyettesítést igényelnek. Oracle 11g futtatás és a tantárgyi PL/SQL Developer GUI teljes próbája ebben a környezetben nem állt rendelkezésre. A teljes anyagban a futási eredmények, előfeltételek és határesetek ezért helyi gyakorlósémában ellenőrizendők. Az összpót konkrét feladatai, aktuális terme, egyéni online státusza és az előre AI-val megírt jegyzet vizsga alatti engedélye nem volt igazolható.
+
+[Oracle SQL referencia](https://docs.oracle.com/cd/E11882_01/server.112/e41084/toc.htm) · [Oracle PL/SQL referencia](https://docs.oracle.com/cd/E11882_01/appdev.112/e25519/toc.htm)
