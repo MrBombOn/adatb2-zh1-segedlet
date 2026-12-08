@@ -1,5 +1,7 @@
 # Táblák és megszorítások
 
+[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/kulcs.md)
+
 [Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
 
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)

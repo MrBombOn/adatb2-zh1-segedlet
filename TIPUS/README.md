@@ -1,5 +1,7 @@
 # Objektum és gyűjtemény
 
+[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/kereso.md)
+
 [Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
 
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)

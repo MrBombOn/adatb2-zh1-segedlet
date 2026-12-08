@@ -1,5 +1,7 @@
 # Trigger, zárolás, dinamikus SQL és job
 
+[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/modositas.md)
+
 [Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
 
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)

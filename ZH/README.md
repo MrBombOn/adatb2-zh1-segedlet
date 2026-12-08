@@ -1,5 +1,7 @@
 # Korábbi feladatsorok
 
+[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/README.md)
+
 [Kezdőlap](../README.md) · [90 perces vegyes próba](../GYAKORLAS.md)
 
 - [ZH1 · alap SQL](zh1.md) — 1–8. feladat

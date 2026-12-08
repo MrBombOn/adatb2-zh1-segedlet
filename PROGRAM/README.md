@@ -1,5 +1,7 @@
 # Függvény, eljárás, kurzor és csomag
 
+[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/kurzor.md)
+
 [Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
 
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)

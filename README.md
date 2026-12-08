@@ -1,5 +1,7 @@
 # Adatbázisok 2 · Oracle 11g összpót
 
+**Teljes, másolható Oracle-példát keresel?** [Példatár futtatási sorrenddel](PELDATAR/README.md) · [Elsődleges és idegen kulcs összekötése](PELDATAR/kulcs.md) · [ALTER TABLE változatok](PELDATAR/alter.md) · [Dinamikus keresés](PELDATAR/kereso.md).
+
 ## Melyik mappát nyisd meg először?
 
 1. **[Több ZH-ban visszatérő feladatok](01-visszatero/README.md)** – séma, megszorítás, lekérdezés, objektum és PL/SQL csomag. Innen indulj, ha a legtöbbször gyakorolt alapokat keresed.
@@ -11,7 +13,7 @@
 
 **Gyors ugrás:** [Mit írhatok a helyőrzőbe?](BEHELYETTESITES.md) · [A ZH3 öt feladatának levezetése](ZH/zh3-levezetes.md) · [Minden előadás és gyakorlati csomag](TANANYAG.md)
 
-**ZH közben az oktató engedélye alapján ezt a publikus repót olvashatod.** Segédforrásként csak ezt használd. AI használata, a repó módosítása és teljes kódblokkok másolása tilos. A feladat saját megoldását a kijelölt ZH-mappában írd.
+A böngésző és a segédanyagok használatáról az aktuális [alkalmi szabályokat](SZABALYOK.md) olvasd el.
 
 ## Mit kér a feladat?
 

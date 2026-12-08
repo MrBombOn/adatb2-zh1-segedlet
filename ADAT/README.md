@@ -1,5 +1,7 @@
 # Beszúrás, másolat és módosítás
 
+[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/archiv.md)
+
 [Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
 
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)

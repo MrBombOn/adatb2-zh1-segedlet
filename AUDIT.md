@@ -20,7 +20,7 @@
 
 ## Ellenőrzési határ
 
-Az ellenőrzés 1811 belső linkre és horgonypontjaikra, a Markdown kódblokkok lezárására és a közzétett fájlok személyes adataira is kiterjedt. A hét feladatlaphoz 39 sorszámozott rávezetés készült. A kiemelt kódrészletek szintaktikai minták, az adott feladat adatait és döntéseit a hallgató adja meg. Hét korábbi SQLite-ellenőrzés lefedte az SQL közös részéből a pár nélküli sorokat, csoportszűrést, analitikus számítást, első hely kiválasztását és a módosítás visszavonását. Az Oracle-specifikus szintaxist az Oracle 11g Release 2 referenciával vetettem össze. A csúcsos zárójeles helyőrzőkkel jelölt vázak behelyettesítést igényelnek. Oracle 11g futtatás és a tantárgyi PL/SQL Developer GUI teljes próbája ebben a környezetben nem állt rendelkezésre. A teljes anyagban a futási eredmények, előfeltételek és határesetek ezért helyi gyakorlósémában ellenőrizendők. Az összpót konkrét feladatai, aktuális terme nem volt igazolható.
+A korábbi kiadás ellenőrzése 1811 belső linkre és horgonypontjaikra, a Markdown kódblokkok lezárására és a közzétett fájlok személyes adataira is kiterjedt. A hét feladatlaphoz 39 sorszámozott rávezetés készült. A kiemelt kódrészletek szintaktikai minták, az adott feladat adatait és döntéseit a hallgató adja meg. Hét korábbi SQLite-ellenőrzés lefedte az SQL közös részéből a pár nélküli sorokat, csoportszűrést, analitikus számítást, első hely kiválasztását és a módosítás visszavonását. Az Oracle-specifikus szintaxist az Oracle 11g Release 2 referenciával vetettem össze. A csúcsos zárójeles helyőrzőkkel jelölt vázak behelyettesítést igényelnek. Oracle 11g futtatás és a tantárgyi PL/SQL Developer GUI teljes próbája ebben a környezetben nem állt rendelkezésre. A teljes anyagban a futási eredmények, előfeltételek és határesetek ezért helyi gyakorlósémában ellenőrizendők. A korábbi kiadás ellenőrzésekor az összpót lapja még nem állt rendelkezésre.
 
 [Oracle SQL referencia](https://docs.oracle.com/cd/E11882_01/server.112/e41084/toc.htm) · [Oracle PL/SQL referencia](https://docs.oracle.com/cd/E11882_01/appdev.112/e25519/toc.htm)
 
@@ -29,3 +29,7 @@ A mappás kiadás ellenőrzése során minden Markdown-oldal elérhető volt a k
 ## Alkalmazás gyakorlás közben
 
 Előfordulás ellenőrzésekor előbb azonosítsd az eredeti feladatsort és feladatszámot. Utána különítsd el az eredeti követelményt a hozzá adott gyakorlóváltozattól. A szintaxis statikus ellenőrzését és a valódi Oracle-futtatást külön eredményként kezeld.
+
+## Két további feladatlap
+
+Az öt és a nyolc feladategység témáit, két adatbetöltő fájlt, az inicializálót és a kapcsolati ábrát az [önálló példatár](PELDATAR/README.md) összeállításához vetettük össze. A két anyag közös témája a generált kulcs, a zárolt módosítás és az opcionális keresés. A különbségekhez külön példa tartozik, többek között auditmezőkhöz, tartós hibanaplóhoz, ütemezéshez, analitikus nézethez, archívumhoz és kurzoros listához. Oracle 11g fordítás és futtatás a példatárhoz sem volt elérhető.
