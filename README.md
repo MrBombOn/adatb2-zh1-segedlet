@@ -1,6 +1,6 @@
 # Adatbázisok 2 · Oracle 11g összpót
 
-**Felkészülési segédlet.** Az előre, AI-val készített jegyzet ZH alatti használatához kérj kifejezett oktatói jóváhagyást. Addig ezt az anyagot otthoni tanuláshoz használd. A teljes kódblokkok másolásának tilalma jóváhagyott forrásra is vonatkozik.
+**ZH közben az oktató engedélye alapján ezt a publikus repót olvashatod.** Segédforrásként csak ezt használd. AI használata, a repó módosítása és teljes kódblokkok másolása tilos. A feladat saját megoldását a kijelölt ZH-mappában írd. A feladatmondatokhoz az alábbi lista 2. pontja vezet.
 
 ## Innen indulj
 

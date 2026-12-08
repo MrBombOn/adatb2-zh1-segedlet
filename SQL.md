@@ -8,20 +8,7 @@
 2. Előbb a szülőt hozd létre. A PK egyedi és kötelező. Az FK létező szülőre mutat, a `NOT NULL` teszi kötelezővé a megadását. A `CHECK (<oszlop> > 0)` önmagában átengedi a NULL-t.
 3. Ha a feladat kéri, a megszorításokat utólag és beszédes névvel add hozzá. 11g-ben az azonosítók jellemző határa 30 bájt.
 
-~~~sql
-CREATE TABLE <tabla> (
-  <id> NUMBER,
-  <nev> VARCHAR2(100 CHAR),
-  <szulo_id> NUMBER,
-  <ertek> NUMBER(6,3)
-);
-ALTER TABLE <tabla> ADD CONSTRAINT <pk> PRIMARY KEY (<id>);
-ALTER TABLE <tabla> MODIFY (<nev> CONSTRAINT <nn> NOT NULL);
-ALTER TABLE <tabla> ADD CONSTRAINT <uq> UNIQUE (<nev>);
-ALTER TABLE <tabla> ADD CONSTRAINT <fk> FOREIGN KEY (<szulo_id>)
-  REFERENCES <szulo>(<szulo_pk>);
-ALTER TABLE <tabla> ADD CONSTRAINT <ck> CHECK (<ertek> > 0);
-~~~
+Az utólagos szabály alakja `ALTER TABLE <tábla> ADD CONSTRAINT <név> <szabály>`. A szabály helyére például `PRIMARY KEY (<kulcs>)`, `UNIQUE (<oszlop>)`, `CHECK (<feltétel>)` vagy `FOREIGN KEY (<fk>) REFERENCES <szülő>(<pk>)` kerül. Kötelező mezőhöz a `MODIFY (<oszlop> CONSTRAINT <név> NOT NULL)` változatot használd.
 
 **Séma.** Admin kapcsolatban `CREATE USER <uj_user> IDENTIFIED BY <jelszo> DEFAULT TABLESPACE <tabla_ter> QUOTA <meret> ON <tabla_ter>`, majd `GRANT CREATE SESSION, CREATE TABLE TO <uj_user>`. Külön add a kért `CREATE VIEW`, `CREATE TYPE`, `CREATE PROCEDURE`, `CREATE TRIGGER`, `CREATE SEQUENCE` vagy `CREATE JOB` jogot. Idegen séma táblájához objektumjog, például `GRANT SELECT ON <objektum> TO <user>`. Definer rights tárolt program fordításához közvetlen objektumjog kellhet. A synonym névfeloldást ad, az elérés jogát külön kell biztosítani. A `WITH GRANT OPTION` objektumjog továbbadására, a `WITH ADMIN OPTION` rendszerszintű jog vagy szerep továbbadására szolgál.
 
@@ -35,19 +22,7 @@ Egy táblához kezdd egy `SELECT <oszlop> FROM <tabla>` lekérdezéssel. A `WHER
 
 **Kapcsolás és összesítés.** Kapcsolj először a kulcson, nézd meg a sorszámot. Majd csoportosíts egy szülőnként. A pár nélküli szülőt a `LEFT JOIN` tartja meg. A jobb oldal feltételét tedd az `ON`-ba, ha a szülőnek akkor is meg kell maradnia, amikor a feltételhez nincs megfelelő gyerek.
 
-~~~sql
-SELECT a.<pk>, a.<nev>,
-       COUNT(b.<pk>) AS darab,
-       SUM(CASE WHEN b.<ertek> > <kuszob> THEN 1 ELSE 0 END) AS megfelel,
-       LISTAGG(b.<cimke>, '<elvalaszto>')
-         WITHIN GROUP (ORDER BY b.<cimke>, b.<pk>) AS lista
-FROM <szulo> a
-LEFT JOIN <gyerek> b ON b.<fk> = a.<pk>
-WHERE <szulore_vonatkozo_feltetel>
-GROUP BY a.<pk>, a.<nev>
-HAVING COUNT(b.<pk>) >= <minimum>
-ORDER BY darab DESC, a.<pk>;
-~~~
+Darabszámhoz `COUNT(<gyerek_pk>)`, feltételes pontozáshoz `SUM(CASE WHEN <feltétel> THEN 1 ELSE 0 END)`. Rendezett felsorolás alakja `LISTAGG(<szöveg>, '<elválasztó>') WITHIN GROUP (ORDER BY <rendezés>)`. A csoport kulcsát és a szűrés szintjét a feladatból állapítsd meg.
 
 `COUNT(*)` a pár nélküli szülő üres kapcsolt sorát is számolná. Több egy-a-többhöz kapcsolatnál a JOIN felszorozhatja a sorokat. Ilyenkor táblaáganként aggregálj kapcsolás előtt. 11gR2 `LISTAGG` szöveghatáránál ORA-01489 jöhet.
 
@@ -65,13 +40,7 @@ ORDER BY darab DESC, a.<pk>;
 - **Üres szerkezet.** `CREATE TABLE <cel> AS SELECT <oszlopok> FROM <forras> WHERE 1 = 0`. A CTAS nem viszi át automatikusan a PK/FK/UNIQUE/CHECK megszorításokat és indexeket. A szükséges elemeket külön hozd létre.
 - **Új sor, ha hiányzik.** Az egyezés kulcson történjen, a forrás kulcsa legyen egyedi. Ismételd meg a futtatást és ellenőrizd, hogy a darabszám változatlan.
 
-~~~sql
-MERGE INTO <cel> c
-USING <forras> f
-ON (c.<kulcs> = f.<kulcs>)
-WHEN NOT MATCHED THEN
-  INSERT (<kulcs>, <ertek>) VALUES (f.<kulcs>, f.<ertek>);
-~~~
+Az összehasonlításhoz `ON (c.<kulcs> = f.<kulcs>)`, a hiányzó sor ágához `WHEN NOT MATCHED THEN INSERT (<oszlopok>) VALUES (<forrásértékek>)` tartozik.
 
 - **Szétválogatás.** `INSERT FIRST WHEN <feltetel> THEN INTO <cel1> (...) VALUES (...) ELSE INTO <cel2> (...) VALUES (...) SELECT ... FROM <forras>`. `FIRST` az első illeszkedő ágat használja. `ALL` minden illeszkedő ágba beszúr. A SELECT-ben nevezd el az ágakban használt kifejezéseket. NULL és határnap legyen a tesztben.
 - **Százalékos frissítés.** Növelésnél `SET <ertek> = <ertek> * (1 + <szazalek>/100)`. `WHERE EXISTS (SELECT 1 FROM <gyerek> g WHERE g.<fk> = a.<pk>)` a kapcsolattal rendelkező sorokat választja. Összeg szerinti frissítéshez előbb képezz egy forrást `GROUP BY <fk> HAVING SUM(...) >= ...` használatával. Ebből lehet illeszkedő ágú `MERGE`-et vagy korrelált `UPDATE`-et készíteni. Teszteld az egyenlő határt és a pár nélküli sort.

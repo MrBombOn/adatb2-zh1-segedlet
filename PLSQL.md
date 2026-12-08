@@ -10,19 +10,7 @@ Az SQL azt írja le, milyen adat kell. A PL/SQL-ben változó, elágazás, ciklu
 2. A `SELECT ... INTO ...` pontosan egy sort vár. Üresnél `NO_DATA_FOUND`, több sornál `TOO_MANY_ROWS`. Egy egyszerű `COUNT(*)` eredménye egy sor akkor is, ha a szűrés üres. NULL eredményű `SUM` esetén vizsgáld meg, hogy kell-e 0-ra cserélni.
 3. A függvény minden normál és kezelt útján legyen visszatérési érték. Eljárásnál minden normál ág állítsa be a kért OUT értékeket. A feladat szerinti kódot, szöveget vagy kivételt add. Határtesztként legyen nulla, egy, több és küszöbértékkel egyenlő eset.
 
-~~~sql
-CREATE OR REPLACE FUNCTION <fnev>(p_id IN <tabla>.<kulcs>%TYPE)
-  RETURN NUMBER IS
-  v_ertek NUMBER;
-BEGIN
-  SELECT t.<ertek> INTO v_ertek FROM <tabla> t WHERE t.<kulcs> = p_id;
-  RETURN v_ertek;
-EXCEPTION
-  WHEN NO_DATA_FOUND THEN RETURN <hiany_kod>;
-  WHEN TOO_MANY_ROWS THEN RETURN <tobb_kod>;
-END;
-/
-~~~
+A függvény fejléce `FUNCTION <név>(p_id IN <típus>) RETURN NUMBER`. Egy érték kiolvasása `SELECT <oszlop> INTO <változó> FROM <tábla> WHERE <feltétel>`. A hibakezelő ág alakja `WHEN <kivétel> THEN RETURN <eredmény>;`.
 
 Eljárásfej váz: `CREATE OR REPLACE PROCEDURE <pnev>(p_id IN NUMBER, p_uzenet OUT VARCHAR2) IS`. A tesztblokkban deklarálj elég hosszú `VARCHAR2` változót, add át az OUT helyén, és külön írd ki. Hívható pozíció szerint vagy névvel, például `p_id => v_id`. A `NOCOPY` csak fordítói kérés, kivételnél a paraméter módosulhat.
 
@@ -32,22 +20,7 @@ A kurzor eredménysorokat ad egymás után. A `CURSOR c(p_id NUMBER) IS SELECT .
 
 **Csomag sorrendje.** Előbb `CREATE OR REPLACE PACKAGE` fejléc, utána `PACKAGE BODY` törzs. A fejlécben szereplő programelemek a hívók számára elérhetők. A törzsben deklarált változó privát. A törzs utolsó, opcionális `BEGIN` blokkja a csomag első használatakor munkamenetenként inicializál. A fejléc és törzs aláírása egyezzen.
 
-~~~sql
-CREATE OR REPLACE PACKAGE <csomag> AS
-  FUNCTION <fnev>(p_ertek IN NUMBER) RETURN NUMBER;
-END <csomag>;
-/
-CREATE OR REPLACE PACKAGE BODY <csomag> AS
-  g_alap NUMBER;
-  FUNCTION <fnev>(p_ertek IN NUMBER) RETURN NUMBER IS
-  BEGIN
-    RETURN NVL(p_ertek, g_alap);
-  END <fnev>;
-BEGIN
-  g_alap := <kezdoertek>;
-END <csomag>;
-/
-~~~
+A nyilvános fejléc kezdete `CREATE OR REPLACE PACKAGE <név> AS`. A törzs kezdete `CREATE OR REPLACE PACKAGE BODY <név> AS`. A privát állapot deklarációja a törzsben, az induló értékadás a törzs záró inicializáló részében legyen.
 
 Gyakorláskor külön fordítsd a két egységet. Ellenőrizd a `USER_ERRORS` nézetet. Kívülről a hívás `<csomag>.<fnev>(...)`. Adatmódosító eljárást teszthez névtelen blokkban hívj, és a tranzakciót tudatosan zárd.
 
@@ -55,25 +28,7 @@ Gyakorláskor külön fordítsd a két egységet. Ellenőrizd a `USER_ERRORS` n�
 
 **Sorrend.** Objektumfejléc → type body a saját konstruktorhoz → séma szintű lista → függvény → teszt. Attribútumhoz SQL-típus kell. Az Oracle alapértelmezett konstruktora minden attribútumot vár. Saját konstruktorral kevesebb paraméterből állíthatsz elő egy példányt. A `RETURN SELF AS RESULT` záradék a deklarációba és a body-ba is kell. A törzsben `RETURN;` adja vissza a létrehozott objektumot.
 
-~~~sql
-CREATE OR REPLACE TYPE <tipus> AS OBJECT (
-  cimke VARCHAR2(80),
-  ertek NUMBER,
-  CONSTRUCTOR FUNCTION <tipus>(p_cimke VARCHAR2) RETURN SELF AS RESULT
-);
-/
-CREATE OR REPLACE TYPE BODY <tipus> AS
-  CONSTRUCTOR FUNCTION <tipus>(p_cimke VARCHAR2) RETURN SELF AS RESULT IS
-  BEGIN
-    SELF.cimke := p_cimke;
-    SELF.ertek := <alapertek>;
-    RETURN;
-  END;
-END;
-/
-CREATE OR REPLACE TYPE <lista> AS TABLE OF <tipus>;
-/
-~~~
+Attribútum deklarációja `<név> VARCHAR2(<hossz>)`. Saját konstruktor fejléce `CONSTRUCTOR FUNCTION <típus>(p_adat VARCHAR2) RETURN SELF AS RESULT`. Attribútum beállítása `SELF.<attribútum> := <érték>;`. A lista elemének típusa az `AS TABLE OF <elemtípus>` részbe kerül.
 
 Nullaparaméteres konstruktor esetén a fejléc és a törzs ne tartalmazzon formális paraméterlistát. A példány hívása `<tipus>()`. Üres, bejárható nested table `v_lista <lista> := <lista>();`. Elemenként `v_lista.EXTEND;` után `v_lista(v_lista.LAST) := <tipus>(...);`. Tömegesen `SELECT <tipus>(...) BULK COLLECT INTO v_lista FROM ...`. A nulla forrássor üres kollekciót ad. Ha a feladat hiányzó szülőnél egy jelzőobjektumot kér, a szülő létét külön ellenőrizd, mert a létező, de gyerek nélküli szülő és a hiányzó szülő két külön eset.
 

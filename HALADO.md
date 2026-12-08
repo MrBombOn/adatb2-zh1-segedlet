@@ -6,19 +6,7 @@
 
 **Automatikus kulcs.** 11g-ben hozz létre szekvenciát, majd `BEFORE INSERT ... FOR EACH ROW` triggert. Ha a kézi azonosító megengedett, csak hiányzó `:NEW` kulcsnál kérj `NEXTVAL`-t. Az első `NEXTVAL` a `START WITH` értéket adja, ezért ellenőrzésképp se fogyaszd el a kezdőértéket a betöltés előtt. A `CURRVAL` csak az adott munkamenet első `NEXTVAL` hívása után érhető el. A rollback nem adja vissza a sorszámot. Szükség szerint külön szekvencia kell táblánként.
 
-~~~sql
-CREATE SEQUENCE <seq> START WITH <kezdet> INCREMENT BY 1;
-
-CREATE OR REPLACE TRIGGER <trigger_nev>
-  BEFORE INSERT ON <tabla>
-  FOR EACH ROW
-BEGIN
-  IF :NEW.<id> IS NULL THEN
-    :NEW.<id> := <seq>.NEXTVAL;
-  END IF;
-END;
-/
-~~~
+A szekvencia kezdete `START WITH <kezdet>`, lépésköze `INCREMENT BY <lépés>`. A sortrigger eseménye `BEFORE INSERT ON <tábla> FOR EACH ROW`. Az új sor kulcsmezője `:NEW.<azonosító>`, a soron következő érték `<szekvencia>.NEXTVAL`.
 
 **Naplózás és esemény.** Sortriggerben `:OLD` és `:NEW` elérhető az esemény szerint. INSERT-nél az új, DELETE-nél a régi értéket használd. `INSERTING`, `UPDATING`, `DELETING` eseménypredikátumok. A trigger `WHEN` feltételében a korrelációs név kettőspont nélkül szerepel. Sortriggerből a módosuló tábla lekérdezése ORA-04091-et okozhat. Naplót külön táblában tárolj. Normál triggerben nincs COMMIT.
 
@@ -32,17 +20,7 @@ Statikus SQL-t válassz, ha fordításkor ismert a szerkezet és a feladat ezt m
 
 **Több sor ismert oszlopokkal.** Deklarálj `SYS_REFCURSOR` változót és a select-listához illeszkedő változókat. Egy személyre szabható műveletsorrend:
 
-~~~sql
-OPEN v_cur FOR
-  'SELECT <oszlop> FROM <tabla> WHERE <szurt_oszlop> = :p'
-  USING p_ertek;
-LOOP
-  FETCH v_cur INTO v_ertek;
-  EXIT WHEN v_cur%NOTFOUND;
-  DBMS_OUTPUT.PUT_LINE(v_ertek);
-END LOOP;
-CLOSE v_cur;
-~~~
+A megnyitás alakja `OPEN <kurzor> FOR <sql_szöveg> USING <értékek>;`. Egy sor olvasása `FETCH <kurzor> INTO <változók>;`. A kilépési feltételt közvetlenül a beolvasás után ellenőrizd.
 
 Kivételágban `IF v_cur%ISOPEN THEN CLOSE v_cur; END IF;`, majd a feladat szerinti hibajelzés vagy `RAISE;`. A FETCH utáni kilépés a feldolgozás előtt legyen. Dinamikus SQL-ben az értékbindok sorrendje a helyőrzők megjelenési sorrendjét követi. Kis, ismert alakú eredményhez használható még az `EXECUTE IMMEDIATE ... BULK COLLECT INTO ... USING ...`.
 
@@ -54,23 +32,7 @@ Kivételágban `IF v_cur%ISOPEN THEN CLOSE v_cur; END IF;`, majd a feladat szeri
 2. Legyen `CREATE JOB` jogosultság. Hozd létre letiltva, utána futtasd kézzel a saját sémában. Ha ütemezni is kell, a sikeres teszt után engedélyezd és ellenőrizd a következő tervezett futást.
 3. Nézd a `USER_SCHEDULER_JOBS` és `USER_SCHEDULER_JOB_RUN_DETAILS` nézetet. Kézi, aktuális kapcsolatban futtatott teszt és ütemezett háttérfutás kimenete és naplózása eltérhet. Ütemezett futásnál a hibát ne nyeld el, ha hibás job státuszt vársz.
 
-~~~sql
-BEGIN
-  DBMS_SCHEDULER.CREATE_JOB(
-    job_name        => '<job>',
-    job_type        => 'STORED_PROCEDURE',
-    job_action      => '<parameter_nelkuli_eljaras>',
-    start_date      => SYSTIMESTAMP,
-    repeat_interval => 'FREQ=DAILY;BYHOUR=6;BYMINUTE=0;BYSECOND=0',
-    enabled         => FALSE,
-    auto_drop       => FALSE);
-END;
-/
-BEGIN
-  DBMS_SCHEDULER.RUN_JOB(job_name => '<job>', use_current_session => TRUE);
-END;
-/
-~~~
+A létrehozó hívás `DBMS_SCHEDULER.CREATE_JOB(...)`. Eljárás futtatásához a `job_type` értéke `'STORED_PROCEDURE'`, a `job_action` a tárolt eljárás neve. Az ismétlést a `repeat_interval` határozza meg. Kézi indításnál a `RUN_JOB` hívás `use_current_session => TRUE` argumentuma a hívó munkamenetében futtat.
 
 A szükséges sorrendet és gyakoriságot a feladat adja meg. Teszt után `DBMS_SCHEDULER.ENABLE('<job>')` csak akkor kell, ha a rendszeres futás része a feladatnak. A futtató felhasználó és a job tulajdonosa jogosultságait is nézd meg.
 
