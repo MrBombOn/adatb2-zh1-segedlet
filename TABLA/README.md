@@ -6,6 +6,8 @@
 
 Rajzolj minden entitásnak saját táblát. Húzd alá, mi azonosít egy sort. A kapcsoló oszlop arra a sorra mutat, amelyhez az adat tartozik.
 
+[Feladatmondatok részletes levezetése és próbák](PELDAK.md)
+
 ## Ugrás a szükséges lépéshez
 
 - [Oszlopdefiníció](#lepes-1)

@@ -6,6 +6,8 @@
 
 Írd fel a program bemenetét, a kimenet típusát és a nulla találat esetét. A fordítás sikere után hívd is meg a programot.
 
+[Feladatmondatok részletes levezetése és próbák](PELDAK.md)
+
 ## Ugrás a szükséges lépéshez
 
 - [Egy sor és kivételek](#lepes-1)

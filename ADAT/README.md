@@ -6,6 +6,8 @@
 
 Azonosítsd a forrást, a cél táblát és az érintett sorok kulcsát. Írás előtt válaszd ki ugyanezeket a sorokat lekérdezéssel.
 
+[Feladatmondatok részletes levezetése és próbák](PELDAK.md)
+
 ## Ugrás a szükséges lépéshez
 
 - [Egyszerre több sor](#lepes-1)

@@ -23,7 +23,7 @@ A neve a típus nevével egyezik. A törzsben SELF.<attribútum> kapja az érté
 
 **Önellenőrzés.** Két bemenettel hozd létre az objektumot, majd külön ellenőrizd a harmadik mezőt.
 
-[Részletesen: Konstruktor](../TIPUS/README.md#lepes-1)
+[Részletesen: Konstruktor](../TIPUS/README.md#lepes-1) · [Értelmezési példa: „Csak két paramétert várjon”](../TIPUS/PELDAK.md#pelda-1)
 
 <a id="feladat-2"></a>
 
@@ -41,7 +41,7 @@ A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú ob
 
 **Önellenőrzés.** Ugyanahhoz a projekthez tartozó két külön részvételből két listaelem legyen. A díjak különbözhetnek.
 
-[Részletesen: Objektumok listája](../TIPUS/README.md#lepes-2)
+[Részletesen: Objektumok listája](../TIPUS/README.md#lepes-2) · [Értelmezési példa: „Listát adjon vissza” és „pontosan egy jelzőelem”](../TIPUS/PELDAK.md#pelda-2)
 
 <a id="feladat-3"></a>
 
@@ -60,7 +60,7 @@ Első sor a deklarációba, második a végrehajtható részbe kerül. Az r egy 
 
 **Önellenőrzés.** Próbáld létező, de résztvevő nélküli projekttel és hiányzó projekttel. Különböző konzolkimenetet vársz.
 
-[Részletesen: Kurzoros bejárás](../PROGRAM/README.md#lepes-3)
+[Részletesen: Kurzoros bejárás](../PROGRAM/README.md#lepes-3) · [Értelmezési példa: „A kurzor kezelését az Oracle végezze”](../PROGRAM/PELDAK.md#pelda-3)
 
 <a id="feladat-4"></a>
 
@@ -80,4 +80,4 @@ A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítá
 
 **Önellenőrzés.** Próbálj küszöb alatti és feletti díjat, illetve 0, 1 és több részvételt. Gondold végig, mikor ismétlődhet ugyanaz a projektnév.
 
-[Részletesen: Csomag és inicializálás](../PROGRAM/README.md#lepes-4)
+[Részletesen: Csomag és inicializálás](../PROGRAM/README.md#lepes-4) · [Értelmezési példa: „Privát”, „csomagszintű”, „inicializáláskor”](../PROGRAM/PELDAK.md#pelda-4)

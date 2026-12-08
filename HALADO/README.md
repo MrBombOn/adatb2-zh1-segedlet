@@ -6,6 +6,8 @@
 
 Előbb ellenőrizd a függőségeket és a futtató séma jogait. Az adatot módosító rész kipróbálható a job létrehozása előtt.
 
+[Feladatmondatok részletes levezetése és próbák](PELDAK.md)
+
 ## Ugrás a szükséges lépéshez
 
 - [Szekvencia és trigger](#lepes-1)

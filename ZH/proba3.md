@@ -25,7 +25,7 @@ Az első rész a szekvenciáé, a második a triggeré. A triggerben :NEW.<id> a
 
 **Önellenőrzés.** A szekvencia előzetes fogyasztása eltolja a kulcsokat. A tényleges első beszúrt rekordot és az idegen kulcsokat ellenőrizd.
 
-[Részletesen: Szekvencia és trigger](../HALADO/README.md#lepes-1)
+[Részletesen: Szekvencia és trigger](../HALADO/README.md#lepes-1) · [Értelmezési példa: „A betöltő szkript érintetlenül futtatható legyen”](../HALADO/PELDAK.md#pelda-1)
 
 <a id="feladat-2"></a>
 
@@ -44,7 +44,7 @@ A FOR UPDATE az érintett rekordot kiválasztó SELECT végére kerül. A külö
 
 **Önellenőrzés.** A deklarált név és a kiváltott numerikus kód párját hasonlítsd össze. Két külön ok ne kapja meg véletlenül ugyanazt a kódot.
 
-[Részletesen: Zárolás és hiba](../HALADO/README.md#lepes-2)
+[Részletesen: Zárolás és hiba](../HALADO/README.md#lepes-2) · [Értelmezési példa: „Más tranzakció ne módosíthassa” és „dobd tovább”](../HALADO/PELDAK.md#pelda-2)
 
 <a id="feladat-3"></a>
 
@@ -63,7 +63,7 @@ A FOR UPDATE az érintett rekordot kiválasztó SELECT végére kerül. A külö
 
 **Önellenőrzés.** Két külön kapcsolatból ugyanazt a sort próbáld módosítani. Sikertelen validáláskor nézd meg a tárolt értéket és a hívóhoz jutó hibakódot.
 
-[Részletesen: Zárolás és hiba](../HALADO/README.md#lepes-2)
+[Részletesen: Zárolás és hiba](../HALADO/README.md#lepes-2) · [Értelmezési példa: „Más tranzakció ne módosíthassa” és „dobd tovább”](../HALADO/PELDAK.md#pelda-2)
 
 <a id="feladat-4"></a>
 
@@ -82,7 +82,7 @@ A szövegben :1, :2 jelölheti az értékek helyét. A USING sorrendje egyezzen 
 
 **Önellenőrzés.** Próbálj aposztrófot tartalmazó értéket és nulla találatot. Ha a megnyitás után hiba keletkezik, a kurzort akkor is zárd.
 
-[Részletesen: Bind és több eredménysor](../HALADO/README.md#lepes-3)
+[Részletesen: Bind és több eredménysor](../HALADO/README.md#lepes-3) · [Értelmezési példa: „Paraméterezve, futás közben”](../HALADO/PELDAK.md#pelda-3)
 
 <a id="feladat-5"></a>
 
@@ -101,4 +101,4 @@ A job_name a job neve, job_action a futtatandó művelet. Tárolt eljárásnál 
 
 **Önellenőrzés.** Legyen lejárt és jövőbeli határidő, valamint más státuszú sor. Jegyezd fel, mely kulcsok változhatnak. A job hibaágát és a futás eredményét is vizsgáld.
 
-[Részletesen: Ütemező](../HALADO/README.md#lepes-4)
+[Részletesen: Ütemező](../HALADO/README.md#lepes-4) · [Értelmezési példa: „Ütemezve” és „kézzel is indítható”](../HALADO/PELDAK.md#pelda-4)

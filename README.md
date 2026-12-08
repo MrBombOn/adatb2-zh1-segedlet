@@ -4,6 +4,8 @@
 
 ## Mit kér a feladat?
 
+**Először a mondatot szeretnéd megérteni?** [Keresés a feladat szavai alapján](FELISMERES.md#keresés-a-feladat-szavai-alapján). Válassz egy mondatot, olvasd el a hozzá tartozó kódrészletet, és számold ki a példa várt eredményét.
+
 - **[Séma és belépés](SEMA/README.md)** · [Felhasználó létrehozása](SEMA/README.md#lepes-1) · [Táblatér és tárhely](SEMA/README.md#lepes-2) · [Belépési és objektumjog](SEMA/README.md#lepes-3) · [Kapcsolatváltás és próba](SEMA/README.md#lepes-4) · [Ismételhető előkészítés](SEMA/README.md#lepes-5)
 - **[Táblák és megszorítások](TABLA/README.md)** · [Oszlopdefiníció](TABLA/README.md#lepes-1) · [Kulcs vagy ellenőrzés](TABLA/README.md#lepes-2) · [Kötelező érték](TABLA/README.md#lepes-3)
 - **[Beszúrás, másolat és módosítás](ADAT/README.md)** · [Egyszerre több sor](ADAT/README.md#lepes-1) · [Üres másolat és egyeztetés](ADAT/README.md#lepes-2) · [Csak hiányzó kulcs](ADAT/README.md#lepes-3) · [Dátum alapján szétválogatás](ADAT/README.md#lepes-4) · [Célzott módosítás](ADAT/README.md#lepes-5)

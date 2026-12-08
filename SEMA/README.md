@@ -6,6 +6,8 @@
 
 Adminisztrátori kapcsolatban nyiss SQL Window-t. Először ellenőrizd az ablak felhasználóját. A létrehozás és az új felhasználóval való belépés két külön lépés.
 
+[Feladatmondatok részletes levezetése és próbák](PELDAK.md)
+
 ## Ugrás a szükséges lépéshez
 
 - [Felhasználó létrehozása](#lepes-1)

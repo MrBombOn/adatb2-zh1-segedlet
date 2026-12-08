@@ -26,7 +26,7 @@ Csak külön kért törlésnél, eldobható gyakorlósémában használd. Admin 
 
 **Önellenőrzés.** Olvasd vissza a felhasználó nevét.
 
-[Részletesen: Ismételhető előkészítés](../SEMA/README.md#lepes-5)
+[Részletesen: Ismételhető előkészítés](../SEMA/README.md#lepes-5) · [Értelmezési példa: „Ha már létezik” vagy „bármennyiszer futtatható”](../SEMA/PELDAK.md#pelda-3)
 
 <a id="feladat-1"></a>
 
@@ -47,7 +47,7 @@ A zárójelben oszlopnév és típus párok állnak. Az utolsó pár után nincs
 
 **Önellenőrzés.** Egy szülőhöz két eseménysor is kapcsolható legyen.
 
-[Részletesen: Oszlopdefiníció](../TABLA/README.md#lepes-1)
+[Részletesen: Oszlopdefiníció](../TABLA/README.md#lepes-1) · [Értelmezési példa: „Tároljuk” és „egy elemhez több esemény tartozhat”](../TABLA/PELDAK.md#pelda-1)
 
 <a id="feladat-2"></a>
 
@@ -65,7 +65,7 @@ A szabály lehet PRIMARY KEY (<id>), UNIQUE (<nev>), CHECK (<ertek> > 0) vagy FO
 
 **Önellenőrzés.** Ha a minimum tíz, próbálj kilenc- és tízkarakteres, illetve hiányzó értéket.
 
-[Részletesen: Kulcs vagy ellenőrzés](../TABLA/README.md#lepes-2)
+[Részletesen: Kulcs vagy ellenőrzés](../TABLA/README.md#lepes-2) · [Értelmezési példa: „Kötelező”, „egyedi”, „pozitív”](../TABLA/PELDAK.md#pelda-2)
 
 <a id="feladat-3"></a>
 
@@ -83,7 +83,7 @@ Az INSERT ALL után minden új sorhoz egy INTO ág kerül. A végén SELECT 1 FR
 
 **Önellenőrzés.** Mindkét táblában legyen elég sor. Jelenítsd meg a dátumot időrésszel együtt, és ellenőrizd a lejárat sorrendjét.
 
-[Részletesen: Egyszerre több sor](../ADAT/README.md#lepes-1)
+[Részletesen: Egyszerre több sor](../ADAT/README.md#lepes-1) · [Értelmezési példa: „Félévnél régebbi” és „a mai nap”](../ADAT/PELDAK.md#pelda-2)
 
 <a id="feladat-4"></a>
 
@@ -102,7 +102,7 @@ Bal oldalon a céloszlop neve áll, jobb oldalon az új érték. Kapcsolt sor me
 
 **Önellenőrzés.** Két kapcsolt esemény mellett is csak egyszer emelkedjen az ár. A kapcsolattal nem rendelkező sor őrizze meg az értékét.
 
-[Részletesen: Célzott módosítás](../ADAT/README.md#lepes-5)
+[Részletesen: Célzott módosítás](../ADAT/README.md#lepes-5) · [Értelmezési példa: „Növeld valamennyivel” és „legyen az új érték”](../ADAT/PELDAK.md#pelda-3)
 
 <a id="feladat-5"></a>
 
@@ -120,7 +120,7 @@ Azonos csoporton belül indul újra a számláló. Az egyedi második kulcs holt
 
 **Önellenőrzés.** Ha az egyik csoportban 8 és 12 az ár, mindkét sor mellett 20 az összeg. A nagyobb ár sorszáma legyen 1.
 
-[Részletesen: Sorszám sorvesztés nélkül](../LEKERDEZES/README.md#lepes-3)
+[Részletesen: Sorszám sorvesztés nélkül](../LEKERDEZES/README.md#lepes-3) · [Értelmezési példa: „Csoportonként” és „minden sor mellett”](../LEKERDEZES/PELDAK.md#pelda-2)
 
 <a id="feladat-6"></a>
 
@@ -138,4 +138,4 @@ Az s a FROM-ban felvett szülő. Ha nincs gyerek, a szülő megmarad, g oszlopai
 
 **Önellenőrzés.** Tesztelj megfelelő című szülőt nulla, kettő és három kapcsolattal. A szigorú felső korlát egyenlőség esetén kizár.
 
-[Részletesen: Kapcsolás](../LEKERDEZES/README.md#lepes-1)
+[Részletesen: Kapcsolás](../LEKERDEZES/README.md#lepes-1) · [Értelmezési példa: „Legalább”, „kevesebb mint”, „csak azok a csoportok”](../LEKERDEZES/PELDAK.md#pelda-3)

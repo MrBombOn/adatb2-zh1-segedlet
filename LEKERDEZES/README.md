@@ -6,6 +6,8 @@
 
 Írd fel, mit jelent egy kimeneti sor. Egy sor szülőnként és egy sor minden gyermekhez különböző számolást kíván.
 
+[Feladatmondatok részletes levezetése és próbák](PELDAK.md)
+
 ## Ugrás a szükséges lépéshez
 
 - [Kapcsolás](#lepes-1)

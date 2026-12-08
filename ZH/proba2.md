@@ -23,7 +23,7 @@ A neve a típus nevével egyezik. A törzsben SELF.<attribútum> kapja az érté
 
 **Önellenőrzés.** Fordítás után hívd meg argumentum nélkül. Vizsgáld az objektum egy attribútumát.
 
-[Részletesen: Konstruktor](../TIPUS/README.md#lepes-1)
+[Részletesen: Konstruktor](../TIPUS/README.md#lepes-1) · [Értelmezési példa: „Csak két paramétert várjon”](../TIPUS/PELDAK.md#pelda-1)
 
 <a id="feladat-2"></a>
 
@@ -41,7 +41,7 @@ A változót előzetesen deklaráld. Egy találatnál megkapja az értéket. Nul
 
 **Önellenőrzés.** Meglévő és hiányzó kulccsal is hívd meg. Elsődleges kulcson a többtalálatos ág normál adatokkal nem idézhető elő.
 
-[Részletesen: Egy sor és kivételek](../PROGRAM/README.md#lepes-1)
+[Részletesen: Egy sor és kivételek](../PROGRAM/README.md#lepes-1) · [Értelmezési példa: „Nincs találat” és „nincs kapcsolt sora”](../PROGRAM/PELDAK.md#pelda-2)
 
 <a id="feladat-3"></a>
 
@@ -60,7 +60,7 @@ Ezek SELECT-listába illő külön kifejezések. A nem üres gyerekkulcsok szám
 
 **Önellenőrzés.** Az egyetlen név után ne legyen elválasztó. Több névnél a rendezést eltérő beszúrási sorrenddel próbáld.
 
-[Részletesen: Csoport és lista](../LEKERDEZES/README.md#lepes-2)
+[Részletesen: Csoport és lista](../LEKERDEZES/README.md#lepes-2) · [Értelmezési példa: „Csoportonként” és „minden sor mellett”](../LEKERDEZES/PELDAK.md#pelda-2)
 
 <a id="feladat-4"></a>
 
@@ -80,4 +80,4 @@ A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítá
 
 **Önellenőrzés.** A három rutint külön hívd meg. Próbálj hiányzó kulcsot, pontosan küszöbön álló sort és több kapcsolt nevet.
 
-[Részletesen: Csomag és inicializálás](../PROGRAM/README.md#lepes-4)
+[Részletesen: Csomag és inicializálás](../PROGRAM/README.md#lepes-4) · [Értelmezési példa: „Privát”, „csomagszintű”, „inicializáláskor”](../PROGRAM/PELDAK.md#pelda-4)

@@ -26,7 +26,7 @@ Csak külön kért törlésnél, eldobható gyakorlósémában használd. Admin 
 
 **Önellenőrzés.** A második teljes előkészítés is ugyanabba a tiszta induló állapotba vezessen.
 
-[Részletesen: Ismételhető előkészítés](../SEMA/README.md#lepes-5)
+[Részletesen: Ismételhető előkészítés](../SEMA/README.md#lepes-5) · [Értelmezési példa: „Ha már létezik” vagy „bármennyiszer futtatható”](../SEMA/PELDAK.md#pelda-3)
 
 <a id="feladat-1"></a>
 
@@ -47,7 +47,7 @@ A zárójelben oszlopnév és típus párok állnak. Az utolsó pár után nincs
 
 **Önellenőrzés.** Próbálj három tizedesjegyű adatot és vezető nullás telefonszámot.
 
-[Részletesen: Oszlopdefiníció](../TABLA/README.md#lepes-1)
+[Részletesen: Oszlopdefiníció](../TABLA/README.md#lepes-1) · [Értelmezési példa: „Összesen hat számjegy, három tizedes”](../TABLA/PELDAK.md#pelda-3)
 
 <a id="feladat-2"></a>
 
@@ -65,7 +65,7 @@ A szabály lehet PRIMARY KEY (<id>), UNIQUE (<nev>), CHECK (<ertek> > 0) vagy FO
 
 **Önellenőrzés.** Nézd meg a szabályok nevét a USER_CONSTRAINTS nézetben. A nulla távolságot próbáld ki.
 
-[Részletesen: Kulcs vagy ellenőrzés](../TABLA/README.md#lepes-2)
+[Részletesen: Kulcs vagy ellenőrzés](../TABLA/README.md#lepes-2) · [Értelmezési példa: „Kötelező”, „egyedi”, „pozitív”](../TABLA/PELDAK.md#pelda-2)
 
 <a id="feladat-3"></a>
 
@@ -83,7 +83,7 @@ A negatív hónapszám visszafelé számol. A napi pontossághoz TRUNC használh
 
 **Önellenőrzés.** Ellenőrizd az éjfélt, a hónapeltolást és a pár nélküli sor meglétét.
 
-[Részletesen: Dátum alapján szétválogatás](../ADAT/README.md#lepes-4)
+[Részletesen: Dátum alapján szétválogatás](../ADAT/README.md#lepes-4) · [Értelmezési példa: „Félévnél régebbi” és „a mai nap”](../ADAT/PELDAK.md#pelda-2)
 
 <a id="feladat-4"></a>
 
@@ -102,7 +102,7 @@ Ezek SELECT-listába illő külön kifejezések. A nem üres gyerekkulcsok szám
 
 **Önellenőrzés.** Próbálj különleges kódot egyetlen taggal és más kódot kettővel. Mindkét bekerülési ok működjön.
 
-[Részletesen: Csoport és lista](../LEKERDEZES/README.md#lepes-2)
+[Részletesen: Csoport és lista](../LEKERDEZES/README.md#lepes-2) · [Értelmezési példa: „Legalább”, „kevesebb mint”, „csak azok a csoportok”](../LEKERDEZES/PELDAK.md#pelda-3)
 
 <a id="feladat-5"></a>
 
@@ -121,7 +121,7 @@ Bal oldalon a céloszlop neve áll, jobb oldalon az új érték. Kapcsolt sor me
 
 **Önellenőrzés.** Mérj a küszöb alatt, pontosan rajta és felette. A határ alatti szülő korábbi értéke maradjon meg.
 
-[Részletesen: Célzott módosítás](../ADAT/README.md#lepes-5)
+[Részletesen: Célzott módosítás](../ADAT/README.md#lepes-5) · [Értelmezési példa: „Növeld valamennyivel” és „legyen az új érték”](../ADAT/PELDAK.md#pelda-3)
 
 <a id="feladat-6"></a>
 
@@ -139,4 +139,4 @@ Az s a FROM-ban felvett szülő. Ha nincs gyerek, a szülő megmarad, g oszlopai
 
 **Önellenőrzés.** Két útnál, amelyekből egy hosszabb a küszöbnél, kettő a darab és egy a pont. Pár nélkül mindkét mutató nulla.
 
-[Részletesen: Kapcsolás](../LEKERDEZES/README.md#lepes-1)
+[Részletesen: Kapcsolás](../LEKERDEZES/README.md#lepes-1) · [Értelmezési példa: „Minden szülő, akkor is, ha nulla”](../LEKERDEZES/PELDAK.md#pelda-1)

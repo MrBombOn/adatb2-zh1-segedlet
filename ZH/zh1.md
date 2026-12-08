@@ -27,7 +27,7 @@ A <nev> a feladatban kért sémanév. A <jelszo> a hozzá tartozó jelszó. A k�
 
 **Önellenőrzés.** Egyetlen eredménysorban olvasd vissza a kapcsolat felhasználóját. Ha még az admin neve látható, válts kapcsolatot a táblák létrehozása előtt.
 
-[Részletesen: Felhasználó létrehozása](../SEMA/README.md#lepes-1)
+[Részletesen: Felhasználó létrehozása](../SEMA/README.md#lepes-1) · [Értelmezési példa: „Hozd létre, és ebben dolgozz tovább”](../SEMA/PELDAK.md#pelda-1)
 
 <a id="feladat-2"></a>
 
@@ -48,7 +48,7 @@ A zárójelben oszlopnév és típus párok állnak. Az utolsó pár után nincs
 
 **Önellenőrzés.** Minden kért mező pontosan egy helyen szerepeljen. A kötelező név kihagyása váltson ki hibát.
 
-[Részletesen: Oszlopdefiníció](../TABLA/README.md#lepes-1)
+[Részletesen: Oszlopdefiníció](../TABLA/README.md#lepes-1) · [Értelmezési példa: „Tároljuk” és „egy elemhez több esemény tartozhat”](../TABLA/PELDAK.md#pelda-1)
 
 <a id="feladat-3"></a>
 
@@ -66,7 +66,7 @@ A szabály lehet PRIMARY KEY (<id>), UNIQUE (<nev>), CHECK (<ertek> > 0) vagy FO
 
 **Önellenőrzés.** Próbálj azonos nevet két külön kulccsal, nulla árat és hiányzó szülőre mutató sort. Mindegyik másik szabályt próbál ki.
 
-[Részletesen: Kulcs vagy ellenőrzés](../TABLA/README.md#lepes-2)
+[Részletesen: Kulcs vagy ellenőrzés](../TABLA/README.md#lepes-2) · [Értelmezési példa: „Kötelező”, „egyedi”, „pozitív”](../TABLA/PELDAK.md#pelda-2)
 
 <a id="feladat-4"></a>
 
@@ -84,7 +84,7 @@ Az INSERT ALL után minden új sorhoz egy INTO ág kerül. A végén SELECT 1 FR
 
 **Önellenőrzés.** Számold meg külön a két táblát. A gyerek hivatkozása egy létező szülő azonosítójával egyezzen.
 
-[Részletesen: Egyszerre több sor](../ADAT/README.md#lepes-1)
+[Részletesen: Egyszerre több sor](../ADAT/README.md#lepes-1) · [Értelmezési példa: „Egyszerre több sort” és „ha már megvan”](../ADAT/PELDAK.md#pelda-1)
 
 <a id="feladat-5"></a>
 
@@ -103,7 +103,7 @@ A c és f a táblák rövid neve. A hiányzó kulcsot a WHEN NOT MATCHED THEN IN
 
 **Önellenőrzés.** Közvetlenül létrehozás után nulla sort vársz. Az első feltöltés után a forrás darabszámát, a második után ugyanannyit. Csak a feltöltést ismételd.
 
-[Részletesen: Csak hiányzó kulcs](../ADAT/README.md#lepes-3)
+[Részletesen: Csak hiányzó kulcs](../ADAT/README.md#lepes-3) · [Értelmezési példa: „Egyszerre több sort” és „ha már megvan”](../ADAT/PELDAK.md#pelda-1)
 
 <a id="feladat-6"></a>
 
@@ -121,7 +121,7 @@ A negatív hónapszám visszafelé számol. A napi pontossághoz TRUNC használh
 
 **Önellenőrzés.** Készíts egy határ előtti és egy határ utáni próbát. A két cél kulcshalmaza legyen diszjunkt. Ellenőrizd az egyenlő határ esetét is.
 
-[Részletesen: Dátum alapján szétválogatás](../ADAT/README.md#lepes-4)
+[Részletesen: Dátum alapján szétválogatás](../ADAT/README.md#lepes-4) · [Értelmezési példa: „Félévnél régebbi” és „a mai nap”](../ADAT/PELDAK.md#pelda-2)
 
 <a id="feladat-7"></a>
 
@@ -140,7 +140,7 @@ Ezek SELECT-listába illő külön kifejezések. A nem üres gyerekkulcsok szám
 
 **Önellenőrzés.** Két kapcsolt név esetén két elemet és pontosan egy elválasztót várj. Egy pár nélküli szülőt is próbálj ki.
 
-[Részletesen: Csoport és lista](../LEKERDEZES/README.md#lepes-2)
+[Részletesen: Csoport és lista](../LEKERDEZES/README.md#lepes-2) · [Értelmezési példa: „Legalább”, „kevesebb mint”, „csak azok a csoportok”](../LEKERDEZES/PELDAK.md#pelda-3)
 
 <a id="feladat-8"></a>
 
@@ -160,4 +160,4 @@ A két rész más-más lekérdezési szintre kerül. Előbb szűrd és rendezd a
 
 **Önellenőrzés.** Ha a nyertesnek két gyereke van, mindkettőt lásd. Ha egy sincs, maga a nyertes akkor is megjelenik.
 
-[Részletesen: Rendezett első sor](../LEKERDEZES/README.md#lepes-4)
+[Részletesen: Rendezett első sor](../LEKERDEZES/README.md#lepes-4) · [Értelmezési példa: „A legutolsóhoz tartozó összes adat”](../LEKERDEZES/PELDAK.md#pelda-4)

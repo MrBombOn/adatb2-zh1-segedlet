@@ -7,6 +7,55 @@
 3. Döntsd el, mi legyen egy eredménysor: forrássor, szülő, csoport vagy objektum. A mintát ehhez válaszd.
 4. Az olyan módosítók, mint „utólag”, „egyetlen utasítással”, „adott kezdőértéktől”, „akkor is”, „csak ha még nincs”, külön ellenőrzési feltételek.
 
+## Keresés a feladat szavai alapján
+
+Kattints arra a fordulatra, amelyik a saját feladatodban is szerepel. A példában először a kért eredményt keresd meg, majd a rövid kódrészlet alatt nézd meg, hogyan hat a választás a próbaadatokra.
+
+### Séma és jogosultság
+
+- [„Hozd létre, és ebben dolgozz tovább”](SEMA/PELDAK.md#pelda-1)
+- [„Add meg a megfelelő jogokat”](SEMA/PELDAK.md#pelda-2)
+- [„Ha már létezik” vagy „bármennyiszer futtatható”](SEMA/PELDAK.md#pelda-3)
+
+### Táblatervezés
+
+- [„Tároljuk” és „egy elemhez több esemény tartozhat”](TABLA/PELDAK.md#pelda-1)
+- [„Kötelező”, „egyedi”, „pozitív”](TABLA/PELDAK.md#pelda-2)
+- [„Összesen hat számjegy, három tizedes”](TABLA/PELDAK.md#pelda-3)
+
+### Adatmódosítás és dátumok
+
+- [„Egyszerre több sort” és „ha már megvan”](ADAT/PELDAK.md#pelda-1)
+- [„Félévnél régebbi” és „a mai nap”](ADAT/PELDAK.md#pelda-2)
+- [„Növeld valamennyivel” és „legyen az új érték”](ADAT/PELDAK.md#pelda-3)
+
+### Lekérdezések értelmezése
+
+- [„Minden szülő, akkor is, ha nulla”](LEKERDEZES/PELDAK.md#pelda-1)
+- [„Csoportonként” és „minden sor mellett”](LEKERDEZES/PELDAK.md#pelda-2)
+- [„Legalább”, „kevesebb mint”, „csak azok a csoportok”](LEKERDEZES/PELDAK.md#pelda-3)
+- [„A legutolsóhoz tartozó összes adat”](LEKERDEZES/PELDAK.md#pelda-4)
+
+### PL/SQL vezérlés és kimenet
+
+- [„Adja vissza”, „adja át” és „írja ki”](PROGRAM/PELDAK.md#pelda-1)
+- [„Nincs találat” és „nincs kapcsolt sora”](PROGRAM/PELDAK.md#pelda-2)
+- [„A kurzor kezelését az Oracle végezze”](PROGRAM/PELDAK.md#pelda-3)
+- [„Privát”, „csomagszintű”, „inicializáláskor”](PROGRAM/PELDAK.md#pelda-4)
+
+### Objektumok és listák
+
+- [„Csak két paramétert várjon”](TIPUS/PELDAK.md#pelda-1)
+- [„Listát adjon vissza” és „pontosan egy jelzőelem”](TIPUS/PELDAK.md#pelda-2)
+- [„Szövegként használt kulccsal járd be”](TIPUS/PELDAK.md#pelda-3)
+
+### Összetett műveletek
+
+- [„A betöltő szkript érintetlenül futtatható legyen”](HALADO/PELDAK.md#pelda-1)
+- [„Más tranzakció ne módosíthassa” és „dobd tovább”](HALADO/PELDAK.md#pelda-2)
+- [„Paraméterezve, futás közben”](HALADO/PELDAK.md#pelda-3)
+- [„Ütemezve” és „kézzel is indítható”](HALADO/PELDAK.md#pelda-4)
+
 ## Mondatok és szintaxis
 
 - „Kötelező”, „egyedi”, „pozitív”, „létező szülőre mutasson”, „utólag add hozzá” → `NOT NULL`, `UNIQUE`, `CHECK`, `FOREIGN KEY`, `ALTER TABLE`. [Táblák és megszorítások](SQL.md#táblák-és-megszorítások)

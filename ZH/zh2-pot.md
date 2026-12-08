@@ -23,7 +23,7 @@ A neve a típus nevével egyezik. A törzsben SELF.<attribútum> kapja az érté
 
 **Önellenőrzés.** A rövid konstruktor próbahívásánál ellenőrizd az alapértéket. A normál adatsoroknál a tényleges díjat is őrizd meg.
 
-[Részletesen: Konstruktor](../TIPUS/README.md#lepes-1)
+[Részletesen: Konstruktor](../TIPUS/README.md#lepes-1) · [Értelmezési példa: „Csak két paramétert várjon”](../TIPUS/PELDAK.md#pelda-1)
 
 <a id="feladat-2"></a>
 
@@ -41,7 +41,7 @@ A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú ob
 
 **Önellenőrzés.** Három próba kell: ismeretlen kulcs, ismert kulcs esemény nélkül, ismert kulcs több eseménnyel. Vizsgáld a lista hosszát és tartalmát is.
 
-[Részletesen: Objektumok listája](../TIPUS/README.md#lepes-2)
+[Részletesen: Objektumok listája](../TIPUS/README.md#lepes-2) · [Értelmezési példa: „Listát adjon vissza” és „pontosan egy jelzőelem”](../TIPUS/PELDAK.md#pelda-2)
 
 <a id="feladat-3"></a>
 
@@ -59,7 +59,7 @@ A bal oldali típus a tárolt értéké, a jobb oldali a kulcsé. A tömböt tö
 
 **Önellenőrzés.** Próbálj hézagos kulcsokat. Három elem között kettő elválasztó legyen. A hívó változóját az eljárásból visszatérve vizsgáld.
 
-[Részletesen: Kulcs szerinti tömb](../TIPUS/README.md#lepes-3)
+[Részletesen: Kulcs szerinti tömb](../TIPUS/README.md#lepes-3) · [Értelmezési példa: „Szövegként használt kulccsal járd be”](../TIPUS/PELDAK.md#pelda-3)
 
 <a id="feladat-4"></a>
 
@@ -79,4 +79,4 @@ A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítá
 
 **Önellenőrzés.** Próbálj üres, egyetlen és több bérléses ügyfelet. A díjemelés előtt és után ugyanazon autó sorait hasonlítsd össze. Másik autó díja maradjon meg.
 
-[Részletesen: Csomag és inicializálás](../PROGRAM/README.md#lepes-4)
+[Részletesen: Csomag és inicializálás](../PROGRAM/README.md#lepes-4) · [Értelmezési példa: „Adja vissza”, „adja át” és „írja ki”](../PROGRAM/PELDAK.md#pelda-1)

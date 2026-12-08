@@ -6,6 +6,8 @@
 
 Különítsd el az egyetlen példányt és a több példányt befogadó gyűjteményt. Az objektumtípus készüljön el először.
 
+[Feladatmondatok részletes levezetése és próbák](PELDAK.md)
+
 ## Ugrás a szükséges lépéshez
 
 - [Konstruktor](#lepes-1)
