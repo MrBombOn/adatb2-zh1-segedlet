@@ -21,3 +21,11 @@ Előbb nyisd és parse-old a kurzort. Az oszlopleírás alapján készítsd elő
 Egy számot és egy dátumot tartalmazó vetületet cserélj fel. A kiolvasás helyét és típusát az új leírás igazítsa. A megjelenítés szöveges formázása a típushelyes olvasás után következik.
 
 [Alapfogalmak és helyőrzők](../../HALADO/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Előre nem ismert az eredmény oszlopainak típusa.”
+
+1. A parse után olvasd ki az oszlopok darabszámát és leírását.
+2. A leírt típus alapján készítsd elő a fogadó értéket és a DEFINE_COLUMN hívást.
+3. Felcserélt oszlopsorrenddel is ellenőrizd a típusokat és a kiolvasást, majd a kurzor lezárását.

@@ -14,3 +14,11 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 - [07_pkg_my_package_test.tst](07-pkg-my-package-test-tst.md)
 - [08_all_dog_details.prc](08-all-dog-details-prc.md)
 - [09_dbms_output.sql](09-dbms-output-sql.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Adja vissza az értéket, vagy írja ki?”
+
+1. A függvény deklarált visszatérési típusát, az eljárás OUT paraméterét és a konzolos üzenetet jelöld három külön kimenetként.
+2. OUT paraméterhez írható hívói változót adj. Kiírásnál nyisd meg a megfelelő kapcsolat outputját.
+3. A hívás után olvasd vissza az eredményt onnan, ahová a feladat kéri. A megjelent üzenet önmagában nem igazolja, hogy az OUT érték beállt.

@@ -7,3 +7,11 @@
 - A tablespace logikai tároló, datafile a hozzá tartozó fizikai fájl. Az instance memóriából és háttérfolyamatokból áll. Normalizáláskor különítsd el az entitásokat, és az egy-a-többhöz kapcsolatot FK-val, a több-a-többhöz kapcsolatot kapcsolótáblával ábrázold. A kapcsolótábla üzleti egyediségét külön ellenőrizd.
 
 [Oracle 11gR2 SQL Language Reference](https://docs.oracle.com/cd/E11882_01/server.112/e41084/toc.htm)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „A lekérdezés legyen újra használható nézetként.”
+
+1. Előbb külön futtasd a nézetbe szánt SELECT-et. Nevezd el a számított kimeneti oszlopokat.
+2. Készítsd el a nézetet, majd a nézet nevéből indított olvasással próbáld. A végeredmény megjelenítési sorrendjét a használó lekérdezésben add meg.
+3. Ugyanabban a munkamenetben változtass egy próbaalapsort és olvasd vissza a normál nézetet. A várt változásnak látszania kell.

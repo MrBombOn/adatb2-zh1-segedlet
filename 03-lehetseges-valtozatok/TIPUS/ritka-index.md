@@ -21,3 +21,13 @@ Az első létező indexet FIRST adja. Az elem kiolvasása után NEXT-tel lépj t
 1, 2, 3, 4 indexből töröld a másodikat a gondolatkísérletben. COUNT = 3, LAST = 4. A várt sorrend 1, 3, 4. Az 1..COUNT ciklus hibás helyre lépne és a 4-et kihagyná.
 
 [Alapfogalmak és helyőrzők](../../TIPUS/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy vagy több rekordot objektumlistában adj vissza.”
+
+1. Határozd meg egyetlen elem típusát. Egy forrássor kerüljön egy megfelelő típusú listaelembe.
+2. Üres eredményre külön írd fel, inicializált üres listát, NULL-t vagy jelzőelemet kérnek-e. A lista darabszáma ezt megkülönbözteti.
+3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
+
+**Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).

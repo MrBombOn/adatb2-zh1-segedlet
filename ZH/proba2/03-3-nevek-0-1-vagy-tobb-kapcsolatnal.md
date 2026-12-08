@@ -16,3 +16,13 @@ Ezek SELECT-listába illő külön kifejezések. A nem üres gyerekkulcsok szám
 **Önellenőrzés.** Az egyetlen név után ne legyen elválasztó. Több névnél a rendezést eltérő beszúrási sorrenddel próbáld.
 
 [Részletesen: Csoport és lista](../../LEKERDEZES/README.md#lepes-2) · [Értelmezési példa: „Csoportonként” és „minden sor mellett”](../../LEKERDEZES/PELDAK.md#pelda-2)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy sor csoportonként, a nevek felsorolva.”
+
+1. Fogalmazd meg a csoport azonosságát. Két azonos nevű, külön kulcsú szülő esetén a név önmagában kevés lehet.
+2. A darabszám és a rendezett lista a SELECT két külön eredménye. A lista elválasztója szövegérték, a rendezése oszlop vagy kifejezés.
+3. Azonos nevű elemeknél tisztázd, hogy eseményeket vagy különböző elemeket kell számolni. Két eseményből a darab akkor is kettő lehet, ha mindkét címke azonos.
+
+**Hasonló művelet korábbi lapon:** [ZH1 / 7. Összesítő nézet](../zh1/07-7-osszesito-nezet.md) · [ZH1-POTPOT / 4. Rendezett lista, kétféle bekerülési ok](../zh1-potpot/05-4-rendezett-lista-ketfele-bekerulesi-ok.md).

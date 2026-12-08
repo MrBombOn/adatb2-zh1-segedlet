@@ -17,3 +17,13 @@ A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítá
 **Önellenőrzés.** Próbálj üres, egyetlen és több bérléses ügyfelet. A díjemelés előtt és után ugyanazon autó sorait hasonlítsd össze. Másik autó díja maradjon meg.
 
 [Részletesen: Csomag és inicializálás](../../PROGRAM/README.md#lepes-4) · [Értelmezési példa: „Adja vissza”, „adja át” és „írja ki”](../../PROGRAM/PELDAK.md#pelda-1)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Legyen a csomagban egy közös alapérték.”
+
+1. A fejléc alapján írj fel egy megengedett külső hívást. A csak belülről használt változót a törzsben deklaráld.
+2. Az inicializálás kerüljön arra az útra, amely egyszer fut a csomag példányosításakor. Minden normál művelet saját alprogramba kerüljön.
+3. Hívd meg kétszer ugyanabban a kapcsolatban, majd új kapcsolatban is. A munkamenetek csomagállapota elkülönül.
+
+**Hasonló művelet korábbi lapon:** [PROBA2 / 4. Csomag és három művelet](../proba2/04-4-csomag-es-harom-muvelet.md) · [ZH2 / 4. Óradíjkezelő csomag](../zh2/04-4-oradijkezelo-csomag.md).

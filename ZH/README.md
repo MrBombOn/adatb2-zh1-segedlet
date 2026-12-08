@@ -11,3 +11,12 @@
 - [Próba ZH3 · összetett adatbázis-műveletek](proba3.md) — 1–5. feladat
 
 A két ZH3-próba kiadása azonos. A tényleges összpót feladatsorát a csomag nem tartalmazta. Ismeretlen feladatnál indulj a [feladatmondat-mutatóból](../FELISMERES.md).
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.
+
+**Két belépési pont**
+
+- [ZH1 · alap SQL](zh1.md)
+- [ZH1 pót · könyvtári feladattípusok](zh1-pot.md)

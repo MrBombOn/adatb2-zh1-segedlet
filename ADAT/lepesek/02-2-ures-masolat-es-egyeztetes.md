@@ -7,3 +7,11 @@ CREATE TABLE <cel> AS SELECT * FROM <forras> WHERE 1 = 0
 ```
 
 A csillag minden oszlopot kiválaszt. A mindig hamis feltétel miatt a cél üres lesz. PK és FK külön figyelmet igényel. A másolat létrehozása egyszeri DDL.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Az oszlopokat kérem, az adatokat még nem.”
+
+1. Ellenőrizd a forrás SELECT-listáját. A cél oszlopai ebből a listából származnak.
+2. A mindig hamis szűrés nulla sorral hozza létre a táblát. Számított oszlopnak adj megfelelő nevet.
+3. A célban nézd meg a nulla darabszámot és az oszloptípusokat. Az indexek és kulcsok meglétét külön kell vizsgálni.

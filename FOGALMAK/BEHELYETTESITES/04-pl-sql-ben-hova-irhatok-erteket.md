@@ -17,3 +17,11 @@ Ezek a deklarációs részbe kerülnek. Az első változó egyetlen oszlop típu
 | `p_adat IN NUMBER` hívásakor | Számliterál, változó vagy számértékű kifejezés | A beolvasandó oszlopot és a formális paramétert azonosan nevezed el, majd véletlenül az oszlopot önmagával hasonlítod össze. |
 | `p_jel OUT VARCHAR2` hívásakor | Megfelelő hosszú, írható PL/SQL változó | Literált adsz át, például `'kesz'`. A hívott program ide nem tud visszaírni. |
 | `<lista>(<index>)` | Nested table esetén létező egész index. Szövegkulcsú asszociatív tömbnél például `'M07'` | Új nested table elemhez inicializálás vagy EXTEND hiányzik. |
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Adja vissza az értéket, vagy írja ki?”
+
+1. A függvény deklarált visszatérési típusát, az eljárás OUT paraméterét és a konzolos üzenetet jelöld három külön kimenetként.
+2. OUT paraméterhez írható hívói változót adj. Kiírásnál nyisd meg a megfelelő kapcsolat outputját.
+3. A hívás után olvasd vissza az eredményt onnan, ahová a feladat kéri. A megjelent üzenet önmagában nem igazolja, hogy az OUT érték beállt.

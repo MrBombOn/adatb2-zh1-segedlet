@@ -31,3 +31,11 @@ Különítsd el az egyetlen példányt és a több példányt befogadó gyűjtem
 <a id="lepes-3"></a>
 
 [3. Kulcs szerinti tömb](lepesek/03-3-kulcs-szerinti-tomb.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Objektumok és listák · feladatmondatok példákkal](PELDAK.md)

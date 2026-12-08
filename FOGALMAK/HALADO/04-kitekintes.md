@@ -7,3 +7,11 @@
 - **Függőségek.** A `USER_DEPENDENCIES` megmutatja, mire támaszkodik egy objektum. Ha módosul a függőség, ellenőrizd a `USER_OBJECTS.STATUS` és `USER_ERRORS` értékeit, majd a függőségi sorrendben fordíts.
 
 [Oracle 11gR2 PL/SQL Language Reference](https://docs.oracle.com/cd/E11882_01/appdev.112/e25519/toc.htm) · [Oracle 11gR2 DBMS_SCHEDULER](https://docs.oracle.com/cd/E11882_01/appdev.112/e40758/d_sched.htm)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Meddig marad meg az eredmény?”
+
+1. Különítsd el a nézet definícióját, az ideiglenes táblában tárolt adatot és a materializált eredményt.
+2. Válassz egyetlen próbasort, és írd fel, commit vagy frissítés után milyen változást vársz.
+3. Nyiss külön kapcsolatot, és vizsgáld meg külön az objektum láthatóságát és a benne elérhető sorokat.

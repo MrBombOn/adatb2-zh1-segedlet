@@ -11,3 +11,13 @@ SELF.<attributum> := <parameter>;
 **A kódrészlet olvasása.** A bal oldal az épülő példány mezője. A jobb oldal érkezhet paraméterből vagy egy előírt alapértékből. A konstruktor fejléce és törzse ugyanazokat a bemeneteket használja.
 
 **Próbáld ki.** Két eltérő bemenettel készíts két példányt. A változó mezők térjenek el, az előírt alapérték mindkettőben egyezzen.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Kevesebb bemenetből állíts elő teljes objektumot.”
+
+1. Két oszlopba írd a konstruktor bemeneteit és a létrejövő attribútumokat. Minden attribútumhoz jelöld az adatforrást.
+2. A típus deklarációjában és törzsében egyeztesd az aláírást. Az attribútumra SELF.<mező> alakban hivatkozhatsz.
+3. Egy példányon ellenőrizd külön a bemenetből másolt és az alapértékkel beállított mezőt.
+
+**Hasonló művelet korábbi lapon:** [PROBA2 / 1. Típus és paraméter nélküli konstruktor](../../ZH/proba2/01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [ZH2 / 1. Objektum, rövid konstruktor és listatípus](../../ZH/zh2/01-1-objektum-rovid-konstruktor-es-listatipus.md).

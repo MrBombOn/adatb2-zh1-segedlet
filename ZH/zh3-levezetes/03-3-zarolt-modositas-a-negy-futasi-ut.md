@@ -14,3 +14,13 @@
 **Kétablakos próba.** Két külön adatbázis-kapcsolatot nyiss. A kapcsolat fogjon meg egy sort. B kapcsolatból ugyanezt a sort vizsgáld NOWAIT próbával. Foglaltsági hibát vársz. Egy másik kulcsot B elérhet. A kapcsolatban zárd a tranzakciót, majd ismételd meg B próbáját. A második ablak önmagában nem bizonyít külön munkamenetet.
 
 **Hibakezelési döntés.** A PUT_LINE az embernek ad visszajelzést, a RAISE vagy RAISE_APPLICATION_ERROR a hívó programnak. Ha a követelmény mindkettőt kéri, mindkét hatást ellenőrizd. NULL lehetséges bemenetnél a „pozitívnak kell lennie” feltételhez gondold végig az IS NULL ágat is. [Zárolás részletes példája](../../HALADO/PELDAK.md#pelda-2)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Másik tranzakció ne tudja közben átírni.”
+
+1. Válassz ki egy azonosítót két külön munkamenethez. Az elsőben a célzott sor olvasásával együtt kérd a zárat.
+2. A másodikból ugyanazt a kulcsot próbáld meg. A NOWAIT azonnal jelez, a sima zárolás várakozhat.
+3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).

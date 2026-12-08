@@ -16,3 +16,7 @@
 - [Gyakorlat-20261129 (10) · Opcionális szűrők és függőségek](10-gyakorlat-20261129-10-opcionalis-szurok-es-fuggosegek/README.md)
 - [Gyakorlat-20261208 · A dátumos listázás decemberi csomagja](11-gyakorlat-20261208-a-datumos-listazas-decemberi-csomagja/README.md)
 - [Gyakorlat-20261208 (1) · Oszlopstatisztika, kollekció, XML/CLOB és paraméterátadás](12-gyakorlat-20261208-1-oszlopstatisztika-kollekcio-xml-clob-es-parameterat/README.md)
+
+## Hogyan válassz aloldalt?
+
+Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a gyakorlati oldalon a fájl szerepét azonosítsd. A fájlok működését a saját Moodle-példányodban kövesd.

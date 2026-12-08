@@ -17,3 +17,13 @@ Az utólagos szabály alakja `ALTER TABLE <tábla> ADD CONSTRAINT <név> <szabá
 **Újrafuttatható séma-előkészítés.** A `DROP USER <uj_user> CASCADE` csak ellenőrzött, feláldozható gyakorlósémához való. DDL-t PL/SQL-ből `EXECUTE IMMEDIATE` futtat. Csak a hiányzó felhasználó ORA-01918 hibáját kezeld külön `PRAGMA EXCEPTION_INIT(e_missing, -1918)` deklarációval. A többi hiba jusson a hívóhoz. Adminból törölj, majd az új felhasználóval csatlakozz vissza. DDL előtt és sikeres DDL után az Oracle implicit commitot végez.
 
 **Ellenőrzés.** `USER_TAB_COLUMNS`, `USER_CONSTRAINTS`, `USER_CONS_COLUMNS`. Próbálj érvényes sort, duplikált kulcsot, hiányzó szülőt és olyan értéket, amely éppen elbukik a CHECK-en.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Melyik táblában tároljam ezt az adatot?”
+
+1. Írj két külön eseményt ugyanahhoz az eszközhöz. Jelöld, mely tulajdonság marad közös és melyik változik eseményenként.
+2. Rendelj oszloptípust a tárolt jelentéshez. A `0012` kód szövegként megtartja a vezető nullákat.
+3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
+
+**Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).

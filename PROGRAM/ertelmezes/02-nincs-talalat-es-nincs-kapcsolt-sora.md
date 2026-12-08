@@ -11,3 +11,13 @@ WHEN NO_DATA_FOUND THEN
 **A kódrészlet olvasása.** Ez az ág egy sort elváró SELECT INTO üres eredményére használható. Egy GROUP BY nélküli COUNT(*) nulla találat esetén is visszaad egy sort 0 értékkel. Kurzoros FOR üres halmazon egyszerűen nulla iterációt végez.
 
 **Próbáld ki.** Készíts három próbát: ismeretlen szülő, ismert szülő gyermek nélkül, ismert szülő két gyermekkel.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy azonosítóhoz egy adatot kérj le.”
+
+1. Döntsd el, hogy a szűrő valóban egyedi-e. Az eredmény oszlopaihoz azonos sorrendű, típushelyes célváltozókat készíts.
+2. Rajzold fel az egy, nulla és több eredmény útját. A hiányzó sor más eset, mint az egyetlen sorban tárolt NULL.
+3. Egy egyedi kulcs hiányával a hiányágat tesztelheted. Többsoros kivételhez csak olyan gyakorlólekérdezést válassz, mely tényleg több sort adhat.
+
+**Hasonló művelet korábbi lapon:** [PROBA2 / 2. Egy objektumot visszaadó függvény](../../ZH/proba2/02-2-egy-objektumot-visszaado-fuggveny.md).

@@ -15,3 +15,7 @@ A hét különböző lap közül három a ZH1, három a ZH2 köréhez tartozik, 
 
 - [ZH1](../ZH/zh1/README.md) · [ZH1 pót](../ZH/zh1-pot/README.md) · [ZH1 pótpót](../ZH/zh1-potpot/README.md)
 - [Próba ZH2](../ZH/proba2/README.md) · [ZH2](../ZH/zh2/README.md) · [ZH2 pót](../ZH/zh2-pot/README.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.

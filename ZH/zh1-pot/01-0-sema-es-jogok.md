@@ -15,3 +15,13 @@ Csak külön kért törlésnél, eldobható gyakorlósémában használd. Admin 
 **Önellenőrzés.** Olvasd vissza a felhasználó nevét.
 
 [Részletesen: Ismételhető előkészítés](../../SEMA/README.md#lepes-5) · [Értelmezési példa: „Ha már létezik” vagy „bármennyiszer futtatható”](../../SEMA/PELDAK.md#pelda-3)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Futtatható legyen akkor is, ha már létezik.”
+
+1. Azonosítsd az ismételhető művelet határát. Az egyszeri séma-előkészítést és a többszöri adatbetöltést válaszd szét.
+2. Feljegyzésben kövesd végig a hiányzó és a létező objektum ágát. Csak az előírt hiányhibát kezeld.
+3. Újrafuttatáskor az elvárt végállapotot vizsgáld. Megőrzendő adatoknál a régi sor kulcsát és mezőit is ellenőrizd.
+
+**Hasonló művelet korábbi lapon:** [ZH1-POTPOT / 0. Ismételhető séma-előkészítés](../zh1-potpot/01-0-ismetelheto-sema-elokeszites.md).

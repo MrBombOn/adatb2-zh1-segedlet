@@ -19,3 +19,7 @@
 <a id="pelda-3"></a>
 
 [„Növeld valamennyivel” és „legyen az új érték”](ertelmezes/03-noveld-valamennyivel-es-legyen-az-uj-ertek.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.

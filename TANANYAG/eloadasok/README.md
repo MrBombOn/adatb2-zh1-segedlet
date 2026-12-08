@@ -18,3 +18,7 @@
 - [11. Speciális nézetek és táblák](11-11-specialis-nezetek-es-tablak/README.md)
 - [12. Natív dinamikus SQL és DBMS_SQL](12-12-nativ-dinamikus-sql-es-dbms-sql/README.md)
 - [13. Nem relációs tárolás, MUMPS, MongoDB, XML](13-13-nem-relacios-tarolas-mumps-mongodb-xml/README.md)
+
+## Hogyan válassz aloldalt?
+
+Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a gyakorlati oldalon a fájl szerepét azonosítsd. A fájlok működését a saját Moodle-példányodban kövesd.

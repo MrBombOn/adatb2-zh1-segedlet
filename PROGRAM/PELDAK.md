@@ -24,3 +24,7 @@
 <a id="pelda-4"></a>
 
 [„Privát”, „csomagszintű”, „inicializáláskor”](ertelmezes/04-privat-csomagszintu-inicializalaskor.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.

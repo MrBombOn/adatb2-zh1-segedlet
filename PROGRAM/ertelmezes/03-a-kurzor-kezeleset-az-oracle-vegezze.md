@@ -11,3 +11,13 @@ FOR sor IN <kurzor_neve> LOOP
 **A kódrészlet olvasása.** A sor a ciklus aktuális rekordja. Ha a lekérdezésben AS mertek az alias, akkor sor.mertek olvasható. A ciklus végéhez END LOOP tartozik. Az első sor kezeléséhez sem kell külön FETCH.
 
 **Próbáld ki.** Üres, egy- és kétsoros lekérdezésnél rendre 0, 1, 2 feldolgozást várj. A fejléc kiírása kívül lehet, ha egyszer kérik.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egyesével dolgozd fel a találatokat.”
+
+1. Először nézd meg a kurzor SELECT-jét két sorral. A felhasznált mezőknek legyen egyértelmű nevük.
+2. Kézi FETCH esetén az olvasás után rögtön ellenőrizd a %NOTFOUND értékét. Kurzoros FOR-nál a ciklus végzi az olvasást.
+3. Két találatból két feldolgozást várj. Ha az utolsó sor ismétlődik, nézd meg, hol van a kilépés a feldolgozáshoz képest.
+
+**Hasonló művelet korábbi lapon:** [ZH2 / 3. Projektfejléc és kurzoros névsor](../../ZH/zh2/03-3-projektfejlec-es-kurzoros-nevsor.md).

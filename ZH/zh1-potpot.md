@@ -39,3 +39,7 @@
 <a id="feladat-6"></a>
 
 [6. Darabszám és feltételes pontozás](zh1-potpot/07-6-darabszam-es-felteteles-pontozas.md)
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.

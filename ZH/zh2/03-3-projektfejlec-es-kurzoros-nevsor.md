@@ -16,3 +16,11 @@ Első sor a deklarációba, második a végrehajtható részbe kerül. Az r egy 
 **Önellenőrzés.** Próbáld létező, de résztvevő nélküli projekttel és hiányzó projekttel. Különböző konzolkimenetet vársz.
 
 [Részletesen: Kurzoros bejárás](../../PROGRAM/README.md#lepes-3) · [Értelmezési példa: „A kurzor kezelését az Oracle végezze”](../../PROGRAM/PELDAK.md#pelda-3)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egyesével dolgozd fel a találatokat.”
+
+1. Először nézd meg a kurzor SELECT-jét két sorral. A felhasznált mezőknek legyen egyértelmű nevük.
+2. Kézi FETCH esetén az olvasás után rögtön ellenőrizd a %NOTFOUND értékét. Kurzoros FOR-nál a ciklus végzi az olvasást.
+3. Két találatból két feldolgozást várj. Ha az utolsó sor ismétlődik, nézd meg, hol van a kilépés a feldolgozáshoz képest.

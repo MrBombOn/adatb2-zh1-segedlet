@@ -28,3 +28,7 @@ Ezeket a változatokat a megismert tananyagból állítottuk össze. Tanuláskor
 ### [TABLA](TABLA/README.md)
 
 - [Ideiglenes munkatábla élettartama](TABLA/ideiglenes.md)
+
+## Hogyan válassz aloldalt?
+
+Ezek külön gyakorlási lehetőségek. Válassz egy változatot, írd le, miben tér el az alapesettől, majd ugyanazon próbaadatokon számold ki mindkettő várt eredményét.

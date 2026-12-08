@@ -36,3 +36,11 @@ Előbb ellenőrizd a függőségeket és a futtató séma jogait. Az adatot mód
 <a id="lepes-4"></a>
 
 [4. Ütemező](lepesek/04-4-utemezo.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Összetett műveletek · feladatmondatok példákkal](PELDAK.md)

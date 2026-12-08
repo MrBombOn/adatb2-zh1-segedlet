@@ -16,3 +16,13 @@ Bal oldalon a céloszlop neve áll, jobb oldalon az új érték. Kapcsolt sor me
 **Önellenőrzés.** Két kapcsolt esemény mellett is csak egyszer emelkedjen az ár. A kapcsolattal nem rendelkező sor őrizze meg az értékét.
 
 [Részletesen: Célzott módosítás](../../ADAT/README.md#lepes-5) · [Értelmezési példa: „Növeld valamennyivel” és „legyen az új érték”](../../ADAT/PELDAK.md#pelda-3)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Azok értékét emeld, akiknek van kapcsolódó eseményük.”
+
+1. Külön SELECT-ben listázd ki az érintett szülőkulcsokat és a tervezett új értékeket.
+2. Számold ki egy soron kézzel: 120 tíz százalékkal növelve 132. Kétszeri növelés már más eredményt ad.
+3. Próbálj két kapcsolódó eseményt egyetlen szülőhöz. A feltétel ettől teljesül, de a százalékot egy módosításkor egyszer alkalmazd.
+
+**Hasonló művelet korábbi lapon:** [ZH1-POTPOT / 5. Összesített teljesítmény alapján frissítés](../zh1-potpot/06-5-osszesitett-teljesitmeny-alapjan-frissites.md).

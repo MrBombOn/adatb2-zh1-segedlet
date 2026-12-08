@@ -69,3 +69,7 @@ Kattints arra a fordulatra, amelyik a saját feladatodban is szerepel. A példá
 - „Oracle nyissa és zárja a megnevezett kurzort” → explicit kurzor `FOR` ciklusban. „Privát változó, az első használatkor” → package body és inicializáló blokk. [Kurzor és csomag](PLSQL.md#kurzor-és-csomag)
 - „Beszúráskor automatikus azonosító” → `SEQUENCE` és sortrigger. „Ne módosíthassa párhuzamosan” → `SELECT ... FOR UPDATE`. „Saját hibakód” → `RAISE_APPLICATION_ERROR` és szükség szerint `EXCEPTION_INIT`. [Triggerek és zárolás](HALADO.md#triggerek-és-zárolás)
 - „Futáskor összeálló lekérdezés”, „értékek paraméterként” → bind és `OPEN ... FOR ... USING`, változó szerkezetnél `DBMS_SQL`. „Ütemezve és kézzel is indítható” → `DBMS_SCHEDULER`. [Dinamikus SQL](HALADO.md#dinamikus-sql) · [Ütemezés](HALADO.md#ütemezés)
+
+## Alkalmazás gyakorlás közben
+
+Az „egy sor minden csoporthoz” mondatban a csoport a kimenet egysége. A „minden sor mellett” mondatban az eredeti tétel az egység. Ha ugyanezt az 5 és 7 értékkel próbálod, az elsőnél egy 12-es összeget, a másodiknál két tétel mellett külön-külön 12-t várj.

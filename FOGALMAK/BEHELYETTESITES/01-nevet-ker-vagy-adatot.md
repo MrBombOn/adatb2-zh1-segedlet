@@ -13,3 +13,11 @@
 | `GRANT <jog> TO <név>` | `CREATE SESSION`, `CREATE TYPE` | A jogosultság kulcsszavakból áll, a TO után felhasználó vagy szerep neve következik. |
 
 **Próba fejben.** A `SELECT nev` soronként az oszlop tartalmát adja. A `SELECT 'nev'` minden eredménysorban ugyanazt a három betűt adja. Mindkettő helyes szintaxis lehet, de teljesen más eredménnyel.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Azonosítót vagy szöveget vár ez a hely?”
+
+1. Nézd meg a megelőző kulcsszót. A FROM után létező adatforrást vár az Oracle.
+2. A SELECT listájában hasonlíts össze egy oszlopnevet és az ugyanabból a névből alkotott szövegliterált.
+3. Két különböző adatú soron próbáld. A literál mindkét sorban ugyanaz, az oszlop a sor saját értékét veszi fel.

@@ -21,3 +21,11 @@ A rangsort egy belső lekérdezésben képezd, a rangra egy külső szinten szű
 Pontok: 9, 9, 7. A rangok 1, 1, 2. Első helyre két sort várj. Ha a követelmény egyetlen nyertest kér, akkor kell előre meghatározott döntetlenfeloldás.
 
 [Alapfogalmak és helyőrzők](../../LEKERDEZES/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Minden tétel mellett legyen meg a saját csoporton belüli helye.”
+
+1. Külön jelöld a partíciókulcsot és a sorrendet. A sorrendbe csak olyan másodlagos kulcsot tegyél, amely a kért holtversenyt megőrzi vagy a kért módon feloldja.
+2. Két azonos pontszámnál dönts, hogy külön sorszámot vagy azonos helyezést kér a mondat.
+3. Indíts egy második csoportot. Az első sorszám ott ismét 1 legyen, az eredeti tételek darabszáma maradjon változatlan.

@@ -41,3 +41,11 @@ Adminisztrátori kapcsolatban nyiss SQL Window-t. Először ellenőrizd az ablak
 <a id="lepes-5"></a>
 
 [5. Ismételhető előkészítés](lepesek/05-5-ismetelheto-elokeszites.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Séma és jogosultság · feladatmondatok példákkal](PELDAK.md)

@@ -12,3 +12,13 @@
 **Kis próba.** Ha két független számozás 30-tól és 80-tól indul, a két táblába felváltva beszúrva külön sorozatot vársz: 30, 31 és 80, 81. Ha közös számlálót használsz, már az első körben eltér az eredmény. A szekvencia nem ígér hézagmentességet.
 
 **Hibakeresés.** NULL kulcs → futott-e a megfelelő eseményű sortrigger? Érvénytelen trigger → első fordítási hiba. Hiányzó szülő → az első tényleges kulcsok és a betöltés sorrendje. [Trigger szintaxisa](../../HALADO/README.md#lepes-1)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Az azonosító beszúráskor keletkezzen.”
+
+1. Táblánként ellenőrizd, melyik kulcsot és melyik szekvenciát párosítod. A kezdőértéket még betöltés előtt állítsd be.
+2. A sortrigger fordítását az első INSERT előtt ellenőrizd. A NEXTVAL próbából történő meghívása is elfogyaszt egy értéket.
+3. Az első ténylegesen beszúrt sort kérdezd le. Utána nézd meg, hogy a kapcsolt tesztsor ugyanarra a kulcsra mutat-e.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 1. Automatikus kulcsok a betöltés előtt](../proba3/01-1-automatikus-kulcsok-a-betoltes-elott.md).

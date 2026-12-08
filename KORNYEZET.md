@@ -24,3 +24,7 @@ ORDER BY type, sequence;
 ~~~
 
 **Hibakeresés.** ORA-00942 esetén kapcsolat, séma, objektumnév és jogosultság. ORA-00904 esetén oszlop vagy alias. ORA-02291 esetén hiányzó szülőkulcs. ORA-01031 esetén szükséges jog vagy kvóta. PLS- hibánál olvasd el az első fordítási hibát és a jelzett sor előtti utasítást is. Az intézményi menüpontok vagy gyorsbillentyűk kliensverzió és beállítás szerint eltérhetnek.
+
+## Alkalmazás gyakorlás közben
+
+Kapcsolódás után SQL Window-ban először SELECT USER FROM dual segítségével azonosítsd a felhasználót. Egyetlen ismert lekérdezéssel próbáld az F8 futtatást. Tárolt egység fordítása után a USER_ERRORS eredményét is nézd meg, majd külön teszthívással figyeld a kimenetet.

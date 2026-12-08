@@ -41,3 +41,11 @@ Azonosítsd a forrást, a cél táblát és az érintett sorok kulcsát. Írás 
 <a id="lepes-5"></a>
 
 [5. Célzott módosítás](lepesek/05-5-celzott-modositas.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Adatmódosítás és dátumok · feladatmondatok példákkal](PELDAK.md)

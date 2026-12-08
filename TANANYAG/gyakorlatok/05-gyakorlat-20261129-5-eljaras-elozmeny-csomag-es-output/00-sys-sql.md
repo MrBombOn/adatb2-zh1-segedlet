@@ -14,3 +14,18 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 - **SELECT**. Írd fel, mit jelent egy eredménysor. A szűrés és a kapcsolások után ellenőrizd a darabszámot.
 
 **Visszaellenőrzés.** Írd fel egy bemenet, állapot vagy deklaráció megváltoztatása előtt a várt hatást. Hasonlítsd össze a tényleges fordítási állapottal vagy kimenettel.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Melyik kapcsolatból induljon a kiadott script?”
+
+1. A saját példány elejétől keresd ki a kapcsolatváltásokat, a létrehozandó objektumokat és a szükséges jogokat.
+2. Jelöld meg, hol ér véget az előkészítés és hol kezdődik a vizsgált új művelet. A teljes szkript indítása előtt nézd meg, mit változtatna a már meglévő adatokon.
+3. Az előkészítés után USER és USER_OBJECTS alapján ellenőrizd a sémát és egy elvárt objektumot. Ezután a témához tartozó kisebb fájllal folytasd.
+
+**A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
+
+- `EXECUTE IMMEDIATE` – a futáskor összeállított utasítás végrehajtása.
+- `CREATE USER` – a felhasználó létrehozása.
+- `GRANT` – jogok kiosztása.
+- `CREATE TABLE` – a táblák definiálása.

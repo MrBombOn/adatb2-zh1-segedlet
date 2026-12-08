@@ -13,3 +13,13 @@ Nullaparaméteres konstruktor esetén a fejléc és a törzs ne tartalmazzon for
 **További fogalmak.** Lokális `RECORD` és `%ROWTYPE` PL/SQL sorstruktúra. SQL-ben típus tárolásához sémaobjektum kell. SQL objektumtípus öröklése `NOT FINAL` szülővel és `UNDER` altípussal. CLOB nagy szöveghez való. `DBMS_LOB.GETLENGTH` méret, `DBMS_LOB.SUBSTR` rövid olvasás, ideiglenes LOB-ot a használat után szabadíts fel.
 
 [Oracle 11gR2 PL/SQL Language Reference](https://docs.oracle.com/cd/E11882_01/appdev.112/e25519/toc.htm) · [Oracle Object-Relational Developer’s Guide](https://docs.oracle.com/cd/E11882_01/appdev.112/e11822/toc.htm)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy vagy több rekordot objektumlistában adj vissza.”
+
+1. Határozd meg egyetlen elem típusát. Egy forrássor kerüljön egy megfelelő típusú listaelembe.
+2. Üres eredményre külön írd fel, inicializált üres listát, NULL-t vagy jelzőelemet kérnek-e. A lista darabszáma ezt megkülönbözteti.
+3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
+
+**Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).

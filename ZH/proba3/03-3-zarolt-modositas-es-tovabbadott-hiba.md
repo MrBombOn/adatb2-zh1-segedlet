@@ -16,3 +16,11 @@ A FOR UPDATE az érintett rekordot kiválasztó SELECT végére kerül. A külö
 **Önellenőrzés.** Két külön kapcsolatból ugyanazt a sort próbáld módosítani. Sikertelen validáláskor nézd meg a tárolt értéket és a hívóhoz jutó hibakódot.
 
 [Részletesen: Zárolás és hiba](../../HALADO/README.md#lepes-2) · [Értelmezési példa: „Más tranzakció ne módosíthassa” és „dobd tovább”](../../HALADO/PELDAK.md#pelda-2)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Másik tranzakció ne tudja közben átírni.”
+
+1. Válassz ki egy azonosítót két külön munkamenethez. Az elsőben a célzott sor olvasásával együtt kérd a zárat.
+2. A másodikból ugyanazt a kulcsot próbáld meg. A NOWAIT azonnal jelez, a sima zárolás várakozhat.
+3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.

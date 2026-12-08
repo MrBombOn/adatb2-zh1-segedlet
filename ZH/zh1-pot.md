@@ -39,3 +39,7 @@
 <a id="feladat-6"></a>
 
 [6. Nulla darab, szövegszűrés és felső küszöb](zh1-pot/07-6-nulla-darab-szovegszures-es-felso-kuszob.md)
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.

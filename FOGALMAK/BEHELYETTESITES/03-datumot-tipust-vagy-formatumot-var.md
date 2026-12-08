@@ -11,3 +11,13 @@
 | Változó hosszú szöveg | `VARCHAR2(80 CHAR)` | A 80 karakterkapacitás. A CHAR kulcsszó itt hosszegység. |
 | Szám pontossággal | `NUMBER(5,2)` | Összesen öt számjegy, ebből kettő tizedes. 999.99 elfér, 1000.00 nem. |
 | Táblatérkvóta | `QUOTA 20M ON users` | A 20M méret, a users létező táblatér neve. A helyi beállítást ellenőrizd. |
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy adott nap előtt vagy után.”
+
+1. Írd fel az időegységet. Egy nap kezdete, egy pontos időpillanat és egy naptári hónap eltérő határ.
+2. Rajzolj három pontot: közvetlenül a határ előtt, pontosan rajta, közvetlenül utána. Rendelj mindegyikhez célágat.
+3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
+
+**Hasonló művelet korábbi lapon:** [ZH1 / 6. Dátum szerinti szétválogatás](../../ZH/zh1/06-6-datum-szerinti-szetvalogatas.md) · [ZH1-POTPOT / 3. Adatok relatív dátumokkal](../../ZH/zh1-potpot/04-3-adatok-relativ-datumokkal.md).

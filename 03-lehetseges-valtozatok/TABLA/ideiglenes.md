@@ -21,3 +21,11 @@ A global temporary table ezen változatánál a saját session adatai commit ut�
 A kapcsolat beszúr két sort és commitol. Ugyanott a választott opciótól függően 2 vagy 0 sor marad. B üresen indul akkor is, ha A még nyitva van.
 
 [Alapfogalmak és helyőrzők](../../TABLA/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „A köztes sorok csak a feldolgozás alatt éljenek.”
+
+1. Válassz munkamenethez vagy tranzakcióhoz kötött élettartamot a feladat elvárt viselkedése alapján.
+2. Ugyanabban a kapcsolatban commit előtt és után is számold meg a saját sorokat.
+3. Új kapcsolatban is ellenőrizd a táblát. A definíció közös, az ideiglenes sorok a saját munkamenethez tartoznak.

@@ -21,3 +21,11 @@ MINUS az elsőben maradó különböző sorokhoz, INTERSECT a közösekhez. A k�
 A bemenet 2, 2, 5 és 5, 7. A különbség az első irányban egyetlen 2, fordítva egyetlen 7. A metszet 5.
 
 [Alapfogalmak és helyőrzők](../../LEKERDEZES/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Az egyik listában van, a másikban nincs.”
+
+1. Mindkét oldalon ugyanazt az üzleti azonosítót és azonos számú, kompatibilis oszlopot válassz.
+2. A két oldal sorrendjét a kérdés iránya dönti el. A MINUS a bal oldal különböző, jobb oldalon hiányzó sorait adja.
+3. A 4, 4, 9 és a 9, 12 listákból balról jobbra csak 4 várható. A duplikált előfordulás egyszer jelenik meg.

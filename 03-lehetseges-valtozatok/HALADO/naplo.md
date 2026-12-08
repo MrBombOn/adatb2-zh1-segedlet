@@ -21,3 +21,11 @@ PRAGMA AUTONOMOUS_TRANSACTION;
 A fő tranzakció módosít egy sort, a napló saját rekordját commitolja, majd a fő tranzakció rollbackel. A naplóbejegyzés megmaradhat, az üzleti módosítás visszavonódik.
 
 [Alapfogalmak és helyőrzők](../../HALADO/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Maradjon meg a hiba nyoma a fő tranzakció visszavonása után.”
+
+1. Külön írd fel az üzleti változást és a naplóbejegyzést.
+2. Az autonóm napló saját tranzakciójában kezeld a naplóírás lezárását.
+3. A fő tranzakció visszavonása után új kapcsolatból kérdezd le külön az üzleti sort és a naplót.

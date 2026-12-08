@@ -44,3 +44,7 @@
 <a id="feladat-8"></a>
 
 [8. Utolsó megfelelő szülő az összes gyerekével](zh1/08-8-utolso-megfelelo-szulo-az-osszes-gyerekevel.md)
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.

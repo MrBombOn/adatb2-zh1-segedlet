@@ -16,3 +16,11 @@ A c és f a táblák rövid neve. A hiányzó kulcsot a WHEN NOT MATCHED THEN IN
 **Önellenőrzés.** Közvetlenül létrehozás után nulla sort vársz. Az első feltöltés után a forrás darabszámát, a második után ugyanannyit. Csak a feltöltést ismételd.
 
 [Részletesen: Csak hiányzó kulcs](../../ADAT/README.md#lepes-3) · [Értelmezési példa: „Egyszerre több sort” és „ha már megvan”](../../ADAT/PELDAK.md#pelda-1)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Csak azokat vedd át, amelyek még hiányoznak.”
+
+1. Kulcsokkal számolj: ha a forrás 2 és 3, a cél 2, pontosan a 3-as szúrandó be.
+2. Az ON feltételbe az azonosság üzleti kulcsát tedd. A leírás vagy más változó adat egyeztetési feltétellé tétele téves új sort eredményezhet.
+3. Másodszorra azonos bemenettel nulla új sort várj. A már meglévő 2-es egy nem kulcs mezője is maradjon meg, ha kizárólag beszúrást kértek.

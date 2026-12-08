@@ -8,3 +8,12 @@
 - [„Más tranzakció ne módosíthassa” és „dobd tovább”](02-mas-tranzakcio-ne-modosithassa-es-dobd-tovabb.md)
 - [„Paraméterezve, futás közben”](03-parameterezve-futas-kozben.md)
 - [„Ütemezve” és „kézzel is indítható”](04-utemezve-es-kezzel-is-indithato.md)
+
+## Hogyan válassz aloldalt?
+
+Olvasd el a feladatban az igét és a megszorító szavakat is. A hozzájuk illő mondatot nyisd meg, majd vesd össze a példában várt eredményt a saját feladatod kimenetével.
+
+**Két belépési pont**
+
+- [„A betöltő szkript érintetlenül futtatható legyen”](01-a-betolto-szkript-erintetlenul-futtathato-legyen.md)
+- [„Más tranzakció ne módosíthassa” és „dobd tovább”](02-mas-tranzakcio-ne-modosithassa-es-dobd-tovabb.md)

@@ -11,3 +11,13 @@ A szekvencia kezdete `START WITH <kezdet>`, lépésköze `INCREMENT BY <lépés>
 **Védd a sort a tranzakció végéig.** Keresd ki elsőként a célrekordot `SELECT t.<oszlop> INTO v_regi FROM <tabla> t WHERE t.<pk> = p_id FOR UPDATE;` lekérdezéssel. A `FOR UPDATE NOWAIT` rögtön jelez foglaltságnál, a `WAIT <másodperc>` korlátozza a várakozást. Validálj és módosíts ugyanabban a tranzakcióban. Ha a tranzakció a hívóé, az zárja le. Két külön kapcsolatban teszteld, ellenőrizd a sessionök elkülönülését. Commit vagy rollback után a második kapcsolat haladhat. Több sor zárásánál következetes sorrend csökkenti a deadlock esélyét.
 
 **Saját hibák.** A csomag fejlécében például `e_invalid EXCEPTION;` és `PRAGMA EXCEPTION_INIT(e_invalid, -20111);`. Váltsd ki `RAISE_APPLICATION_ERROR(-20111, '<uzenet>');` hívással. A tartomány −20999 és −20000 közötti. A várt hibát kezeld saját ágban. A váratlan hibát naplózhatod `SQLCODE`, `SQLERRM` és `DBMS_UTILITY.FORMAT_ERROR_BACKTRACE` adatokkal. Kivételblokkban a paramétereket, az egység nevét és a hibát a feladat szerint add hozzá. A `RAISE;` megőrzi az elkapott hibát. Egy már leképezett üzleti hibát ne fedjen el a túl széles `WHEN OTHERS`. Ha a feladat külön általános kódot kér, a saját kivételeket előtte kezeld. Az autonóm naplótranzakció külön commitol vagy rollbackel, így túlélheti a fő tranzakció visszagörgetését. Ne próbáljon a fő tranzakció által fogott sorhoz férni.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Másik tranzakció ne tudja közben átírni.”
+
+1. Válassz ki egy azonosítót két külön munkamenethez. Az elsőben a célzott sor olvasásával együtt kérd a zárat.
+2. A másodikból ugyanazt a kulcsot próbáld meg. A NOWAIT azonnal jelez, a sima zárolás várakozhat.
+3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).

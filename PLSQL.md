@@ -17,3 +17,12 @@ Az SQL azt írja le, milyen adat kell. A PL/SQL-ben változó, elágazás, ciklu
 <a id="objektumok-és-kollekciók"></a>
 
 [Objektumok és kollekciók](FOGALMAK/PLSQL/03-objektumok-es-kollekciok.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Első lépések PL/SQL Developerben](KORNYEZET.md)
+- [Haladó Oracle 11g](HALADO.md)

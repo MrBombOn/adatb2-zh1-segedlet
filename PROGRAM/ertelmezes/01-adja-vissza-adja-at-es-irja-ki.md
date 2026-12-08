@@ -11,3 +11,11 @@ DBMS_OUTPUT.PUT_LINE(<kifejezes>);
 **A kódrészlet olvasása.** A kifejezés helyére kerülhet változó vagy összefűzött szöveg. Ez a hívás nem tölti ki automatikusan az OUT változót. A tesztablakban kapcsold be a DBMS Output megjelenítését.
 
 **Próbáld ki.** OUT esetén a hívás után jelenítsd meg a hívó változóját. Függvénynél ellenőrizd a RETURN értéket minden ágon.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Adja vissza az értéket, vagy írja ki?”
+
+1. A függvény deklarált visszatérési típusát, az eljárás OUT paraméterét és a konzolos üzenetet jelöld három külön kimenetként.
+2. OUT paraméterhez írható hívói változót adj. Kiírásnál nyisd meg a megfelelő kapcsolat outputját.
+3. A hívás után olvasd vissza az eredményt onnan, ahová a feladat kéri. A megjelent üzenet önmagában nem igazolja, hogy az OUT érték beállt.

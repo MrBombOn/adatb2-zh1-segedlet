@@ -15,3 +15,13 @@ A negatív hónapszám visszafelé számol. A napi pontossághoz TRUNC használh
 **Önellenőrzés.** Készíts egy határ előtti és egy határ utáni próbát. A két cél kulcshalmaza legyen diszjunkt. Ellenőrizd az egyenlő határ esetét is.
 
 [Részletesen: Dátum alapján szétválogatás](../../ADAT/README.md#lepes-4) · [Értelmezési példa: „Félévnél régebbi” és „a mai nap”](../../ADAT/PELDAK.md#pelda-2)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy adott nap előtt vagy után.”
+
+1. Írd fel az időegységet. Egy nap kezdete, egy pontos időpillanat és egy naptári hónap eltérő határ.
+2. Rajzolj három pontot: közvetlenül a határ előtt, pontosan rajta, közvetlenül utána. Rendelj mindegyikhez célágat.
+3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
+
+**Hasonló művelet korábbi lapon:** [ZH1-POTPOT / 3. Adatok relatív dátumokkal](../zh1-potpot/04-3-adatok-relativ-datumokkal.md).

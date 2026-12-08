@@ -9,3 +9,13 @@
 5. **Kézi próba és háttérfutás.** Kézi indítás után ellenőrizd a konkrét sorokat. Háttérfutásnál nézd meg a USER_SCHEDULER_JOB_RUN_DETAILS hibáit és státuszát. A tesztablak DBMS_OUTPUT kimenete a saját munkamenethez kötődik.
 
 **Leggyakoribb téves siker.** A rutin kiír egy hibaüzenetet, majd normálisan befejeződik. A Scheduler sikeres befejezést láthat. Ha hibás státuszt is vársz, az üzenet mellett tovább kell adni a kivételt. [Ütemező részletes lépések](../../HALADO.md#ütemezés)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Fusson ütemezve, és próbálható legyen kézzel.”
+
+1. Előbb a művelet SELECT alapú előnézetét készítsd el, hogy ismerd a módosítható kulcsokat.
+2. Teszteld külön a tárolt rutint és a job kézi indítását. Írd fel, melyik séma a job tulajdonosa és milyen jogosultságot igényel.
+3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 5. Ütemezett állapotváltás és kézi próba](../proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md).

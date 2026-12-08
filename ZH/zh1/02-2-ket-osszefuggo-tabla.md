@@ -18,3 +18,13 @@ A zárójelben oszlopnév és típus párok állnak. Az utolsó pár után nincs
 **Önellenőrzés.** Minden kért mező pontosan egy helyen szerepeljen. A kötelező név kihagyása váltson ki hibát.
 
 [Részletesen: Oszlopdefiníció](../../TABLA/README.md#lepes-1) · [Értelmezési példa: „Tároljuk” és „egy elemhez több esemény tartozhat”](../../TABLA/PELDAK.md#pelda-1)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Melyik táblában tároljam ezt az adatot?”
+
+1. Írj két külön eseményt ugyanahhoz az eszközhöz. Jelöld, mely tulajdonság marad közös és melyik változik eseményenként.
+2. Rendelj oszloptípust a tárolt jelentéshez. A `0012` kód szövegként megtartja a vezető nullákat.
+3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
+
+**Hasonló művelet korábbi lapon:** [ZH1-POT / 1. Szülő és eseménytábla](../zh1-pot/02-1-szulo-es-esemenytabla.md) · [ZH1-POTPOT / 1. Mezőtípusok kiválasztása](../zh1-potpot/02-1-mezotipusok-kivalasztasa.md).

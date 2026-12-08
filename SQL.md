@@ -19,3 +19,12 @@
 <a id="nézetek-és-sémaobjektumok"></a>
 
 [Nézetek és sémaobjektumok](FOGALMAK/SQL/04-nezetek-es-semaobjektumok.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Feladatmondatból művelet](FELISMERES.md)
+- [Gyakorlás az összpótra](GYAKORLAS.md)

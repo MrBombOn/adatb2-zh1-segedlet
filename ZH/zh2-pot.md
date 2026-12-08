@@ -24,3 +24,7 @@
 <a id="feladat-4"></a>
 
 [4. Költség, kategória és módosítás](zh2-pot/04-4-koltseg-kategoria-es-modositas.md)
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.

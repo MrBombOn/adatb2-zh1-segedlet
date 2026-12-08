@@ -37,3 +37,7 @@ A tényleges ZH3, a ZH3 pót és az összpót eredeti feladatsora a feldolgozott
 - **80–90. perc.** Fordítási állapot, várt kimenet, fájlok és csomagolás. Az éles ZH-n az aktuális instrukció határozza meg a formát.
 
 Az első 90 perces kör után helyezd sorrendbe a hibákat pontvesztés és ismétlődés szerint. A következő napon írd újra a két leggyengébb mintát fejből. Utolsó körben gyakorolj a pontosan engedélyezett forrásokkal és az adott alkalom hálózati feltételeihez igazítva.
+
+## Alkalmazás gyakorlás közben
+
+Első körben nyitott segédlettel írd le a feladat kimenetét és egy határesetet. Második körben azonos logikát próbálj eltérő számokkal vagy kapcsolatokkal. Harmadik körben önállóan oldd meg üres fájlból, majd a várt eredménnyel hasonlítsd össze.

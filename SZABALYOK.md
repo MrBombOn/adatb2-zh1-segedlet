@@ -12,3 +12,7 @@
 Források: a kurzus ZH-szabályzata, a november 20-i intézményi tájékoztató és a [MIK MATRIX tantárgyleírás](https://mikmatrix.mik.pte.hu/Scenes/29950/description).
 
 A 40%-os küszöb a teljes összetett pótra vonatkozik. A tényleges pontozási bontást a feladatlap adja meg.
+
+## Alkalmazás gyakorlás közben
+
+Gyakorlás előtt keresd meg a fájlok és a beadás szabályát. Az éles alkalom előtt ellenőrizd az aktuális oktatói utasítást. Ha bizonytalan vagy egy eszközben, még a kezdés előtt tisztázd a használatát.

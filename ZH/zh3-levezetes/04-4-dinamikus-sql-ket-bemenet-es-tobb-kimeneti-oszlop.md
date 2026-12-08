@@ -12,3 +12,13 @@
 **Példa idegen adatokkal.** Tegyük fel, hogy a kapcsolati állapot és egy mérési küszöb a bemenet. Azonos állapotú 4, 5 és 6 értékből „5-nél nagyobb” esetén csak a 6 kerül be, „legalább 5” esetén kettő. A kiolvasott időpontot DATE változóba, a nevet szöveges változóba fogadd. Ha az oszlopok sorrendje felcserélődik, lehet konverziós hiba vagy megtévesztő kimenet.
 
 **Mikor más az órai példa?** A metaadat alapján változó oszlopneveket előállító gyakorlatban a SQL szerkezete is változik. A ZH-próbában az értékek kötése a kérdés. [Bindok és kurzorok](../../HALADO.md#dinamikus-sql)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Az értéket futáskor add át.”
+
+1. Készíts két rövid listát. Az elsőben a bindhelyekhez tartozó bemenetek, a másodikban a SELECT oszlopaihoz tartozó célváltozók legyenek.
+2. Paraméterként add át az értékeket. Oszlop- vagy táblanevet az ellenőrzött szerkezetből válassz, mivel értékbind erre nem alkalmas.
+3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).

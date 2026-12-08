@@ -11,3 +11,13 @@ A cél és a forrás megnevezése `MERGE INTO <cél> c USING <forrás> f`. A `c`
 - **Szétválogatás.** `INSERT FIRST WHEN <feltetel> THEN INTO <cel1> (...) VALUES (...) ELSE INTO <cel2> (...) VALUES (...) SELECT ... FROM <forras>`. `FIRST` az első illeszkedő ágat használja. `ALL` minden illeszkedő ágba beszúr. A SELECT-ben nevezd el az ágakban használt kifejezéseket. NULL és határnap legyen a tesztben.
 - **Százalékos frissítés.** Növelésnél `SET <ertek> = <ertek> * (1 + <szazalek>/100)`. `WHERE EXISTS (SELECT 1 FROM <gyerek> g WHERE g.<fk> = a.<pk>)` a kapcsolattal rendelkező sorokat választja. Összeg szerinti frissítéshez előbb képezz egy forrást `GROUP BY <fk> HAVING SUM(...) >= ...` használatával. Ebből lehet illeszkedő ágú `MERGE`-et vagy korrelált `UPDATE`-et készíteni. Teszteld az egyenlő határt és a pár nélküli sort.
 - **Törlés.** Ugyanazzal a WHERE-rel előbb SELECT. Ezután `DELETE FROM <tabla> WHERE <feltetel>`. `TRUNCATE` DDL, azonnali tranzakciós következményekkel. Gyakorláskor `SAVEPOINT <pont>`, változtatás, ellenőrzés, majd `ROLLBACK TO <pont>` vagy `COMMIT`.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Azok értékét emeld, akiknek van kapcsolódó eseményük.”
+
+1. Külön SELECT-ben listázd ki az érintett szülőkulcsokat és a tervezett új értékeket.
+2. Számold ki egy soron kézzel: 120 tíz százalékkal növelve 132. Kétszeri növelés már más eredményt ad.
+3. Próbálj két kapcsolódó eseményt egyetlen szülőhöz. A feltétel ettől teljesül, de a százalékot egy módosításkor egyszer alkalmazd.
+
+**Hasonló művelet korábbi lapon:** [ZH1-POT / 4. Kapcsolattól függő áremelés](../../ZH/zh1-pot/05-4-kapcsolattol-fuggo-aremeles.md) · [ZH1-POTPOT / 5. Összesített teljesítmény alapján frissítés](../../ZH/zh1-potpot/06-5-osszesitett-teljesitmeny-alapjan-frissites.md).

@@ -21,3 +21,11 @@ A belső keresés az aktuális szülő kulcsára hivatkozzon. Kapcsolat nélkül
 A-nak csak jó eseménye van, B-nek hibás is, C-nek semmilyen. A „nincs hibás” feltételhez A és C tartozik.
 
 [Alapfogalmak és helyőrzők](../../LEKERDEZES/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Nincs piros jelzésű eseménye.”
+
+1. Írd fel az aktuális szülőhöz tartozó események kulcsait.
+2. Csak a tiltott állapotú eseményeket keresd meg a belső lekérdezésben.
+3. Piros nélküli és teljesen üres szülő is bekerül. Egy piros esemény már kizárja a szülőt.

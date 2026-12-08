@@ -11,3 +11,13 @@ A megnyitás alakja `OPEN <kurzor> FOR <sql_szöveg> USING <értékek>;`. Egy so
 Kivételágban `IF v_cur%ISOPEN THEN CLOSE v_cur; END IF;`, majd a feladat szerinti hibajelzés vagy `RAISE;`. A FETCH utáni kilépés a feldolgozás előtt legyen. Dinamikus SQL-ben az értékbindok sorrendje a helyőrzők megjelenési sorrendjét követi. Kis, ismert alakú eredményhez használható még az `EXECUTE IMMEDIATE ... BULK COLLECT INTO ... USING ...`.
 
 **Változó oszlopszerkezet.** `DBMS_SQL.OPEN_CURSOR` → `PARSE` → `BIND_VARIABLE` → szükség esetén `DESCRIBE_COLUMNS` → `DEFINE_COLUMN` → `EXECUTE` → amíg `FETCH_ROWS > 0`, `COLUMN_VALUE` → `CLOSE_CURSOR`. A `DEFINE_COLUMN` és `COLUMN_VALUE` típusát egyeztesd. Kivételnél csak a megnyitott kurzort zárd, majd add tovább a hibát. Tesztbe tegyél aposztrófot tartalmazó bindértéket, nulla, egy és több találatot.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Az értéket futáskor add át.”
+
+1. Készíts két rövid listát. Az elsőben a bindhelyekhez tartozó bemenetek, a másodikban a SELECT oszlopaihoz tartozó célváltozók legyenek.
+2. Paraméterként add át az értékeket. Oszlop- vagy táblanevet az ellenőrzött szerkezetből válassz, mivel értékbind erre nem alkalmas.
+3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).

@@ -9,3 +9,13 @@
 A létrehozó hívás `DBMS_SCHEDULER.CREATE_JOB(...)`. Eljárás futtatásához a `job_type` értéke `'STORED_PROCEDURE'`, a `job_action` a tárolt eljárás neve. Az ismétlést a `repeat_interval` határozza meg. Kézi indításnál a `RUN_JOB` hívás `use_current_session => TRUE` argumentuma a hívó munkamenetében futtat.
 
 A szükséges sorrendet és gyakoriságot a feladat adja meg. Teszt után `DBMS_SCHEDULER.ENABLE('<job>')` csak akkor kell, ha a rendszeres futás része a feladatnak. A futtató felhasználó és a job tulajdonosa jogosultságait is nézd meg.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Fusson ütemezve, és próbálható legyen kézzel.”
+
+1. Előbb a művelet SELECT alapú előnézetét készítsd el, hogy ismerd a módosítható kulcsokat.
+2. Teszteld külön a tárolt rutint és a job kézi indítását. Írd fel, melyik séma a job tulajdonosa és milyen jogosultságot igényel.
+3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 5. Ütemezett állapotváltás és kézi próba](../../ZH/proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md).

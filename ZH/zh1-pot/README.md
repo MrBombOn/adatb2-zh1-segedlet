@@ -11,3 +11,12 @@
 - [4. Kapcsolattól függő áremelés](05-4-kapcsolattol-fuggo-aremeles.md)
 - [5. Csoportösszeg és sorszám minden sor mellett](06-5-csoportosszeg-es-sorszam-minden-sor-mellett.md)
 - [6. Nulla darab, szövegszűrés és felső küszöb](07-6-nulla-darab-szovegszures-es-felso-kuszob.md)
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.
+
+**Két belépési pont**
+
+- [0. Séma és jogok](01-0-sema-es-jogok.md)
+- [1. Szülő és eseménytábla](02-1-szulo-es-esemenytabla.md)

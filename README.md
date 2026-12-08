@@ -46,3 +46,12 @@
 A `<tabla>`, `<oszlop>`, `<feltetel>` az adott feladat adataival helyettesítendő. A csúcsos zárójelek jelölések. Az objektum nevét a feladatból vagy az adatszótárból vedd. Ha értéket adsz meg, használj a típusnak megfelelő literált, például `42`, `'minta'` vagy `DATE '2026-12-01'`. A `:p` dinamikus SQL-ben bind helye, az értéke a `USING` után érkezik.
 
 Minden feladat előtt írd le magadnak, mi az eredmény: tábla, lekérdezés, függvényérték, kimeneti paraméter, konzolos sor vagy módosított adat. Utána próbálj ki legalább egy normál és egy határesetet.
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Mi kerülhet a helyőrzőbe?](BEHELYETTESITES.md)
+- [Tananyagmutató](TANANYAG.md)

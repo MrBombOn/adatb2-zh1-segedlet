@@ -11,3 +11,13 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 - [04_dog_manager_deadlock.pdc](04-dog-manager-deadlock-pdc.md)
 - [05_table.sql](05-table-sql.md)
 - [06_dog_change_owner.prc](06-dog-change-owner-prc.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Másik tranzakció ne tudja közben átírni.”
+
+1. Válassz ki egy azonosítót két külön munkamenethez. Az elsőben a célzott sor olvasásával együtt kérd a zárat.
+2. A másodikból ugyanazt a kulcsot próbáld meg. A NOWAIT azonnal jelez, a sima zárolás várakozhat.
+3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../../ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).

@@ -15,3 +15,11 @@ DBMS_LOB.SUBSTR(<clob>, <hossz>, <kezdo_pozicio>)
 ```
 
 A hossz itt a kért karakterek száma, a kezdőpozíció 1-től számít. Az ABCDE szövegben 2 karakter a 3. pozíciótól CD. Hosszhoz GETLENGTH, részszöveg helyéhez INSTR használható. A találat hiányát és a NULL bemenetet külön vizsgáld.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Nagy szövegben keress, vagy csak egy részét jelenítsd meg.”
+
+1. Döntsd el, hogy a kimenet hossz, kezdőpozíció vagy maga a részszöveg. Ezek három különböző típusú kérés.
+2. A DBMS_LOB.SUBSTR argumentumainál a kért hossz megelőzi az 1-től induló pozíciót. CLOB-nál karakterekben gondolkozz.
+3. Az ABCDEF mintából a negyedik karaktertől kért kettő DE. Próbálj a szöveg végénél induló olvasást is.

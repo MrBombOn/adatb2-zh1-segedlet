@@ -21,3 +21,11 @@ Tedd a SAVEPOINT-ot az első módosítás után. A második után állj vissza e
 Kezdetben 5 és 8. Módosítások után 6 és 10. Mentési pontra visszaállva 6 és 8 a várt állapot a saját kapcsolatban.
 
 [Alapfogalmak és helyőrzők](../../ADAT/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Meddig kell visszavonni a változásokat?”
+
+1. Módosíts két külön kulcsot, az első után jelölj ki mentési pontot.
+2. A második módosítás után ellenőrizd mindkét új értéket, majd térj vissza a pontra.
+3. Az első módosítás a saját kapcsolatban megmarad. Egy köztes COMMIT megszüntetné a mentési pontot.

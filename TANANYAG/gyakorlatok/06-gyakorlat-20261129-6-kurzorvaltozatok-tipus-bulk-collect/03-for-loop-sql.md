@@ -11,3 +11,15 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 - **DBMS_OUTPUT**. Futtatáskor az adott kapcsolat outputját figyeld. Külön vizsgáld a visszatérési értéket.
 
 **Visszaellenőrzés.** Írd fel egy bemenet, állapot vagy deklaráció megváltoztatása előtt a várt hatást. Hasonlítsd össze a tényleges fordítási állapottal vagy kimenettel.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Ismételd meg a műveletet megadott alkalommal.”
+
+1. Keresd ki a ciklus kezdő és végértékét.
+2. Kövesd az első két iterációban a ciklusváltozó értékét.
+3. Számold meg a műveleteket egyetlen iterációt adó tartomány esetén is.
+
+**A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
+
+- `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.

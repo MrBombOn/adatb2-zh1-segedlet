@@ -15,3 +15,13 @@ A szabály lehet PRIMARY KEY (<id>), UNIQUE (<nev>), CHECK (<ertek> > 0) vagy FO
 **Önellenőrzés.** Nézd meg a szabályok nevét a USER_CONSTRAINTS nézetben. A nulla távolságot próbáld ki.
 
 [Részletesen: Kulcs vagy ellenőrzés](../../TABLA/README.md#lepes-2) · [Értelmezési példa: „Kötelező”, „egyedi”, „pozitív”](../../TABLA/PELDAK.md#pelda-2)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Csak megengedett érték legyen, minden szabálynak legyen neve.”
+
+1. Írj minden szabályhoz egy adatot, amely átlépné. A duplikált azonosító és a hiányzó szülő két külön próba.
+2. A saját megszorításnevet a CONSTRAINT után írd, majd a kulcsot vagy a feltételt a szabály típusához illeszd.
+3. Idegen kulcsnál előbb legyen hivatkozható szülőkulcs. Próbálj érvényes szülőt, majd ugyanabban a gyermekmezőben egy nem létező kulcsot.
+
+**Hasonló művelet korábbi lapon:** [ZH1 / 3. Névvel ellátott megszorítások](../zh1/03-3-nevvel-ellatott-megszoritasok.md) · [ZH1-POT / 2. Kulcs, egyediség és névhossz](../zh1-pot/03-2-kulcs-egyediseg-es-nevhossz.md).

@@ -15,3 +15,13 @@ A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú ob
 **Önellenőrzés.** Három próba kell: ismeretlen kulcs, ismert kulcs esemény nélkül, ismert kulcs több eseménnyel. Vizsgáld a lista hosszát és tartalmát is.
 
 [Részletesen: Objektumok listája](../../TIPUS/README.md#lepes-2) · [Értelmezési példa: „Listát adjon vissza” és „pontosan egy jelzőelem”](../../TIPUS/PELDAK.md#pelda-2)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy vagy több rekordot objektumlistában adj vissza.”
+
+1. Határozd meg egyetlen elem típusát. Egy forrássor kerüljön egy megfelelő típusú listaelembe.
+2. Üres eredményre külön írd fel, inicializált üres listát, NULL-t vagy jelzőelemet kérnek-e. A lista darabszáma ezt megkülönbözteti.
+3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
+
+**Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../zh2/02-2-dolgozohoz-tartozo-objektumlista.md).

@@ -27,3 +27,11 @@ Előbb nézd meg a helyőrző két szomszédját. A `FROM` után adatforrás ál
 <a id="halado"></a>
 
 [Dinamikus SQL, alkalmazáshiba és job](FOGALMAK/BEHELYETTESITES/05-dinamikus-sql-alkalmazashiba-es-job.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [Tananyagmutató](TANANYAG.md)

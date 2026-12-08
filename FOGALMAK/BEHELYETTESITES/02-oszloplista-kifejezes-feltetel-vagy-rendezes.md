@@ -10,3 +10,11 @@
 - `ORDER BY <rendezés>` például `ertek DESC, id ASC`. Először a nagyobb érték kerül előre, egyezéskor a kisebb azonosító. A `LISTAGG(nev, ' / ')` második argumentuma a nevek közé írt karakterlánc.
 
 **Összetett feltétel.** A `tipus = 'A' OR tipus = 'B' AND aktiv = 1` esetén az AND köt erősebben. Ha az aktív állapot mindkét típusnál szükséges, ezt zárójellel vagy `tipus IN ('A','B') AND aktiv = 1` alakkal fejezd ki. Tesztelj inaktív A-t is.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Több érték több céloszlopba.”
+
+1. Számozd meg a céloszlopokat balról jobbra.
+2. Minden oszlop alá írj egy típust és egy elfogadható értéket.
+3. Cserélj fel gondolatban két azonos típusú mezőt. Az utasítás lefuthatna, mégis hibás helyre kerülne az adat.

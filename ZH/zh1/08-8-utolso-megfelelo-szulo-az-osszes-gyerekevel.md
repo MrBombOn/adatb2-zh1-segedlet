@@ -17,3 +17,11 @@ A két rész más-más lekérdezési szintre kerül. Előbb szűrd és rendezd a
 **Önellenőrzés.** Ha a nyertesnek két gyereke van, mindkettőt lásd. Ha egy sincs, maga a nyertes akkor is megjelenik.
 
 [Részletesen: Rendezett első sor](../../LEKERDEZES/README.md#lepes-4) · [Értelmezési példa: „A legutolsóhoz tartozó összes adat”](../../LEKERDEZES/PELDAK.md#pelda-4)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Válassz egy nyertest, utána mutasd az összes hozzá tartozó sort.”
+
+1. A jelölteket először a szülőtáblából válogasd. A kiválasztás idején egy jelölt egy sor legyen.
+2. A rendezett belső eredményből korlátozz kívül. A kiválasztott kulcshoz csak ezután add hozzá a gyermeksorokat.
+3. Ha a győztesnek három gyereke van, három részletsort várj. Egy gyerek visszaadása arra utalhat, hogy a korlátozás túl későn történt.

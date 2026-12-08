@@ -15,3 +15,13 @@ Az INSERT ALL után minden új sorhoz egy INTO ág kerül. A végén SELECT 1 FR
 **Önellenőrzés.** Számold meg külön a két táblát. A gyerek hivatkozása egy létező szülő azonosítójával egyezzen.
 
 [Részletesen: Egyszerre több sor](../../ADAT/README.md#lepes-1) · [Értelmezési példa: „Egyszerre több sort” és „ha már megvan”](../../ADAT/PELDAK.md#pelda-1)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Több rekord egy utasításban.”
+
+1. Rajzolj egy sort minden tervezett INTO ághoz. Balra írd az oszloplistát, jobbra az értékeket ugyanabban a sorrendben.
+2. A referált kulcsok már létezzenek, vagy az egyetlen utasítás után álljon elő konzisztens kapcsolatrendszer.
+3. Próbáld két új sorral. Ha a forráslekérdezés két sort ad, minden feltétel nélküli ág mindkét forrássorra lefut.
+
+**Hasonló művelet korábbi lapon:** [ZH1-POT / 3. Egy utasítás két célra](../zh1-pot/04-3-egy-utasitas-ket-celra.md).

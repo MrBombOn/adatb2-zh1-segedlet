@@ -15,3 +15,13 @@ PRAGMA EXCEPTION_INIT(<kivetelnev>, <hibakod>);
 A kivételnévhez előzőleg EXCEPTION deklaráció tartozik. A PRAGMA hozzárendeli a számot, de önmagában nem vált ki hibát. Ha másik programnak is hivatkoznia kell a névre, a csomag nyilvános részében legyen elérhető.
 
 **Önellenőrzés.** Írd fel előre az egyes tesztek várt SQLCODE értékét. Ha két eltérő hibánál mindig ugyanaz az általános kód érkezik, vizsgáld át a kivételágak sorrendjét. [Hibakódok behelyettesítése](../../BEHELYETTESITES.md#halado)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Külön kódot kapjon a hibás adat és a hiányzó rekord.”
+
+1. Írj két próbát: egy hiányzó azonosítót és egy létező azonosítót érvénytelen bemenettel. Mindkét esethez rendeld hozzá az elvárt kódot.
+2. A deklarált kivételhez kapcsolt számot egyeztesd a ténylegesen kiváltott hibával. A kezelők között a neve szerint felismert eset előzze meg az általános ágat.
+3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
+
+**Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../proba3/02-2-kozos-hibacsomag.md).

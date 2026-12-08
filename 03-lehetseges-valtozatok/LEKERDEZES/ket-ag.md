@@ -21,3 +21,13 @@ Először külön összesítsd a két gyermektáblát a közös szülőkulcson. 
 Két szerelő és három gép közvetlen összekapcsolása hat kombináció. A várt darabszám 2 és 3. Teszteld külön az üres ágat is.
 
 [Alapfogalmak és helyőrzők](../../LEKERDEZES/README.md)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egy sor csoportonként, a nevek felsorolva.”
+
+1. Fogalmazd meg a csoport azonosságát. Két azonos nevű, külön kulcsú szülő esetén a név önmagában kevés lehet.
+2. A darabszám és a rendezett lista a SELECT két külön eredménye. A lista elválasztója szövegérték, a rendezése oszlop vagy kifejezés.
+3. Azonos nevű elemeknél tisztázd, hogy eseményeket vagy különböző elemeket kell számolni. Két eseményből a darab akkor is kettő lehet, ha mindkét címke azonos.
+
+**Hasonló művelet korábbi lapon:** [PROBA2 / 3. Nevek 0, 1 vagy több kapcsolatnál](../../ZH/proba2/03-3-nevek-0-1-vagy-tobb-kapcsolatnal.md) · [ZH1 / 7. Összesítő nézet](../../ZH/zh1/07-7-osszesito-nezet.md).

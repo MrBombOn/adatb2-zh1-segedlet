@@ -36,3 +36,11 @@
 <a id="lepes-4"></a>
 
 [4. Csomag és inicializálás](lepesek/04-4-csomag-es-inicializalas.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+**Két belépési pont**
+
+- [PL/SQL vezérlés és kimenet · feladatmondatok példákkal](PELDAK.md)

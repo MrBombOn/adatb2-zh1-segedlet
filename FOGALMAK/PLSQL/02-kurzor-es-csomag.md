@@ -9,3 +9,13 @@ A kurzor eredménysorokat ad egymás után. A `CURSOR c(p_id NUMBER) IS SELECT .
 A nyilvános fejléc kezdete `CREATE OR REPLACE PACKAGE <név> AS`. A törzs kezdete `CREATE OR REPLACE PACKAGE BODY <név> AS`. A privát állapot deklarációja a törzsben, az induló értékadás a törzs záró inicializáló részében legyen.
 
 Gyakorláskor külön fordítsd a két egységet. Ellenőrizd a `USER_ERRORS` nézetet. Kívülről a hívás `<csomag>.<fnev>(...)`. Adatmódosító eljárást teszthez névtelen blokkban hívj, és a tranzakciót tudatosan zárd.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Egyesével dolgozd fel a találatokat.”
+
+1. Először nézd meg a kurzor SELECT-jét két sorral. A felhasznált mezőknek legyen egyértelmű nevük.
+2. Kézi FETCH esetén az olvasás után rögtön ellenőrizd a %NOTFOUND értékét. Kurzoros FOR-nál a ciklus végzi az olvasást.
+3. Két találatból két feldolgozást várj. Ha az utolsó sor ismétlődik, nézd meg, hol van a kilépés a feldolgozáshoz képest.
+
+**Hasonló művelet korábbi lapon:** [ZH2 / 3. Projektfejléc és kurzoros névsor](../../ZH/zh2/03-3-projektfejlec-es-kurzoros-nevsor.md).

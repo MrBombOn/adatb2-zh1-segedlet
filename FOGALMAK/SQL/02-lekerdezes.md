@@ -19,3 +19,11 @@ Darabszámhoz `COUNT(<gyerek_pk>)`, feltételes pontozáshoz `SUM(CASE WHEN <fel
 **Dátum.** Naptári nap kezdete `TRUNC(SYSDATE)`, egy hónappal előbb `ADD_MONTHS(TRUNC(SYSDATE), -1)`. Küszöbnél adj szabályt az egyenlő határra is. A nap soraihoz `<datum> >= <nap> AND <datum> < <nap> + 1`. Fix literál `DATE '2026-12-01'`, megjelenítés `TO_CHAR(<datum>, 'YYYY-MM-DD')`. A DATE órát, percet és másodpercet is tárol.
 
 **Halmaz és CASE.** Azonos számú, kompatibilis oszlopokkal `UNION` egyedivé tesz, `UNION ALL` mindent megtart, `INTERSECT` közös sorokat, `MINUS` az elsőből hiányzó második párjait adja vissza. `CASE WHEN <feltetel> THEN <ertek1> ELSE <ertek2> END` oszlopként is működik.
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Melyik adat teljesíti az összetett feltételt?”
+
+1. Bontsd a feltételt külön elemi kérdésekre, és írd fel, AND vagy OR köti-e össze őket.
+2. Válassz olyan bemenetet, amelynél csak az első kérdés igaz, majd olyat, amelynél csak a második. Így látható, szükség van-e zárójelre.
+3. Küszöbnél teszteld a pontos egyenlőséget, hiányzó adatnál pedig a NULL esetét. A WHERE csak igaz eredménynél tartja meg a sort.

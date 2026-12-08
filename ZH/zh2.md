@@ -24,3 +24,7 @@
 <a id="feladat-4"></a>
 
 [4. Óradíjkezelő csomag](zh2/04-4-oradijkezelo-csomag.md)
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.

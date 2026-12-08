@@ -15,3 +15,11 @@ Azonos csoporton belül indul újra a számláló. Az egyedi második kulcs holt
 **Önellenőrzés.** Ha az egyik csoportban 8 és 12 az ár, mindkét sor mellett 20 az összeg. A nagyobb ár sorszáma legyen 1.
 
 [Részletesen: Sorszám sorvesztés nélkül](../../LEKERDEZES/README.md#lepes-3) · [Értelmezési példa: „Csoportonként” és „minden sor mellett”](../../LEKERDEZES/PELDAK.md#pelda-2)
+
+## Kapcsolódó feladatmondat és gyakorlási lépések
+
+**Gyakorlóváltozat:** „Minden tétel mellett legyen meg a saját csoporton belüli helye.”
+
+1. Külön jelöld a partíciókulcsot és a sorrendet. A sorrendbe csak olyan másodlagos kulcsot tegyél, amely a kért holtversenyt megőrzi vagy a kért módon feloldja.
+2. Két azonos pontszámnál dönts, hogy külön sorszámot vagy azonos helyezést kér a mondat.
+3. Indíts egy második csoportot. Az első sorszám ott ismét 1 legyen, az eredeti tételek darabszáma maradjon változatlan.

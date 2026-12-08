@@ -19,3 +19,7 @@
 <a id="pelda-3"></a>
 
 [„Összesen hat számjegy, három tizedes”](ertelmezes/03-osszesen-hat-szamjegy-harom-tizedes.md)
+
+## Hogyan válassz aloldalt?
+
+Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.

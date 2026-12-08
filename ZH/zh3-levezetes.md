@@ -25,3 +25,11 @@
 <a id="utemezes"></a>
 
 [5. Ütemezett állapotváltás · hogyan ellenőrizhető lépésenként?](zh3-levezetes/05-5-utemezett-allapotvaltas-hogyan-ellenorizheto-lepesenkent.md)
+
+## Hogyan válassz aloldalt?
+
+Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.
+
+**Két belépési pont**
+
+- [Próba ZH3 · összetett adatbázis-műveletek](proba3.md)
