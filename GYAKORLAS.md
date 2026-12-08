@@ -1,6 +1,6 @@
 # Gyakorlás az összpótra
 
-[Vissza](README.md) · [Környezet](KORNYEZET.md) · [Feladatfelismerés](FELISMERES.md)
+[Témamappák](README.md) · [Feladatok sorszám szerint](ZH/README.md) · [Környezet](KORNYEZET.md) · [Feladatfelismerés](FELISMERES.md)
 
 ## Nulláról, saját adatokkal
 

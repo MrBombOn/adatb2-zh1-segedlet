@@ -1,6 +1,21 @@
 # Adatbázisok 2 · Oracle 11g összpót
 
-**ZH közben az oktató engedélye alapján ezt a publikus repót olvashatod.** Segédforrásként csak ezt használd. AI használata, a repó módosítása és teljes kódblokkok másolása tilos. A feladat saját megoldását a kijelölt ZH-mappában írd. A feladatmondatokhoz az alábbi lista 2. pontja vezet.
+**ZH közben az oktató engedélye alapján ezt a publikus repót olvashatod.** Segédforrásként csak ezt használd. AI használata, a repó módosítása és teljes kódblokkok másolása tilos. A feladat saját megoldását a kijelölt ZH-mappában írd.
+
+## Mit kér a feladat?
+
+- **[Séma és belépés](SEMA/README.md)** · [Felhasználó létrehozása](SEMA/README.md#lepes-1) · [Táblatér és tárhely](SEMA/README.md#lepes-2) · [Belépési és objektumjog](SEMA/README.md#lepes-3) · [Kapcsolatváltás és próba](SEMA/README.md#lepes-4) · [Ismételhető előkészítés](SEMA/README.md#lepes-5)
+- **[Táblák és megszorítások](TABLA/README.md)** · [Oszlopdefiníció](TABLA/README.md#lepes-1) · [Kulcs vagy ellenőrzés](TABLA/README.md#lepes-2) · [Kötelező érték](TABLA/README.md#lepes-3)
+- **[Beszúrás, másolat és módosítás](ADAT/README.md)** · [Egyszerre több sor](ADAT/README.md#lepes-1) · [Üres másolat és egyeztetés](ADAT/README.md#lepes-2) · [Csak hiányzó kulcs](ADAT/README.md#lepes-3) · [Dátum alapján szétválogatás](ADAT/README.md#lepes-4) · [Célzott módosítás](ADAT/README.md#lepes-5)
+- **[Kapcsolás, összesítés és rangsor](LEKERDEZES/README.md)** · [Kapcsolás](LEKERDEZES/README.md#lepes-1) · [Csoport és lista](LEKERDEZES/README.md#lepes-2) · [Sorszám sorvesztés nélkül](LEKERDEZES/README.md#lepes-3) · [Rendezett első sor](LEKERDEZES/README.md#lepes-4) · [Nézet](LEKERDEZES/README.md#lepes-5)
+- **[Függvény, eljárás, kurzor és csomag](PROGRAM/README.md)** · [Egy sor és kivételek](PROGRAM/README.md#lepes-1) · [Háromféle kimenet](PROGRAM/README.md#lepes-2) · [Kurzoros bejárás](PROGRAM/README.md#lepes-3) · [Csomag és inicializálás](PROGRAM/README.md#lepes-4)
+- **[Objektum és gyűjtemény](TIPUS/README.md)** · [Konstruktor](TIPUS/README.md#lepes-1) · [Objektumok listája](TIPUS/README.md#lepes-2) · [Kulcs szerinti tömb](TIPUS/README.md#lepes-3)
+- **[Trigger, zárolás, dinamikus SQL és job](HALADO/README.md)** · [Szekvencia és trigger](HALADO/README.md#lepes-1) · [Zárolás és hiba](HALADO/README.md#lepes-2) · [Bind és több eredménysor](HALADO/README.md#lepes-3) · [Ütemező](HALADO/README.md#lepes-4)
+
+**Összetett feladatnál** olvasd el először, milyen végeredményt kér. Például egy név szerinti összesítő nézethez keresd meg a [kapcsolást](LEKERDEZES/README.md#lepes-1), futtasd le önállóan, add hozzá a [csoportosítást](LEKERDEZES/README.md#lepes-2), és a kipróbált lekérdezést foglald [nézetbe](LEKERDEZES/README.md#lepes-5). Ha ütemezett adatmódosítást kér, előbb válaszd ki az érintett sorokat, teszteld a [módosítást](ADAT/README.md#lepes-5), majd próbáld ki az [ütemezőt](HALADO/README.md#lepes-4).
+
+**Korábbi ZH-t gyakorolsz?** [Válassz feladatsort és feladatszámot](ZH/README.md).
+
 
 ## Innen indulj
 
