@@ -1,5 +1,7 @@
 # Trigger, zárolás, dinamikus SQL és job
 
+[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
+
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
 
 **Ha ilyesmit olvasol:** Automatikus kulcs; párhuzamos módosítás; futáskor felépített lekérdezés; ütemezés.

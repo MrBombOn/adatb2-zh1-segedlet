@@ -1,5 +1,7 @@
 # Adatbázisok 2 · Oracle 11g összpót
 
+**Gyors ugrás:** [Mit írhatok a helyőrzőbe?](BEHELYETTESITES.md) · [A ZH3 öt feladatának levezetése](ZH/zh3-levezetes.md) · [Minden előadás és gyakorlati csomag](TANANYAG.md)
+
 **ZH közben az oktató engedélye alapján ezt a publikus repót olvashatod.** Segédforrásként csak ezt használd. AI használata, a repó módosítása és teljes kódblokkok másolása tilos. A feladat saját megoldását a kijelölt ZH-mappában írd.
 
 ## Mit kér a feladat?

@@ -1,5 +1,7 @@
 # Kapcsolás, összesítés és rangsor
 
+[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
+
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
 
 **Ha ilyesmit olvasol:** Pár nélkül is; csoportonként; minden sor mellett; legutolsó.

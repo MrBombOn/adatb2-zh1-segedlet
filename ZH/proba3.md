@@ -1,5 +1,7 @@
 # Próba ZH3 · összetett adatbázis-műveletek
 
+[Az öt feladat részletes döntési és ellenőrzési lépései](zh3-levezetes.md)
+
 [Összes feladatsor](README.md) · [Kezdőlap](../README.md)
 
 - [1. Automatikus kulcsok a betöltés előtt](#feladat-1)

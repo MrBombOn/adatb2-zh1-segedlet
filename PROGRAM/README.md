@@ -1,5 +1,7 @@
 # Függvény, eljárás, kurzor és csomag
 
+[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
+
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
 
 **Ha ilyesmit olvasol:** Adja vissza; írja ki; járja be; inicializálja.

@@ -1,5 +1,7 @@
 # Séma és belépés
 
+[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
+
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
 
 **Ha ilyesmit olvasol:** Hozz létre egy sémát; a további munkát abban végezd.

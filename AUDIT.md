@@ -1,5 +1,7 @@
 # Forráslefedettség és ellenőrzés
 
+[Tételes előadás- és gyakorlati fájlmutató](TANANYAG.md)
+
 [Vissza](README.md) · [Szabályok](SZABALYOK.md) · [Gyakorlás](GYAKORLAS.md)
 
 ## Leltár
@@ -18,6 +20,6 @@
 
 ## Ellenőrzési határ
 
-Az ellenőrzés 358 belső linkre és horgonypontjaikra, a Markdown kódblokkok lezárására és a közzétett fájlok személyes adataira is kiterjedt. A hét feladatlaphoz 39 sorszámozott rávezetés készült. A kiemelt kódrészletek szintaktikai minták, az adott feladat adatait és döntéseit a hallgató adja meg. Hét korábbi SQLite-ellenőrzés lefedte az SQL közös részéből a pár nélküli sorokat, csoportszűrést, analitikus számítást, első hely kiválasztását és a módosítás visszavonását. Az Oracle-specifikus szintaxist az Oracle 11g Release 2 referenciával vetettem össze. A csúcsos zárójeles helyőrzőkkel jelölt vázak behelyettesítést igényelnek. Oracle 11g futtatás és a tantárgyi PL/SQL Developer GUI teljes próbája ebben a környezetben nem állt rendelkezésre. A teljes anyagban a futási eredmények, előfeltételek és határesetek ezért helyi gyakorlósémában ellenőrizendők. Az összpót konkrét feladatai, aktuális terme nem volt igazolható.
+Az ellenőrzés 447 belső linkre és horgonypontjaikra, a Markdown kódblokkok lezárására és a közzétett fájlok személyes adataira is kiterjedt. A hét feladatlaphoz 39 sorszámozott rávezetés készült. A kiemelt kódrészletek szintaktikai minták, az adott feladat adatait és döntéseit a hallgató adja meg. Hét korábbi SQLite-ellenőrzés lefedte az SQL közös részéből a pár nélküli sorokat, csoportszűrést, analitikus számítást, első hely kiválasztását és a módosítás visszavonását. Az Oracle-specifikus szintaxist az Oracle 11g Release 2 referenciával vetettem össze. A csúcsos zárójeles helyőrzőkkel jelölt vázak behelyettesítést igényelnek. Oracle 11g futtatás és a tantárgyi PL/SQL Developer GUI teljes próbája ebben a környezetben nem állt rendelkezésre. A teljes anyagban a futási eredmények, előfeltételek és határesetek ezért helyi gyakorlósémában ellenőrizendők. Az összpót konkrét feladatai, aktuális terme nem volt igazolható.
 
 [Oracle SQL referencia](https://docs.oracle.com/cd/E11882_01/server.112/e41084/toc.htm) · [Oracle PL/SQL referencia](https://docs.oracle.com/cd/E11882_01/appdev.112/e25519/toc.htm)

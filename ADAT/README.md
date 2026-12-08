@@ -1,5 +1,7 @@
 # Beszúrás, másolat és módosítás
 
+[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
+
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
 
 **Ha ilyesmit olvasol:** Egyszerre; csak ha hiányzik; válogasd szét; frissítsd.

@@ -1,5 +1,7 @@
 # Feladatmondatból művelet
 
+[Elfogadható nevek, értékek, feltételek és paraméterek](BEHELYETTESITES.md)
+
 [Vissza a kezdőlapra](README.md)
 
 1. Karikázd be a kért műveletet és a kimenetet. A „listázd” általában `SELECT`, az „írd ki a konzolra” `DBMS_OUTPUT`, az „add vissza” függvénynél `RETURN`, eljárásnál kijelölt `OUT` paraméter.
