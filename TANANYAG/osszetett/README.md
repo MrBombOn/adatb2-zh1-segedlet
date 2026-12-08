@@ -20,4 +20,4 @@ Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a g
 
 ---
 
-[← 06_reference_vs_value.sql · olvasási útmutató](../gyakorlatok/12-gyakorlat-20261208-1-oszlopstatisztika-kollekcio-xml-clob-es-parameterat/06-reference-vs-value-sql.md) · [Következő → Opcionális keresőfeltételek és objektumlista](opcionalis-keresofeltetelek-es-objektumlista.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)
+[← 06_reference_vs_value.sql · olvasási útmutató](../gyakorlatok/12-gyakorlat-20261208-1-oszlopstatisztika-kollekcio-xml-clob-es-parameterat/06-reference-vs-value-sql.md) · [Következő → Opcionális keresőfeltételek és objektumlista](opcionalis-keresofeltetelek-es-objektumlista.md) · [Elakadtam](../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../GYAKORLAS/kozos-pelda.md)

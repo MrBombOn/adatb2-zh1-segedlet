@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (6) · Kurzorváltozatok, típus, BULK COLLECT
 
-A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített kurzoros FOR-ral, a 06 kézzel nyit és olvas. Hasonlítsd össze, ki zárja a kurzort. Az objektumlistás változatban a sor helyett példány kerül a gyűjteménybe. [Kapcsolódó magyarázat](../../../TIPUS/README.md)
+A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített kurzoros FOR-ral, a 06 kézzel nyit és olvas. Hasonlítsd össze, ki zárja a kurzort. Az objektumlistás változatban a sor helyett példány kerül a gyűjteménybe. [Kapcsolódó magyarázat](../../../TEMAK/TIPUS/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -20,8 +20,8 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 2. Rajzold fel az egy, nulla és több eredmény útját. A hiányzó sor más eset, mint az egyetlen sorban tárolt NULL.
 3. Egy egyedi kulcs hiányával a hiányágat tesztelheted. Többsoros kivételhez csak olyan gyakorlólekérdezést válassz, mely tényleg több sort adhat.
 
-**Hasonló művelet korábbi lapon:** [PROBA2 / 2. Egy objektumot visszaadó függvény](../../../ZH/proba2/02-2-egy-objektumot-visszaado-fuggveny.md).
+**Hasonló művelet korábbi lapon:** [PROBA2 / 2. Egy objektumot visszaadó függvény](../../../GYAKORLAS/ZH/proba2/02-2-egy-objektumot-visszaado-fuggveny.md).
 
 ---
 
-[← 01_get_last_modification.fnc · olvasási útmutató](01-get-last-modification-fnc.md) · [Következő → 03_for_loop.sql · olvasási útmutató](03-for-loop-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 01_get_last_modification.fnc · olvasási útmutató](01-get-last-modification-fnc.md) · [Következő → 03_for_loop.sql · olvasási útmutató](03-for-loop-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

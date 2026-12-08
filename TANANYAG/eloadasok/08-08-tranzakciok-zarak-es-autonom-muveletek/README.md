@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-A sorzárat külön munkamenetből próbáld. Ha két tranzakció ellentétes sorrendben vár egymás erőforrására, deadlock alakulhat ki. Autonóm napló esetén a napló és az üzleti módosítás külön zárul. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#zarolas)
+A sorzárat külön munkamenetből próbáld. Ha két tranzakció ellentétes sorrendben vár egymás erőforrására, deadlock alakulhat ki. Autonóm napló esetén a napló és az üzleti módosítás külön zárul. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#zarolas)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -25,4 +25,4 @@ Az első kapcsolatban hagyd nyitva a tranzakciót. Második, azonos sémájú ka
 
 ---
 
-[← 07. Objektumok, gyűjtemények és LOB](../07-07-objektumok-gyujtemenyek-es-lob/README.md) · [Következő → 09. Triggerek és szekvenciák](../09-09-triggerek-es-szekvenciak/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/naplo.md)
+[← 07. Objektumok, gyűjtemények és LOB](../07-07-objektumok-gyujtemenyek-es-lob/README.md) · [Következő → 09. Triggerek és szekvenciák](../09-09-triggerek-es-szekvenciak/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/HALADO/peldak/naplo.md)

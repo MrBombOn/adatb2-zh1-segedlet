@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (1) · SELECT és induló DML/DDL
 
-Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos feltételű SELECT mutassa meg a célkulcsokat. DDL-t ne tegyél visszagörgetésre épülő DML-próba közepére. [Kapcsolódó magyarázat](../../../ADAT/PELDAK.md)
+Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos feltételű SELECT mutassa meg a célkulcsokat. DDL-t ne tegyél visszagörgetésre épülő DML-próba közepére. [Kapcsolódó magyarázat](../../../TEMAK/ADAT/PELDAK.md)
 
 ## Mit keress a saját példányodban?
 
@@ -21,7 +21,7 @@ Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos
 2. Rendelj oszloptípust a tárolt jelentéshez. A `0012` kód szövegként megtartja a vezető nullákat.
 3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
 
-**Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../../ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../../ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).
+**Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../../GYAKORLAS/ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../../GYAKORLAS/ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).
 
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
@@ -31,4 +31,4 @@ Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos
 
 ---
 
-[← 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Következő → 003_selects.sql · olvasási útmutató](003-selects-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Következő → 003_selects.sql · olvasási útmutató](003-selects-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

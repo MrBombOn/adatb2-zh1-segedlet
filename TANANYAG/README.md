@@ -1,5 +1,7 @@
 # Tananyag
 
+[START · ismert feladatsorok és elágazások](../START/README.md) · [Témakereső](../TEMAK/README.md)
+
 [Kezdőlap](../README.md) · [Vissza egy szintet](../README.md)
 
 
@@ -14,4 +16,4 @@ Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a g
 
 ---
 
-[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Előadások](eloadasok/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Előadások](eloadasok/README.md) · [Elakadtam](../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../GYAKORLAS/kozos-pelda.md)

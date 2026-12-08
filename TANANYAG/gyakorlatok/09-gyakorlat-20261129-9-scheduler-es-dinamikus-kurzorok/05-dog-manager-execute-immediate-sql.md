@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (9) · Scheduler és dinamikus kurzorok
 
-Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL életciklusát. A DBMS_SQL.DEFINE_COLUMN az eredmény helyét és típusát készíti elő, a COLUMN_VALUE a FETCH után olvassa ki az adott oszlopot. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#dinamikus)
+Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL életciklusát. A DBMS_SQL.DEFINE_COLUMN az eredmény helyét és típusát készíti elő, a COLUMN_VALUE a FETCH után olvassa ki az adott oszlopot. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#dinamikus)
 
 ## Mit keress a saját példányodban?
 
@@ -23,7 +23,7 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 2. Paraméterként add át az értékeket. Oszlop- vagy táblanevet az ellenőrzött szerkezetből válassz, mivel értékbind erre nem alkalmas.
 3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
 
-**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../../ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
+**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../../GYAKORLAS/ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
 
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
@@ -33,4 +33,4 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 
 ---
 
-[← 04_dog_manager_dbms_sql.sql · olvasási útmutató](04-dog-manager-dbms-sql-sql.md) · [Következő → Gyakorlat-20261129 (10) · Opcionális szűrők és függőségek](../10-gyakorlat-20261129-10-opcionalis-szurok-es-fuggosegek/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 04_dog_manager_dbms_sql.sql · olvasási útmutató](04-dog-manager-dbms-sql-sql.md) · [Következő → Gyakorlat-20261129 (10) · Opcionális szűrők és függőségek](../10-gyakorlat-20261129-10-opcionalis-szurok-es-fuggosegek/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

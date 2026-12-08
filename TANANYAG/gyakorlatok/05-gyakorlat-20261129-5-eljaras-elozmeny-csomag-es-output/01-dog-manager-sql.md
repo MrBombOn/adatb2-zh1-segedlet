@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output
 
-Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../PROGRAM/README.md)
+Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -22,7 +22,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 2. Rendelj oszloptípust a tárolt jelentéshez. A `0012` kód szövegként megtartja a vezető nullákat.
 3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
 
-**Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../../ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../../ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).
+**Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../../GYAKORLAS/ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../../GYAKORLAS/ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).
 
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
@@ -31,4 +31,4 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 
 ---
 
-[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_add_vacc_type.prc · olvasási útmutató](02-add-vacc-type-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_add_vacc_type.prc · olvasási útmutató](02-add-vacc-type-prc.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

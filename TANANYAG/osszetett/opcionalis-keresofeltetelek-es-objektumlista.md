@@ -17,8 +17,8 @@
 2. Paraméterként add át az értékeket. Oszlop- vagy táblanevet az ellenőrzött szerkezetből válassz, mivel értékbind erre nem alkalmas.
 3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
 
-**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
+**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../GYAKORLAS/ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
 
 ---
 
-[← Összetett órai példák](README.md) · [Következő → Oszloponkénti statisztika ismeretlen oszlopnevekkel](oszloponkenti-statisztika-ismeretlen-oszlopnevekkel.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kereso.md)
+[← Összetett órai példák](README.md) · [Következő → Oszloponkénti statisztika ismeretlen oszlopnevekkel](oszloponkenti-statisztika-ismeretlen-oszlopnevekkel.md) · [Elakadtam](../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../TEMAK/HALADO/peldak/kereso.md)

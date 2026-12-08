@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (7) · Dinamikus műveletek, %ROWTYPE és zárolás
 
-Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartja az első zárat és mely műveletre vár a másik session. Egyetlen várakozás még nem jelent deadlockot. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#zarolas)
+Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartja az első zárat és mely műveletre vár a másik session. Egyetlen várakozás még nem jelent deadlockot. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#zarolas)
 
 ## Mit keress a saját példányodban?
 
@@ -27,4 +27,4 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 
 ---
 
-[← 05_table.sql · olvasási útmutató](05-table-sql.md) · [Következő → Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek](../08-gyakorlat-20261129-8-kulcsgeneralas-naplozas-es-kivetelek/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 05_table.sql · olvasási útmutató](05-table-sql.md) · [Következő → Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek](../08-gyakorlat-20261129-8-kulcsgeneralas-naplozas-es-kivetelek/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

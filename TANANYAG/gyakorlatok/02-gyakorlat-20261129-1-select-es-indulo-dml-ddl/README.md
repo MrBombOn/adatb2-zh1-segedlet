@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos feltételű SELECT mutassa meg a célkulcsokat. DDL-t ne tegyél visszagörgetésre épülő DML-próba közepére. [Kapcsolódó magyarázat](../../../ADAT/PELDAK.md)
+Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos feltételű SELECT mutassa meg a célkulcsokat. DDL-t ne tegyél visszagörgetésre épülő DML-próba közepére. [Kapcsolódó magyarázat](../../../TEMAK/ADAT/PELDAK.md)
 
 - [001_sys.sql](001-sys-sql.md)
 - [002_dog_manager.sql](002-dog-manager-sql.md)
@@ -33,4 +33,4 @@ A WHERE után két A sor marad, a HAVING megőrzi a két tagú csoportot. Az ere
 
 ---
 
-[← 005_selects.sql · olvasási útmutató](../01-gyakorlat-20261129-alapmodell-es-beszuras/005-selects-sql.md) · [Következő → 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 005_selects.sql · olvasási útmutató](../01-gyakorlat-20261129-alapmodell-es-beszuras/005-selects-sql.md) · [Következő → 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

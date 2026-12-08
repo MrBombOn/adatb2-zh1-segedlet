@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (6) · Kurzorváltozatok, típus, BULK COLLECT
 
-A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített kurzoros FOR-ral, a 06 kézzel nyit és olvas. Hasonlítsd össze, ki zárja a kurzort. Az objektumlistás változatban a sor helyett példány kerül a gyűjteménybe. [Kapcsolódó magyarázat](../../../TIPUS/README.md)
+A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített kurzoros FOR-ral, a 06 kézzel nyit és olvas. Hasonlítsd össze, ki zárja a kurzort. Az objektumlistás változatban a sor helyett példány kerül a gyűjteménybe. [Kapcsolódó magyarázat](../../../TEMAK/TIPUS/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -20,8 +20,8 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 2. A típus deklarációjában és törzsében egyeztesd az aláírást. Az attribútumra SELF.<mező> alakban hivatkozhatsz.
 3. Egy példányon ellenőrizd külön a bemenetből másolt és az alapértékkel beállított mezőt.
 
-**Hasonló művelet korábbi lapon:** [PROBA2 / 1. Típus és paraméter nélküli konstruktor](../../../ZH/proba2/01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [ZH2 / 1. Objektum, rövid konstruktor és listatípus](../../../ZH/zh2/01-1-objektum-rovid-konstruktor-es-listatipus.md).
+**Hasonló művelet korábbi lapon:** [PROBA2 / 1. Típus és paraméter nélküli konstruktor](../../../GYAKORLAS/ZH/proba2/01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [ZH2 / 1. Objektum, rövid konstruktor és listatípus](../../../GYAKORLAS/ZH/zh2/01-1-objektum-rovid-konstruktor-es-listatipus.md).
 
 ---
 
-[← 06_print_all_dogs.prc · olvasási útmutató](06-print-all-dogs-prc.md) · [Következő → 08_ty_vacc_type_l.tps · olvasási útmutató](08-ty-vacc-type-l-tps.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 06_print_all_dogs.prc · olvasási útmutató](06-print-all-dogs-prc.md) · [Következő → 08_ty_vacc_type_l.tps · olvasási útmutató](08-ty-vacc-type-l-tps.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

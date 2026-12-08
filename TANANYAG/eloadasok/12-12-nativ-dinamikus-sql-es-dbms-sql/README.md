@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-A fix eredményalak és változó érték gyakran kezelhető natív SQL-lel és binddal. Futás közben azonosítandó oszlopoknál a DBMS_SQL oszlopleírása és típushoz kötött kiolvasása kerül előtérbe. [Kapcsolódó magyarázat](../../../HALADO.md#dinamikus-sql)
+A fix eredményalak és változó érték gyakran kezelhető natív SQL-lel és binddal. Futás közben azonosítandó oszlopoknál a DBMS_SQL oszlopleírása és típushoz kötött kiolvasása kerül előtérbe. [Kapcsolódó magyarázat](../../../TEMAK/HALADO/attekintes.md#dinamikus-sql)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -12,7 +12,7 @@ A fix eredményalak és változó érték gyakran kezelhető natív SQL-lel és 
 2. Paraméterként add át az értékeket. Oszlop- vagy táblanevet az ellenőrzött szerkezetből válassz, mivel értékbind erre nem alkalmas.
 3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
 
-**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../../ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
+**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../../GYAKORLAS/ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
 
 ## Ha az érték csak futáskor ismert, hová kerül?
 
@@ -60,4 +60,4 @@ END;
 
 ---
 
-[← 11. Speciális nézetek és táblák](../11-11-specialis-nezetek-es-tablak/README.md) · [Következő → 13. Nem relációs tárolás, MUMPS, MongoDB, XML](../13-13-nem-relacios-tarolas-mumps-mongodb-xml/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/kereso.md)
+[← 11. Speciális nézetek és táblák](../11-11-specialis-nezetek-es-tablak/README.md) · [Következő → 13. Nem relációs tárolás, MUMPS, MongoDB, XML](../13-13-nem-relacios-tarolas-mumps-mongodb-xml/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/HALADO/peldak/kereso.md)

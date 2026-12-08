@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (10) · Opcionális szűrők és függőségek
 
-Próbáld ki a név- és dátumszűrőt négy kombinációban: egyik sem, csak az első, csak a második, mindkettő. A kiadott példa két bindot a belső adatforrásban mindig szerepeltet. Így ugyanazt a két értéket adhatja át a USING listában. [Kapcsolódó magyarázat](../../../BEHELYETTESITES.md#halado)
+Próbáld ki a név- és dátumszűrőt négy kombinációban: egyik sem, csak az első, csak a második, mindkettő. A kiadott példa két bindot a belső adatforrásban mindig szerepeltet. Így ugyanazt a két értéket adhatja át a USING listában. [Kapcsolódó magyarázat](../../../TEMAK/FOGALMAK/behelyettesites.md#halado)
 
 ## Mit keress a saját példányodban?
 
@@ -22,4 +22,4 @@ Próbáld ki a név- és dátumszűrőt négy kombinációban: egyik sem, csak a
 
 ---
 
-[← 02_test_list_dogs_by_birth_date.tst · olvasási útmutató](02-test-list-dogs-by-birth-date-tst.md) · [Következő → Gyakorlat-20261208 · A dátumos listázás decemberi csomagja](../11-gyakorlat-20261208-a-datumos-listazas-decemberi-csomagja/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 02_test_list_dogs_by_birth_date.tst · olvasási útmutató](02-test-list-dogs-by-birth-date-tst.md) · [Következő → Gyakorlat-20261208 · A dátumos listázás decemberi csomagja](../11-gyakorlat-20261208-a-datumos-listazas-decemberi-csomagja/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

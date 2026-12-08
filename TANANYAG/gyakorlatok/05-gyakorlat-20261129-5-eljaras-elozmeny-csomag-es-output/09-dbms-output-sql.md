@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output
 
-Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../PROGRAM/README.md)
+Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -26,4 +26,4 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 
 ---
 
-[← 08_all_dog_details.prc · olvasási útmutató](08-all-dog-details-prc.md) · [Következő → Gyakorlat-20261129 (6) · Kurzorváltozatok, típus, BULK COLLECT](../06-gyakorlat-20261129-6-kurzorvaltozatok-tipus-bulk-collect/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 08_all_dog_details.prc · olvasási útmutató](08-all-dog-details-prc.md) · [Következő → Gyakorlat-20261129 (6) · Kurzorváltozatok, típus, BULK COLLECT](../06-gyakorlat-20261129-6-kurzorvaltozatok-tipus-bulk-collect/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

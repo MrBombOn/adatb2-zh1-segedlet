@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (9) · Scheduler és dinamikus kurzorok
 
-Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL életciklusát. A DBMS_SQL.DEFINE_COLUMN az eredmény helyét és típusát készíti elő, a COLUMN_VALUE a FETCH után olvassa ki az adott oszlopot. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#dinamikus)
+Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL életciklusát. A DBMS_SQL.DEFINE_COLUMN az eredmény helyét és típusát készíti elő, a COLUMN_VALUE a FETCH után olvassa ki az adott oszlopot. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#dinamikus)
 
 ## Mit keress a saját példányodban?
 
@@ -32,4 +32,4 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 
 ---
 
-[← Gyakorlat-20261129 (9) · Scheduler és dinamikus kurzorok](README.md) · [Következő → 01_sys_grant.sql · olvasási útmutató](01-sys-grant-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Gyakorlat-20261129 (9) · Scheduler és dinamikus kurzorok](README.md) · [Következő → 01_sys_grant.sql · olvasási útmutató](01-sys-grant-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

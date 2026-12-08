@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261208 (1) · Oszlopstatisztika, kollekció, XML/CLOB és paraméterátadás
 
-Oszloponként számolt COUNT(oszlop) kihagyja a NULL-t. A FIRST/NEXT és EXISTS törölt indexeknél is használható. CLOB-nál külön próba a hossz, részszöveg és keresési pozíció. IN OUT esetén figyeld meg a hívó változóját sikeres visszatérés után. [Kapcsolódó magyarázat](../../../BEHELYETTESITES.md#program)
+Oszloponként számolt COUNT(oszlop) kihagyja a NULL-t. A FIRST/NEXT és EXISTS törölt indexeknél is használható. CLOB-nál külön próba a hossz, részszöveg és keresési pozíció. IN OUT esetén figyeld meg a hívó változóját sikeres visszatérés után. [Kapcsolódó magyarázat](../../../TEMAK/FOGALMAK/behelyettesites.md#program)
 
 ## Mit keress a saját példányodban?
 
@@ -30,4 +30,4 @@ Oszloponként számolt COUNT(oszlop) kihagyja a NULL-t. A FIRST/NEXT és EXISTS 
 
 ---
 
-[← 01_dependencies.sql · olvasási útmutató](01-dependencies-sql.md) · [Következő → 03_ty_vacc_type_l.tps · olvasási útmutató](03-ty-vacc-type-l-tps.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 01_dependencies.sql · olvasási útmutató](01-dependencies-sql.md) · [Következő → 03_ty_vacc_type_l.tps · olvasási útmutató](03-ty-vacc-type-l-tps.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

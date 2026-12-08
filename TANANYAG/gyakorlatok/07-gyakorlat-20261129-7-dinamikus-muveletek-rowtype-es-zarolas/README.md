@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartja az első zárat és mely műveletre vár a másik session. Egyetlen várakozás még nem jelent deadlockot. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#zarolas)
+Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartja az első zárat és mely műveletre vár a másik session. Egyetlen várakozás még nem jelent deadlockot. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#zarolas)
 
 - [00_sys.sql](00-sys-sql.md)
 - [01_sys_deadlock_grant.sql](01-sys-deadlock-grant-sql.md)
@@ -20,7 +20,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 2. A másodikból ugyanazt a kulcsot próbáld meg. A NOWAIT azonnal jelez, a sima zárolás várakozhat.
 3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
 
-**Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../../ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).
+**Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../../GYAKORLAS/ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).
 
 ## Honnan tudja a változó egy lekérdezés mezőit?
 
@@ -41,4 +41,4 @@ END;
 
 ---
 
-[← 12_assoc_array.sql · olvasási útmutató](../06-gyakorlat-20261129-6-kurzorvaltozatok-tipus-bulk-collect/12-assoc-array-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/kereso.md)
+[← 12_assoc_array.sql · olvasási útmutató](../06-gyakorlat-20261129-6-kurzorvaltozatok-tipus-bulk-collect/12-assoc-array-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/HALADO/peldak/kereso.md)

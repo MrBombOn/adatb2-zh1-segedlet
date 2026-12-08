@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output
 
-Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../PROGRAM/README.md)
+Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -22,4 +22,4 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 
 ---
 
-[← 07_pkg_my_package_test.tst · olvasási útmutató](07-pkg-my-package-test-tst.md) · [Következő → 09_dbms_output.sql · olvasási útmutató](09-dbms-output-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 07_pkg_my_package_test.tst · olvasási útmutató](07-pkg-my-package-test-tst.md) · [Következő → 09_dbms_output.sql · olvasási útmutató](09-dbms-output-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

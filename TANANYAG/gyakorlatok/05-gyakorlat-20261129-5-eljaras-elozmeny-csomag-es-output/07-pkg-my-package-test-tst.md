@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output
 
-Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../PROGRAM/README.md)
+Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -22,4 +22,4 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 
 ---
 
-[← 06_pkg_my_package.pck · olvasási útmutató](06-pkg-my-package-pck.md) · [Következő → 08_all_dog_details.prc · olvasási útmutató](08-all-dog-details-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 06_pkg_my_package.pck · olvasási útmutató](06-pkg-my-package-pck.md) · [Következő → 08_all_dog_details.prc · olvasási útmutató](08-all-dog-details-prc.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

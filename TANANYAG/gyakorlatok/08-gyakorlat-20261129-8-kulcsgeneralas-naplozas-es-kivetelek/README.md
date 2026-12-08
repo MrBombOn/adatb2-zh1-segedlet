@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. Kísérletként írd fel, rollback után melyik változás maradhat meg, ha a napló autonóm tranzakcióban készült. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#hibak)
+Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. Kísérletként írd fel, rollback után melyik változás maradhat meg, ha a napló autonóm tranzakcióban készült. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#hibak)
 
 - [00_sys.sql](00-sys-sql.md)
 - [01_sys_grant_to_dog_manager.sql](01-sys-grant-to-dog-manager-sql.md)
@@ -27,7 +27,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 2. A deklarált kivételhez kapcsolt számot egyeztesd a ténylegesen kiváltott hibával. A kezelők között a neve szerint felismert eset előzze meg az általános ágat.
 3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
 
-**Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../../../ZH/proba3/02-2-kozos-hibacsomag.md).
+**Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../../../GYAKORLAS/ZH/proba3/02-2-kozos-hibacsomag.md).
 
 ## Hol dobjak saját hibát nulla vagy negatív bemenetre?
 
@@ -53,4 +53,4 @@ Az ellenőrző blokk az elvárt -20121 hibát mutatja. Más hibát továbbenged.
 
 ---
 
-[← 06_dog_change_owner.prc · olvasási útmutató](../07-gyakorlat-20261129-7-dinamikus-muveletek-rowtype-es-zarolas/06-dog-change-owner-prc.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/naplo.md)
+[← 06_dog_change_owner.prc · olvasási útmutató](../07-gyakorlat-20261129-7-dinamikus-muveletek-rowtype-es-zarolas/06-dog-change-owner-prc.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/HALADO/peldak/naplo.md)

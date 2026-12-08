@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 · Alapmodell és beszúrás
 
-Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, mielőtt feltöltöd a táblákat. A lekérdezés eredménysorait a beszúrt kapcsolatokból előre számold ki. [Kapcsolódó magyarázat](../../../TABLA/README.md)
+Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, mielőtt feltöltöd a táblákat. A lekérdezés eredménysorait a beszúrt kapcsolatokból előre számold ki. [Kapcsolódó magyarázat](../../../TEMAK/TABLA/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -27,4 +27,4 @@ Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, m
 
 ---
 
-[← 003_vacc.sql · olvasási útmutató](003-vacc-sql.md) · [Következő → 005_selects.sql · olvasási útmutató](005-selects-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 003_vacc.sql · olvasási útmutató](003-vacc-sql.md) · [Következő → 005_selects.sql · olvasási útmutató](005-selects-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-A specifikáció mutatja, mit hívhat a kliens. A törzs adja a megvalósítást. Ha a létrehozás után INVALID az objektum, az első fordítási hibát és az érintett függőséget vizsgáld. [Kapcsolódó magyarázat](../../../PROGRAM/PELDAK.md)
+A specifikáció mutatja, mit hívhat a kliens. A törzs adja a megvalósítást. Ha a létrehozás után INVALID az objektum, az első fordítási hibát és az érintett függőséget vizsgáld. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/PELDAK.md)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -33,4 +33,4 @@ SELECT eg_skala.dupla(7) FROM dual;
 
 ---
 
-[← 04. Táblák, nézetek, indexek és partíciók](../04-04-tablak-nezetek-indexek-es-particiok/README.md) · [Következő → 06. Elágazások, ciklusok és kurzor](../06-06-elagazasok-ciklusok-es-kurzor/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 04. Táblák, nézetek, indexek és partíciók](../04-04-tablak-nezetek-indexek-es-particiok/README.md) · [Következő → 06. Elágazások, ciklusok és kurzor](../06-06-elagazasok-ciklusok-es-kurzor/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

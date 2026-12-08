@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-A kliens kapcsolatot nyit, az adatbázis tárolja az objektumokat. A céges és technológiai bevezetés után a gyakorlásban azt ellenőrizd, mely adatbázisban és felhasználóval dolgozol. [Kapcsolódó magyarázat](../../../KORNYEZET.md)
+A kliens kapcsolatot nyit, az adatbázis tárolja az objektumokat. A céges és technológiai bevezetés után a gyakorlásban azt ellenőrizd, mely adatbázisban és felhasználóval dolgozol. [Kapcsolódó magyarázat](../../../TEMAK/SEMA/kliens.md)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -23,4 +23,4 @@ Egy sort kapsz. A belépett felhasználó, az adatbázis és az aktuális séma 
 
 ---
 
-[← Előadások](../README.md) · [Következő → 01. Reláció, tárolás és séma](../01-01-relacio-tarolas-es-sema/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Előadások](../README.md) · [Következő → 01. Reláció, tárolás és séma](../01-01-relacio-tarolas-es-sema/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, mielőtt feltöltöd a táblákat. A lekérdezés eredménysorait a beszúrt kapcsolatokból előre számold ki. [Kapcsolódó magyarázat](../../../TABLA/README.md)
+Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, mielőtt feltöltöd a táblákat. A lekérdezés eredménysorait a beszúrt kapcsolatokból előre számold ki. [Kapcsolódó magyarázat](../../../TEMAK/TABLA/README.md)
 
 - [001_sys.sql](001-sys-sql.md)
 - [002_dog_manager.sql](002-dog-manager-sql.md)
@@ -35,4 +35,4 @@ Az első táblában 1 és 2, a másodikban 3 és 4 jelenik meg. Az INSERT FIRST 
 
 ---
 
-[← Gyakorlati csomagok](../README.md) · [Következő → 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Gyakorlati csomagok](../README.md) · [Következő → 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

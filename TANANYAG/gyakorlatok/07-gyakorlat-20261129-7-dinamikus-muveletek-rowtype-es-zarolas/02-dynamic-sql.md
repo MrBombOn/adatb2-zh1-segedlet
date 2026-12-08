@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (7) · Dinamikus műveletek, %ROWTYPE és zárolás
 
-Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartja az első zárat és mely műveletre vár a másik session. Egyetlen várakozás még nem jelent deadlockot. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#zarolas)
+Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartja az első zárat és mely műveletre vár a másik session. Egyetlen várakozás még nem jelent deadlockot. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#zarolas)
 
 ## Mit keress a saját példányodban?
 
@@ -21,7 +21,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 2. Paraméterként add át az értékeket. Oszlop- vagy táblanevet az ellenőrzött szerkezetből válassz, mivel értékbind erre nem alkalmas.
 3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
 
-**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../../ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
+**Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../../GYAKORLAS/ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
 
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
@@ -29,4 +29,4 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 
 ---
 
-[← 01_sys_deadlock_grant.sql · olvasási útmutató](01-sys-deadlock-grant-sql.md) · [Következő → 03_rowtype.sql · olvasási útmutató](03-rowtype-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 01_sys_deadlock_grant.sql · olvasási útmutató](01-sys-deadlock-grant-sql.md) · [Következő → 03_rowtype.sql · olvasási útmutató](03-rowtype-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

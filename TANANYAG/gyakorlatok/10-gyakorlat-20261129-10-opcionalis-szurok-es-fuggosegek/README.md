@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Próbáld ki a név- és dátumszűrőt négy kombinációban: egyik sem, csak az első, csak a második, mindkettő. A kiadott példa két bindot a belső adatforrásban mindig szerepeltet. Így ugyanazt a két értéket adhatja át a USING listában. [Kapcsolódó magyarázat](../../../BEHELYETTESITES.md#halado)
+Próbáld ki a név- és dátumszűrőt négy kombinációban: egyik sem, csak az első, csak a második, mindkettő. A kiadott példa két bindot a belső adatforrásban mindig szerepeltet. Így ugyanazt a két értéket adhatja át a USING listában. [Kapcsolódó magyarázat](../../../TEMAK/FOGALMAK/behelyettesites.md#halado)
 
 - [00_sys.sql](00-sys-sql.md)
 - [01_list_dogs_by_birth_date.fnc](01-list-dogs-by-birth-date-fnc.md)
@@ -30,4 +30,4 @@ Az EG_KERES keresőfüggvény létrehozása után itt találod a saját sémába
 
 ---
 
-[← 05_dog_manager_execute_immediate.sql · olvasási útmutató](../09-gyakorlat-20261129-9-scheduler-es-dinamikus-kurzorok/05-dog-manager-execute-immediate-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/kereso.md)
+[← 05_dog_manager_execute_immediate.sql · olvasási útmutató](../09-gyakorlat-20261129-9-scheduler-es-dinamikus-kurzorok/05-dog-manager-execute-immediate-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/HALADO/peldak/kereso.md)

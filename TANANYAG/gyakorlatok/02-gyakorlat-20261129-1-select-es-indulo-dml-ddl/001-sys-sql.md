@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (1) · SELECT és induló DML/DDL
 
-Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos feltételű SELECT mutassa meg a célkulcsokat. DDL-t ne tegyél visszagörgetésre épülő DML-próba közepére. [Kapcsolódó magyarázat](../../../ADAT/PELDAK.md)
+Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos feltételű SELECT mutassa meg a célkulcsokat. DDL-t ne tegyél visszagörgetésre épülő DML-próba közepére. [Kapcsolódó magyarázat](../../../TEMAK/ADAT/PELDAK.md)
 
 ## Mit keress a saját példányodban?
 
@@ -32,4 +32,4 @@ Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos
 
 ---
 
-[← Gyakorlat-20261129 (1) · SELECT és induló DML/DDL](README.md) · [Következő → 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Gyakorlat-20261129 (1) · SELECT és induló DML/DDL](README.md) · [Következő → 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Nézet definíciót tárol, materializált nézet eredményadatot is. Ideiglenes táblánál az ON COMMIT opció dönt az adat élettartamáról. Külső táblához a DIRECTORY szerveroldali helyre mutat. [Kapcsolódó magyarázat](../../../HALADO.md#kitekintés)
+Nézet definíciót tárol, materializált nézet eredményadatot is. Ideiglenes táblánál az ON COMMIT opció dönt az adat élettartamáról. Külső táblához a DIRECTORY szerveroldali helyre mutat. [Kapcsolódó magyarázat](../../../TEMAK/HALADO/attekintes.md#kitekintés)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -48,4 +48,4 @@ Frissítés előtt 1, utána 2 a darabszám. Külső táblához más előfeltét
 
 ---
 
-[← 10. Kivételek és jobok](../10-10-kivetelek-es-jobok/README.md) · [Következő → 12. Natív dinamikus SQL és DBMS_SQL](../12-12-nativ-dinamikus-sql-es-dbms-sql/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/nezet.md)
+[← 10. Kivételek és jobok](../10-10-kivetelek-es-jobok/README.md) · [Következő → 12. Natív dinamikus SQL és DBMS_SQL](../12-12-nativ-dinamikus-sql-es-dbms-sql/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/LEKERDEZES/peldak/nezet.md)

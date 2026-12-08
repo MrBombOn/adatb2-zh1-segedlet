@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 · Alapmodell és beszúrás
 
-Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, mielőtt feltöltöd a táblákat. A lekérdezés eredménysorait a beszúrt kapcsolatokból előre számold ki. [Kapcsolódó magyarázat](../../../TABLA/README.md)
+Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, mielőtt feltöltöd a táblákat. A lekérdezés eredménysorait a beszúrt kapcsolatokból előre számold ki. [Kapcsolódó magyarázat](../../../TEMAK/TABLA/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -32,4 +32,4 @@ Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, m
 
 ---
 
-[← Gyakorlat-20261129 · Alapmodell és beszúrás](README.md) · [Következő → 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Gyakorlat-20261129 · Alapmodell és beszúrás](README.md) · [Következő → 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Különítsd el az adatbázist, az instance-t, a felhasználót, a táblateret és a táblát. A táblatér logikai tároló, az adatfájl fizikai állomány. Új tábla és új felhasználó létrehozása külön művelet. [Kapcsolódó magyarázat](../../../SEMA/README.md)
+Különítsd el az adatbázist, az instance-t, a felhasználót, a táblateret és a táblát. A táblatér logikai tároló, az adatfájl fizikai állomány. Új tábla és új felhasználó létrehozása külön művelet. [Kapcsolódó magyarázat](../../../TEMAK/SEMA/README.md)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -12,7 +12,7 @@ Különítsd el az adatbázist, az instance-t, a felhasználót, a táblateret �
 2. Írd külön sorba a séma nevét és a bejelentkezési adatot. A CREATE USER után az előbbi kerül, az IDENTIFIED BY után az utóbbi.
 3. Az új kapcsolat nevében futtasd a `SELECT USER FROM dual` próbát. Ha még a régi név jön vissza, másik ablakban vagy.
 
-**Hasonló művelet korábbi lapon:** [ZH1 / 1. Saját séma](../../../ZH/zh1/01-1-sajat-sema.md).
+**Hasonló művelet korábbi lapon:** [ZH1 / 1. Saját séma](../../../GYAKORLAS/ZH/zh1/01-1-sajat-sema.md).
 
 ## Honnan tudom, melyik mező az azonosító?
 
@@ -28,4 +28,4 @@ Minden kulcsoszlop külön sor. Azonos szabálynév több pozícióval összetet
 
 ---
 
-[← 00. Bevezetés és Oracle a gyakorlatban](../00-00-bevezetes-es-oracle-a-gyakorlatban/README.md) · [Következő → 02. SQL, modell és normalizálás](../02-02-sql-modell-es-normalizalas/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/sema.md)
+[← 00. Bevezetés és Oracle a gyakorlatban](../00-00-bevezetes-es-oracle-a-gyakorlatban/README.md) · [Következő → 02. SQL, modell és normalizálás](../02-02-sql-modell-es-normalizalas/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/SEMA/peldak/sema.md)

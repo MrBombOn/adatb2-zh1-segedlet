@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek
 
-Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. Kísérletként írd fel, rollback után melyik változás maradhat meg, ha a napló autonóm tranzakcióban készült. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#hibak)
+Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. Kísérletként írd fel, rollback után melyik változás maradhat meg, ha a napló autonóm tranzakcióban készült. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#hibak)
 
 ## Mit keress a saját példányodban?
 
@@ -27,4 +27,4 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 
 ---
 
-[← 10_err_log.sql · olvasási útmutató](10-err-log-sql.md) · [Következő → 12_pkg_exception.pks · olvasási útmutató](12-pkg-exception-pks.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 10_err_log.sql · olvasási útmutató](10-err-log-sql.md) · [Következő → 12_pkg_exception.pks · olvasási útmutató](12-pkg-exception-pks.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -20,4 +20,4 @@ A sor bejárásához és az oszlopnév bejárásához eltérő adatforrás kell.
 
 ---
 
-[← Opcionális keresőfeltételek és objektumlista](opcionalis-keresofeltetelek-es-objektumlista.md) · [Következő → Gyűjtemény törléssel és XML/CLOB feldolgozással](gyujtemeny-torlessel-es-xml-clob-feldolgozassal.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)
+[← Opcionális keresőfeltételek és objektumlista](opcionalis-keresofeltetelek-es-objektumlista.md) · [Következő → Gyűjtemény törléssel és XML/CLOB feldolgozással](gyujtemeny-torlessel-es-xml-clob-feldolgozassal.md) · [Elakadtam](../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../GYAKORLAS/kozos-pelda.md)

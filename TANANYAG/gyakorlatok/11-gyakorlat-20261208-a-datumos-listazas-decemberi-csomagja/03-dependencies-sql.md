@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261208 · A dátumos listázás decemberi csomagja
 
-Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát és a benne tárolt objektum alakját a fordítás előtt kell létrehozni. Függőséget a USER_DEPENDENCIES nézetben vizsgálhatsz. [Kapcsolódó magyarázat](../../../TIPUS/PELDAK.md)
+Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát és a benne tárolt objektum alakját a fordítás előtt kell létrehozni. Függőséget a USER_DEPENDENCIES nézetben vizsgálhatsz. [Kapcsolódó magyarázat](../../../TEMAK/TIPUS/PELDAK.md)
 
 ## Mit keress a saját példányodban?
 
@@ -22,4 +22,4 @@ Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát é
 
 ---
 
-[← 02_test_list_dogs_by_birth_date.tst · olvasási útmutató](02-test-list-dogs-by-birth-date-tst.md) · [Következő → Gyakorlat-20261208 (1) · Oszlopstatisztika, kollekció, XML/CLOB és paraméterátadás](../12-gyakorlat-20261208-1-oszlopstatisztika-kollekcio-xml-clob-es-parameterat/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 02_test_list_dogs_by_birth_date.tst · olvasási útmutató](02-test-list-dogs-by-birth-date-tst.md) · [Következő → Gyakorlat-20261208 (1) · Oszlopstatisztika, kollekció, XML/CLOB és paraméterátadás](../12-gyakorlat-20261208-1-oszlopstatisztika-kollekcio-xml-clob-es-parameterat/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-A DELETE sorokat érint, a DROP a sémaobjektumot. DDL előtt gondolj az implicit commitra. Idegen séma táblájának olvasásához objektumjog kellhet. A synonym egy név, a hozzáférést külön jog adja. [Kapcsolódó magyarázat](../../../SQL.md)
+A DELETE sorokat érint, a DROP a sémaobjektumot. DDL előtt gondolj az implicit commitra. Idegen séma táblájának olvasásához objektumjog kellhet. A synonym egy név, a hozzáférést külön jog adja. [Kapcsolódó magyarázat](../../../TEMAK/FOGALMAK/sql.md)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -29,4 +29,4 @@ A két eredmény 6 és 4. A mentési pont létrehozása és a rollback közé ne
 
 ---
 
-[← 02. SQL, modell és normalizálás](../02-02-sql-modell-es-normalizalas/README.md) · [Következő → 04. Táblák, nézetek, indexek és partíciók](../04-04-tablak-nezetek-indexek-es-particiok/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/modositas.md)
+[← 02. SQL, modell és normalizálás](../02-02-sql-modell-es-normalizalas/README.md) · [Következő → 04. Táblák, nézetek, indexek és partíciók](../04-04-tablak-nezetek-indexek-es-particiok/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/HALADO/peldak/modositas.md)

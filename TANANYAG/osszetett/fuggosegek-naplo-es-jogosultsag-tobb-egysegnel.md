@@ -18,4 +18,4 @@ Történeti sor írásakor különítsd el az adatváltozást és a hibanaplót.
 
 ---
 
-[← Gyűjtemény törléssel és XML/CLOB feldolgozással](gyujtemeny-torlessel-es-xml-clob-feldolgozassal.md) · [Következő → Gyakorlás az összpótra](../../GYAKORLAS.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)
+[← Gyűjtemény törléssel és XML/CLOB feldolgozással](gyujtemeny-torlessel-es-xml-clob-feldolgozassal.md) · [Következő → Gyakorlás az összpótra](../../GYAKORLAS/README.md) · [Elakadtam](../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../TEMAK/SEMA/peldak/sema.md)

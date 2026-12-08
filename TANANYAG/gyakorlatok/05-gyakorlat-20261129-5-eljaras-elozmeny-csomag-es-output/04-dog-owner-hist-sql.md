@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output
 
-Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../PROGRAM/README.md)
+Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -26,4 +26,4 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 
 ---
 
-[← 03_add_vacc_type_test.tst · olvasási útmutató](03-add-vacc-type-test-tst.md) · [Következő → 05_change_owner.prc · olvasási útmutató](05-change-owner-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 03_add_vacc_type_test.tst · olvasási útmutató](03-add-vacc-type-test-tst.md) · [Következő → 05_change_owner.prc · olvasási útmutató](05-change-owner-prc.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

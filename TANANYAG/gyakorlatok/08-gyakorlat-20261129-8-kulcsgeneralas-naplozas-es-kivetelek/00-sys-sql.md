@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek
 
-Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. Kísérletként írd fel, rollback után melyik változás maradhat meg, ha a napló autonóm tranzakcióban készült. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#hibak)
+Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. Kísérletként írd fel, rollback után melyik változás maradhat meg, ha a napló autonóm tranzakcióban készült. [Kapcsolódó magyarázat](../../../GYAKORLAS/ZH/zh3-levezetes.md#hibak)
 
 ## Mit keress a saját példányodban?
 
@@ -32,4 +32,4 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 
 ---
 
-[← Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek](README.md) · [Következő → 01_sys_grant_to_dog_manager.sql · olvasási útmutató](01-sys-grant-to-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek](README.md) · [Következő → 01_sys_grant_to_dog_manager.sql · olvasási útmutató](01-sys-grant-to-dog-manager-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

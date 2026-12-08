@@ -10,7 +10,7 @@ A bónuszpélda több átalakítást kapcsol össze: relációs sorok → objekt
 
 CLOB olvasási részlet:
 
-**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../TEMAK/TIPUS/peldak/objektum.md)
 
 ```sql
 DBMS_LOB.SUBSTR(<clob>, <hossz>, <kezdo_pozicio>)
@@ -28,4 +28,4 @@ A hossz itt a kért karakterek száma, a kezdőpozíció 1-től számít. Az ABC
 
 ---
 
-[← Oszloponkénti statisztika ismeretlen oszlopnevekkel](oszloponkenti-statisztika-ismeretlen-oszlopnevekkel.md) · [Következő → Függőségek, napló és jogosultság több egységnél](fuggosegek-naplo-es-jogosultsag-tobb-egysegnel.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)
+[← Oszloponkénti statisztika ismeretlen oszlopnevekkel](oszloponkenti-statisztika-ismeretlen-oszlopnevekkel.md) · [Következő → Függőségek, napló és jogosultság több egységnél](fuggosegek-naplo-es-jogosultsag-tobb-egysegnel.md) · [Elakadtam](../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../TEMAK/TIPUS/peldak/objektum.md)

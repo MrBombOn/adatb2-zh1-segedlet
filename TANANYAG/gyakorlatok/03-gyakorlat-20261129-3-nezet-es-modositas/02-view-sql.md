@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (3) · Nézet és módosítás
 
-A nézet eredménye változhat az alaptábla adatainak módosításakor. Módosítás előtt és után ugyanazzal a lekérdezéssel olvasd ki ugyanazt a kulcsot. [Kapcsolódó magyarázat](../../../LEKERDEZES/README.md)
+A nézet eredménye változhat az alaptábla adatainak módosításakor. Módosítás előtt és után ugyanazzal a lekérdezéssel olvasd ki ugyanazt a kulcsot. [Kapcsolódó magyarázat](../../../TEMAK/LEKERDEZES/README.md)
 
 ## Mit keress a saját példányodban?
 
@@ -30,4 +30,4 @@ A nézet eredménye változhat az alaptábla adatainak módosításakor. Módos�
 
 ---
 
-[← 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Következő → 03_dog_manager_update.sql · olvasási útmutató](03-dog-manager-update-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Következő → 03_dog_manager_update.sql · olvasási útmutató](03-dog-manager-update-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

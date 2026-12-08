@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Kitekintés a tárgyleírás szerint. Dokumentumban egy entitás változó felépítésű mezői együtt tárolhatók. XML esetén külön kérdés az XML-szerkezet előállítása, az elemek kiválasztása és a szöveg CLOB-ban kezelése. [Kapcsolódó magyarázat](../../../HALADO.md#kitekintés)
+Kitekintés a tárgyleírás szerint. Dokumentumban egy entitás változó felépítésű mezői együtt tárolhatók. XML esetén külön kérdés az XML-szerkezet előállítása, az elemek kiválasztása és a szöveg CLOB-ban kezelése. [Kapcsolódó magyarázat](../../../TEMAK/HALADO/attekintes.md#kitekintés)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -42,4 +42,4 @@ Az M-változó két alsó indexe egy útvonalat ír le. A kimenet V. Ez helyi v�
 
 ---
 
-[← 12. Natív dinamikus SQL és DBMS_SQL](../12-12-nativ-dinamikus-sql-es-dbms-sql/README.md) · [Következő → Gyakorlati csomagok](../../gyakorlatok/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 12. Natív dinamikus SQL és DBMS_SQL](../12-12-nativ-dinamikus-sql-es-dbms-sql/README.md) · [Következő → Gyakorlati csomagok](../../gyakorlatok/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

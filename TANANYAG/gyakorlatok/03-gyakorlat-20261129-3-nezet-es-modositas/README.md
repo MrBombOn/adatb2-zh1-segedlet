@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-A nézet eredménye változhat az alaptábla adatainak módosításakor. Módosítás előtt és után ugyanazzal a lekérdezéssel olvasd ki ugyanazt a kulcsot. [Kapcsolódó magyarázat](../../../LEKERDEZES/README.md)
+A nézet eredménye változhat az alaptábla adatainak módosításakor. Módosítás előtt és után ugyanazzal a lekérdezéssel olvasd ki ugyanazt a kulcsot. [Kapcsolódó magyarázat](../../../TEMAK/LEKERDEZES/README.md)
 
 - [00_sys.sql](00-sys-sql.md)
 - [01_dog_manager.sql](01-dog-manager-sql.md)
@@ -32,4 +32,4 @@ A 2-es ID nyer. Az azonos pontú 3-as akkor is kellene, ha minden első helyezet
 
 ---
 
-[← 004_dml_ddl_indulo.sql · olvasási útmutató](../02-gyakorlat-20261129-1-select-es-indulo-dml-ddl/004-dml-ddl-indulo-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/nezet.md)
+[← 004_dml_ddl_indulo.sql · olvasási útmutató](../02-gyakorlat-20261129-1-select-es-indulo-dml-ddl/004-dml-ddl-indulo-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/LEKERDEZES/peldak/nezet.md)

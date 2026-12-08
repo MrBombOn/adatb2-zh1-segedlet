@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261129 (4) · Függvények és visszatérési utak
 
-Dátum mínusz szám napokkal tol vissza. A darabszám szerinti elágazást és a SELECT INTO kivételágait külön vizsgáld 0, 1, több eredmény mellett. [Kapcsolódó magyarázat](../../../PROGRAM/PELDAK.md)
+Dátum mínusz szám napokkal tol vissza. A darabszám szerinti elágazást és a SELECT INTO kivételágait külön vizsgáld 0, 1, több eredmény mellett. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/PELDAK.md)
 
 ## Mit keress a saját példányodban?
 
@@ -32,4 +32,4 @@ Dátum mínusz szám napokkal tol vissza. A darabszám szerinti elágazást és 
 
 ---
 
-[← Gyakorlat-20261129 (4) · Függvények és visszatérési utak](README.md) · [Következő → 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Gyakorlat-20261129 (4) · Függvények és visszatérési utak](README.md) · [Következő → 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

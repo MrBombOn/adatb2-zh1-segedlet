@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Ha egy sorba több ismétlődő értéket írnál, vizsgáld meg a külön gyerektáblát. A lekérdezésnél előbb az egy eredménysor jelentését mondd ki, majd válassz szűrést, kapcsolást és csoportosítást. [Kapcsolódó magyarázat](../../../LEKERDEZES/PELDAK.md)
+Ha egy sorba több ismétlődő értéket írnál, vizsgáld meg a külön gyerektáblát. A lekérdezésnél előbb az egy eredménysor jelentését mondd ki, majd válassz szűrést, kapcsolást és csoportosítást. [Kapcsolódó magyarázat](../../../TEMAK/LEKERDEZES/PELDAK.md)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -26,4 +26,4 @@ M1 és 2 az eredmény. Ha egy műszernek az adott időben csak egy helye lehet, 
 
 ---
 
-[← 01. Reláció, tárolás és séma](../01-01-relacio-tarolas-es-sema/README.md) · [Következő → 03. DML, DDL, tranzakció és jog](../03-03-dml-ddl-tranzakcio-es-jog/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 01. Reláció, tárolás és séma](../01-01-relacio-tarolas-es-sema/README.md) · [Következő → 03. DML, DDL, tranzakció és jog](../03-03-dml-ddl-tranzakcio-es-jog/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -23,4 +23,4 @@ Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a g
 
 ---
 
-[← 13. Nem relációs tárolás, MUMPS, MongoDB, XML](../eloadasok/13-13-nem-relacios-tarolas-mumps-mongodb-xml/README.md) · [Következő → Gyakorlat-20261129 · Alapmodell és beszúrás](01-gyakorlat-20261129-alapmodell-es-beszuras/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)
+[← 13. Nem relációs tárolás, MUMPS, MongoDB, XML](../eloadasok/13-13-nem-relacios-tarolas-mumps-mongodb-xml/README.md) · [Következő → Gyakorlat-20261129 · Alapmodell és beszúrás](01-gyakorlat-20261129-alapmodell-es-beszuras/README.md) · [Elakadtam](../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../GYAKORLAS/kozos-pelda.md)

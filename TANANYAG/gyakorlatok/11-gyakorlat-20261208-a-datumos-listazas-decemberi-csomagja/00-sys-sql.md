@@ -4,7 +4,7 @@
 
 **Kurzuscsomag:** Gyakorlat-20261208 · A dátumos listázás decemberi csomagja
 
-Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát és a benne tárolt objektum alakját a fordítás előtt kell létrehozni. Függőséget a USER_DEPENDENCIES nézetben vizsgálhatsz. [Kapcsolódó magyarázat](../../../TIPUS/PELDAK.md)
+Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát és a benne tárolt objektum alakját a fordítás előtt kell létrehozni. Függőséget a USER_DEPENDENCIES nézetben vizsgálhatsz. [Kapcsolódó magyarázat](../../../TEMAK/TIPUS/PELDAK.md)
 
 ## Mit keress a saját példányodban?
 
@@ -32,4 +32,4 @@ Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát é
 
 ---
 
-[← Gyakorlat-20261208 · A dátumos listázás decemberi csomagja](README.md) · [Következő → 01_list_dogs_by_birth_date.fnc · olvasási útmutató](01-list-dogs-by-birth-date-fnc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← Gyakorlat-20261208 · A dátumos listázás decemberi csomagja](README.md) · [Következő → 01_list_dogs_by_birth_date.fnc · olvasási útmutató](01-list-dogs-by-birth-date-fnc.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

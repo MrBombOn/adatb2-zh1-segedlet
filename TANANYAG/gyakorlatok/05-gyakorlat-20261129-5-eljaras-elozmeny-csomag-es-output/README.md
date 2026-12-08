@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../PROGRAM/README.md)
+Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../TEMAK/PROGRAM/README.md)
 
 - [00_sys.sql](00-sys-sql.md)
 - [01_dog_manager.sql](01-dog-manager-sql.md)
@@ -45,4 +45,4 @@ END;
 
 ---
 
-[← 02_get_prev_date.fnc · olvasási útmutató](../04-gyakorlat-20261129-4-fuggvenyek-es-visszateresi-utak/02-get-prev-date-fnc.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 02_get_prev_date.fnc · olvasási útmutató](../04-gyakorlat-20261129-4-fuggvenyek-es-visszateresi-utak/02-get-prev-date-fnc.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)

@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-A constraint üzleti szabályt véd, az index hozzáférési útvonalat adhat. Tartománypartíciónál olvasd el, hogy a felső határ kizáró-e. Nézethez először a mögöttes SELECT-et futtasd le. [Kapcsolódó magyarázat](../../../SQL.md#nézetek-és-sémaobjektumok)
+A constraint üzleti szabályt véd, az index hozzáférési útvonalat adhat. Tartománypartíciónál olvasd el, hogy a felső határ kizáró-e. Nézethez először a mögöttes SELECT-et futtasd le. [Kapcsolódó magyarázat](../../../TEMAK/FOGALMAK/sql.md#nézetek-és-sémaobjektumok)
 
 ## Kapcsolódó feladatmondat és gyakorlási lépések
 
@@ -41,4 +41,4 @@ A felső határral egyező dátum a második partícióba kerül. A várt érté
 
 ---
 
-[← 03. DML, DDL, tranzakció és jog](../03-03-dml-ddl-tranzakcio-es-jog/README.md) · [Következő → 05. Tárolt programok és csomagok](../05-05-tarolt-programok-es-csomagok/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/nezet.md)
+[← 03. DML, DDL, tranzakció és jog](../03-03-dml-ddl-tranzakcio-es-jog/README.md) · [Következő → 05. Tárolt programok és csomagok](../05-05-tarolt-programok-es-csomagok/README.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../TEMAK/LEKERDEZES/peldak/nezet.md)

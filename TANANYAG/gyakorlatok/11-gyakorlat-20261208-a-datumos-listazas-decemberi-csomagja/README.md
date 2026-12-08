@@ -2,7 +2,7 @@
 
 [Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
 
-Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát és a benne tárolt objektum alakját a fordítás előtt kell létrehozni. Függőséget a USER_DEPENDENCIES nézetben vizsgálhatsz. [Kapcsolódó magyarázat](../../../TIPUS/PELDAK.md)
+Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát és a benne tárolt objektum alakját a fordítás előtt kell létrehozni. Függőséget a USER_DEPENDENCIES nézetben vizsgálhatsz. [Kapcsolódó magyarázat](../../../TEMAK/TIPUS/PELDAK.md)
 
 - [00_sys.sql](00-sys-sql.md)
 - [01_list_dogs_by_birth_date.fnc](01-list-dogs-by-birth-date-fnc.md)
@@ -17,7 +17,7 @@ Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát é
 2. Üres eredményre külön írd fel, inicializált üres listát, NULL-t vagy jelzőelemet kérnek-e. A lista darabszáma ezt megkülönbözteti.
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
-**Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+**Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../../GYAKORLAS/ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../../GYAKORLAS/ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
 
 ## Hogyan fogjam meg egy egész hónap utolsó másodpercét is?
 
@@ -34,4 +34,4 @@ Egy sor, március 31. 23:00. A következő hónap kezdete kizáró felső határ
 
 ---
 
-[← 03_dependencies.sql · olvasási útmutató](../10-gyakorlat-20261129-10-opcionalis-szurok-es-fuggosegek/03-dependencies-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)
+[← 03_dependencies.sql · olvasási útmutató](../10-gyakorlat-20261129-10-opcionalis-szurok-es-fuggosegek/03-dependencies-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../TEMAK/HIBAKERESO/README.md) · [Gyakorlópélda](../../../GYAKORLAS/kozos-pelda.md)
