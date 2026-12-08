@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
 CONSTRUCTOR FUNCTION <tipus>(<parameter> VARCHAR2) RETURN SELF AS RESULT
 ```
@@ -25,3 +27,7 @@ A neve a típus nevével egyezik. A törzsben SELF.<attribútum> kapja az érté
 3. Egy példányon ellenőrizd külön a bemenetből másolt és az alapértékkel beállított mezőt.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 1. Objektum, rövid konstruktor és listatípus](../zh2/01-1-objektum-rovid-konstruktor-es-listatipus.md) · [ZH2-POT / 1. Kétparaméteres konstruktor](../zh2-pot/01-1-ketparameteres-konstruktor.md).
+
+---
+
+[← Próba ZH2 · objektumok és készlet](README.md) · [Következő → 2. Egy objektumot visszaadó függvény](02-2-egy-objektumot-visszaado-fuggveny.md) · [Következő → 2. Egy objektumot visszaadó függvény](02-2-egy-objektumot-visszaado-fuggveny.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

@@ -21,3 +21,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../../../ZH/proba3/02-2-kozos-hibacsomag.md).
+
+---
+
+[← 11_pkg_err_log.pck · olvasási útmutató](11-pkg-err-log-pck.md) · [Következő → 13_pkg_dog_owner.pck · olvasási útmutató](13-pkg-dog-owner-pck.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

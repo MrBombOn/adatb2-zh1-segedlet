@@ -6,10 +6,20 @@
 
 **Szintaktikai kapaszkodó**
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 CREATE OR REPLACE PACKAGE <nev> AS
--- külön fordítási egység kezdete:
+  PROCEDURE <eljaras>;
+END;
+/
 CREATE OR REPLACE PACKAGE BODY <nev> AS
+  PROCEDURE <eljaras> IS
+  BEGIN
+    NULL;
+  END;
+END;
+/
 ```
 
 A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítás a törzsbe kerül, ugyanazokkal a paraméternevekkel és típusokkal. Privát változó a törzs deklarációjába, az első használatkor végzendő értékadás a törzs legvégén lévő BEGIN részbe kerül.
@@ -27,3 +37,7 @@ A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítá
 3. Hívd meg kétszer ugyanabban a kapcsolatban, majd új kapcsolatban is. A munkamenetek csomagállapota elkülönül.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 4. Óradíjkezelő csomag](../zh2/04-4-oradijkezelo-csomag.md) · [ZH2-POT / 4. Költség, kategória és módosítás](../zh2-pot/04-4-koltseg-kategoria-es-modositas.md).
+
+---
+
+[← 3. Nevek 0, 1 vagy több kapcsolatnál](03-3-nevek-0-1-vagy-tobb-kapcsolatnal.md) · [Következő → ZH2 · projektek és részvételek](../zh2.md) · összetett adatbázis-műveletek](../proba3/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

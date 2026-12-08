@@ -28,3 +28,7 @@
 ## Hogyan válassz aloldalt?
 
 Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+---
+
+[← „A legutolsóhoz tartozó összes adat”](ertelmezes/04-a-legutolsohoz-tartozo-osszes-adat.md) · [Következő → 3 · Üres szülősor, részletek, csoportösszeg és sorszám](../PELDATAR/nezet.md) · [Elakadtam](../HIBAKERESO.md)

@@ -4,6 +4,8 @@
 
 Válassz két mintaszülőt. A-hoz két gyermek tartozik, B-hez egy sem. Először nézd meg a kapcsolás eredményét összesítés nélkül. A kétszer jelenik meg, B egyszer, üres gyermekmezőkkel.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/nezet.md)
+
 ```sql
 COUNT(g.<kulcs>)
 ```
@@ -21,3 +23,7 @@ COUNT(g.<kulcs>)
 3. Összesítés előtt keresd meg ezt a sort. A gyermek kulcsa NULL legyen, így a COUNT(gyermek_kulcs) értéke később 0.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 6. Nulla darab, szövegszűrés és felső küszöb](../../ZH/zh1-pot/07-6-nulla-darab-szovegszures-es-felso-kuszob.md) · [ZH1-POTPOT / 6. Darabszám és feltételes pontozás](../../ZH/zh1-potpot/07-6-darabszam-es-felteteles-pontozas.md).
+
+---
+
+[← Lekérdezések értelmezése · feladatmondatok példákkal](README.md) · [Következő → „Csoportonként” és „minden sor mellett”](02-csoportonkent-es-minden-sor-mellett.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

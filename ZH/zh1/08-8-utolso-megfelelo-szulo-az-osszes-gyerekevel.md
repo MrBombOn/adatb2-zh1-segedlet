@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 ORDER BY <nev> DESC, <kulcs>
 -- a külső lekérdezésben:
@@ -25,3 +27,7 @@ A két rész más-más lekérdezési szintre kerül. Előbb szűrd és rendezd a
 1. A jelölteket először a szülőtáblából válogasd. A kiválasztás idején egy jelölt egy sor legyen.
 2. A rendezett belső eredményből korlátozz kívül. A kiválasztott kulcshoz csak ezután add hozzá a gyermeksorokat.
 3. Ha a győztesnek három gyereke van, három részletsort várj. Egy gyerek visszaadása arra utalhat, hogy a korlátozás túl későn történt.
+
+---
+
+[← 7. Összesítő nézet](07-7-osszesito-nezet.md) · [Következő → ZH1 pót · könyvtári feladattípusok](../zh1-pot.md) · bérlések és csomagállapot](../zh2-pot/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

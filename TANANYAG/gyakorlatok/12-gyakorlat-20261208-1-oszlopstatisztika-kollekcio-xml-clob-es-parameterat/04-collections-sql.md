@@ -30,3 +30,7 @@ Oszloponként számolt COUNT(oszlop) kihagyja a NULL-t. A FIRST/NEXT és EXISTS 
 - `EXECUTE IMMEDIATE` – a futáskor összeállított utasítás végrehajtása.
 - `BULK COLLECT` – az eredménysorok összegyűjtése.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 03_ty_vacc_type_l.tps · olvasási útmutató](03-ty-vacc-type-l-tps.md) · [Következő → 05_xml_clob_complex_bonus.sql · olvasási útmutató](05-xml-clob-complex-bonus-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -23,3 +23,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `INSERT INTO` – új sor felvétele.
+
+---
+
+[← 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Következő → 03_add_vacc_type_test.tst · olvasási útmutató](03-add-vacc-type-test-tst.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

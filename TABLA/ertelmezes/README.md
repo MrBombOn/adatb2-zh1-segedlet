@@ -16,3 +16,7 @@ Olvasd el a feladatban az igét és a megszorító szavakat is. A hozzájuk ill�
 
 - [„Tároljuk” és „egy elemhez több esemény tartozhat”](01-taroljuk-es-egy-elemhez-tobb-esemeny-tartozhat.md)
 - [„Kötelező”, „egyedi”, „pozitív”](02-kotelezo-egyedi-pozitiv.md)
+
+---
+
+[← 3. Kötelező érték](../lepesek/03-3-kotelezo-ertek.md) · [Következő → „Tároljuk” és „egy elemhez több esemény tartozhat”](01-taroljuk-es-egy-elemhez-tobb-esemeny-tartozhat.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

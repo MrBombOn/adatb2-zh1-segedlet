@@ -27,3 +27,7 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 04_print_all_dogs.prc · olvasási útmutató](04-print-all-dogs-prc.md) · [Következő → 06_print_all_dogs.prc · olvasási útmutató](06-print-all-dogs-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -10,6 +10,8 @@ A feladat változtatható értéket vagy változtatható kimeneti szerkezetet k�
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 DBMS_SQL.DESCRIBE_COLUMNS(<kurzor>, <darab>, <leiras>)
 ```
@@ -29,3 +31,7 @@ Egy számot és egy dátumot tartalmazó vetületet cserélj fel. A kiolvasás h
 1. A parse után olvasd ki az oszlopok darabszámát és leírását.
 2. A leírt típus alapján készítsd elő a fogadó értéket és a DEFINE_COLUMN hívást.
 3. Felcserélt oszlopsorrenddel is ellenőrizd a típusokat és a kiolvasást, majd a kurzor lezárását.
+
+---
+
+[← Autonóm hibanapló visszagörgetett módosításnál](naplo.md) · [Következő → TABLA · további változatok](../TABLA/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

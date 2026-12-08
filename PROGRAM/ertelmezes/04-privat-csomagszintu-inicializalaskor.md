@@ -4,6 +4,8 @@
 
 Három döntésről van szó. A változó láthatósága megmondja, hivatkozhat-e rá a csomagon kívüli program. Az elhelyezése meghatározza, mely rutinok osztoznak rajta. Az inicializáló blokk a csomag első használatakor fut a munkamenetben.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kurzor.md)
+
 ```sql
 <valtozo> := <kezdoertek>;
 ```
@@ -21,3 +23,7 @@ Három döntésről van szó. A változó láthatósága megmondja, hivatkozhat-
 3. Hívd meg kétszer ugyanabban a kapcsolatban, majd új kapcsolatban is. A munkamenetek csomagállapota elkülönül.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 4. Csomag és három művelet](../../ZH/proba2/04-4-csomag-es-harom-muvelet.md) · [ZH2 / 4. Óradíjkezelő csomag](../../ZH/zh2/04-4-oradijkezelo-csomag.md).
+
+---
+
+[← „A kurzor kezelését az Oracle végezze”](03-a-kurzor-kezeleset-az-oracle-vegezze.md) · [Következő → PL/SQL vezérlés és kimenet · feladatmondatok példákkal](../PELDAK.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

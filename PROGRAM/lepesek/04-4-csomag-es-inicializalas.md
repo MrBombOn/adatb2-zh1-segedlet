@@ -2,10 +2,20 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/kurzor.md)
+
 ```sql
 CREATE OR REPLACE PACKAGE <nev> AS
--- külön fordítási egység kezdete:
+  PROCEDURE <eljaras>;
+END;
+/
 CREATE OR REPLACE PACKAGE BODY <nev> AS
+  PROCEDURE <eljaras> IS
+  BEGIN
+    NULL;
+  END;
+END;
+/
 ```
 
 A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítás a törzsbe kerül, ugyanazokkal a paraméternevekkel és típusokkal. Privát változó a törzs deklarációjába, az első használatkor végzendő értékadás a törzs legvégén lévő BEGIN részbe kerül.
@@ -19,3 +29,7 @@ A fejlécben szerepelnek a nyilvános alprogramok aláírásai. A megvalósítá
 3. Hívd meg kétszer ugyanabban a kapcsolatban, majd új kapcsolatban is. A munkamenetek csomagállapota elkülönül.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 4. Csomag és három művelet](../../ZH/proba2/04-4-csomag-es-harom-muvelet.md) · [ZH2 / 4. Óradíjkezelő csomag](../../ZH/zh2/04-4-oradijkezelo-csomag.md).
+
+---
+
+[← 3. Kurzoros bejárás](03-3-kurzoros-bejaras.md) · [Következő → PL/SQL vezérlés és kimenet · feladatmondatok példákkal](../ertelmezes/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

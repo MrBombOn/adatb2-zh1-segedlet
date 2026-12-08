@@ -1,12 +1,10 @@
 # Séma és belépés
 
-[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/sema.md)
+## Új kapcsolat vagy már létező fiók?
 
-[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+Futtasd le a felhasználó-ellenőrzést. Új fióknál ugyanazon a lapon egyben találod a CREATE USER és GRANT parancsokat. Meglévő fióknál a táblaleltárhoz ugorj. [Teljes példa, futtatás és várt eredmény →](../PELDATAR/sema.md)
 
-[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
-
-[Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
+[Szintaxis műveletenként](lepesek/README.md) · [Feladatmondatok értelmezése](ertelmezes/README.md) · [Hibakód alapján keresek](../HIBAKERESO.md)
 
 **Ha ilyesmit olvasol:** Hozz létre egy sémát; a további munkát abban végezd.
 
@@ -51,3 +49,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [Séma és jogosultság · feladatmondatok példákkal](PELDAK.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Séma és belépés](lepesek/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/sema.md)

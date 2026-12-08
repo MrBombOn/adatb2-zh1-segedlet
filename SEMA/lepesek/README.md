@@ -18,3 +18,7 @@ A műveletek közül válaszd ki az első olyat, amelynek az eredménye még hi�
 
 - [1. Felhasználó létrehozása](01-1-felhasznalo-letrehozasa.md)
 - [2. Táblatér és tárhely](02-2-tablater-es-tarhely.md)
+
+---
+
+[← Séma és belépés](../README.md) · [Következő → 1. Felhasználó létrehozása](01-1-felhasznalo-letrehozasa.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)

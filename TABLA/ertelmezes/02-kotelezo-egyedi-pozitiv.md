@@ -4,6 +4,8 @@
 
 Mindhárom feltételt külön próbáld ki. A kötelezőség a hiányt zárja ki. Az egyediség az ismétlődő megadott értéket tiltja. A pozitivitás az érték tartományát korlátozza.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kulcs.md)
+
 ```sql
 CHECK (<meret> > 0)
 ```
@@ -21,3 +23,7 @@ CHECK (<meret> > 0)
 3. Idegen kulcsnál előbb legyen hivatkozható szülőkulcs. Próbálj érvényes szülőt, majd ugyanabban a gyermekmezőben egy nem létező kulcsot.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 3. Névvel ellátott megszorítások](../../ZH/zh1/03-3-nevvel-ellatott-megszoritasok.md) · [ZH1-POT / 2. Kulcs, egyediség és névhossz](../../ZH/zh1-pot/03-2-kulcs-egyediseg-es-nevhossz.md).
+
+---
+
+[← „Tároljuk” és „egy elemhez több esemény tartozhat”](01-taroljuk-es-egy-elemhez-tobb-esemeny-tartozhat.md) · [Következő → „Összesen hat számjegy, három tizedes”](03-osszesen-hat-szamjegy-harom-tizedes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

@@ -15,3 +15,7 @@ Történeti sor írásakor különítsd el az adatváltozást és a hibanaplót.
 1. Sorold fel az elvárt műveleteket. Belépéshez rendszerjog, idegen tábla olvasásához objektumjog lehet szükséges.
 2. A rendszerjog neve után közvetlenül TO következik. Objektumjognál az ON után a konkrét objektum neve áll.
 3. Az új felhasználóval próbáld a műveletet. A jogosultságot kiosztó admin sikeres SELECT-je ezt nem ellenőrzi.
+
+---
+
+[← Gyűjtemény törléssel és XML/CLOB feldolgozással](gyujtemeny-torlessel-es-xml-clob-feldolgozassal.md) · [Következő → Gyakorlás az összpótra](../../GYAKORLAS.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)

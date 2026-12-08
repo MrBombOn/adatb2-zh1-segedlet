@@ -31,3 +31,9 @@ SELECT COUNT(*) AS archiv_sorok FROM eg_archiv;
 ~~~
 
 Az első hívás két sort ad hozzá, a második nullát. A darabszám így is kettő. A forrás PK biztosítja, hogy egy azonosító csak egyszer forduljon elő. A MATCHED UPDATE ágat akkor add hozzá, ha a korábbi példány frissítése is követelmény. A tranzakció végéről a hívó dönt.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** Két hívás után két archívsor látható. A szinkron próbáját itt COMMIT; paranccsal véglegesítheted.
+
+[← 3 · Üres szülősor, részletek, csoportösszeg és sorszám](nezet.md) · [Következő → 5 · Explicit kurzorból szövegindexű tömb, majd két kimenet](kurzor.md) · [Elakadtam](../HIBAKERESO.md)

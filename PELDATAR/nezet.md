@@ -22,3 +22,9 @@ SELECT * FROM eg_meres_nezet ORDER BY jel, sorszam;
 ~~~
 
 OPT-01 két sora Mars 18 (1.) és Hold 12 (2.). OPT-02 egy sort kap „Nincs meres”, 0 perc és NULL sorszám értékkel. Mindhárom sor sávösszege 30. Az ID holtversenyben is egyértelmű sorrendet ad. Ha csak nyitott méréseket szeretnél, de az összes műszert meg kell tartani, az ON feltételbe illeszd az állapotszűrést. A WHERE-ben az üres oldal NULL értékét is kiszűrnéd.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A nézet három sort ad, mindháromban 30 a sávösszeg.
+
+[← 2 · Azonosító, auditmezők és próbabetöltés](trigger.md) · [Következő → 4 · Archívum feltöltése ismételhető MERGE utasítással](archiv.md) · [Elakadtam](../HIBAKERESO.md)

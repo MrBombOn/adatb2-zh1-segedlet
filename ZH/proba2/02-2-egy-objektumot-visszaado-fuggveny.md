@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
 SELECT <oszlop> INTO <valtozo> FROM <tabla> WHERE <feltetel>;
 ```
@@ -23,3 +25,7 @@ A változót előzetesen deklaráld. Egy találatnál megkapja az értéket. Nul
 1. Döntsd el, hogy a szűrő valóban egyedi-e. Az eredmény oszlopaihoz azonos sorrendű, típushelyes célváltozókat készíts.
 2. Rajzold fel az egy, nulla és több eredmény útját. A hiányzó sor más eset, mint az egyetlen sorban tárolt NULL.
 3. Egy egyedi kulcs hiányával a hiányágat tesztelheted. Többsoros kivételhez csak olyan gyakorlólekérdezést válassz, mely tényleg több sort adhat.
+
+---
+
+[← 1. Típus és paraméter nélküli konstruktor](01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [Következő → 3. Nevek 0, 1 vagy több kapcsolatnál](03-3-nevek-0-1-vagy-tobb-kapcsolatnal.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

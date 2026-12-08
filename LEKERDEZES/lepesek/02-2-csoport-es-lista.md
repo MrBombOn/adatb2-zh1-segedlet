@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/nezet.md)
+
 ```sql
 COUNT(g.<pk>)
 LISTAGG(<szoveg>, '<jel>') WITHIN GROUP (ORDER BY <rendezes>)
@@ -18,3 +20,7 @@ Ezek SELECT-listába illő külön kifejezések. A nem üres gyerekkulcsok szám
 3. Azonos nevű elemeknél tisztázd, hogy eseményeket vagy különböző elemeket kell számolni. Két eseményből a darab akkor is kettő lehet, ha mindkét címke azonos.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 3. Nevek 0, 1 vagy több kapcsolatnál](../../ZH/proba2/03-3-nevek-0-1-vagy-tobb-kapcsolatnal.md) · [ZH1 / 7. Összesítő nézet](../../ZH/zh1/07-7-osszesito-nezet.md).
+
+---
+
+[← 1. Kapcsolás](01-1-kapcsolas.md) · [Következő → 3. Sorszám sorvesztés nélkül](03-3-sorszam-sorvesztes-nelkul.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

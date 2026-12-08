@@ -10,6 +10,8 @@ Válaszd külön a tábla definícióját és az aktuális munkamenet által bet
 
 ## Melyik szintaxist keresd?
 
+**Ideiglenes tábla tárolási záradéka.**
+
 ```sql
 ON COMMIT PRESERVE ROWS
 ```
@@ -29,3 +31,7 @@ A kapcsolat beszúr két sort és commitol. Ugyanott a választott opciótól f�
 1. Válassz munkamenethez vagy tranzakcióhoz kötött élettartamot a feladat elvárt viselkedése alapján.
 2. Ugyanabban a kapcsolatban commit előtt és után is számold meg a saját sorokat.
 3. Új kapcsolatban is ellenőrizd a táblát. A definíció közös, az ideiglenes sorok a saját munkamenethez tartoznak.
+
+---
+
+[← TABLA · további változatok](README.md) · [Következő → 1 · A rajztól a működő idegen kulcsig](../../PELDATAR/kulcs.md) · [Elakadtam](../../HIBAKERESO.md)

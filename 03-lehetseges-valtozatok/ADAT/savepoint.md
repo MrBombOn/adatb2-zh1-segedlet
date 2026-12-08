@@ -10,6 +10,8 @@ Két módosítás egy tranzakcióban fut. Az elsőt meg akarod tartani, a másod
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 ROLLBACK TO <mentesi_pont>
 ```
@@ -29,3 +31,7 @@ Kezdetben 5 és 8. Módosítások után 6 és 10. Mentési pontra visszaállva 6
 1. Módosíts két külön kulcsot, az első után jelölj ki mentési pontot.
 2. A második módosítás után ellenőrizd mindkét új értéket, majd térj vissza a pontra.
 3. Az első módosítás a saját kapcsolatban megmarad. Egy köztes COMMIT megszüntetné a mentési pontot.
+
+---
+
+[← Teljes hónap, időponttal tárolt dátumok](honapvege.md) · [Következő → TIPUS · további változatok](../TIPUS/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 INTO <tabla> (<oszlopok>) VALUES (<ertekek>)
 ```
@@ -25,3 +27,7 @@ Az INSERT ALL után minden új sorhoz egy INTO ág kerül. A végén SELECT 1 FR
 3. Próbáld két új sorral. Ha a forráslekérdezés két sort ad, minden feltétel nélküli ág mindkét forrássorra lefut.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 4. Öt-öt kapcsolódó sor](../zh1/04-4-ot-ot-kapcsolodo-sor.md).
+
+---
+
+[← 2. Kulcs, egyediség és névhossz](03-2-kulcs-egyediseg-es-nevhossz.md) · [Következő → 4. Kapcsolattól függő áremelés](05-4-kapcsolattol-fuggo-aremeles.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

@@ -29,3 +29,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output](README.md) · [Következő → 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

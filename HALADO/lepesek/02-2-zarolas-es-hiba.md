@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/modositas.md)
+
 ```sql
 FOR UPDATE
 PRAGMA EXCEPTION_INIT(<nev>, <negativ_kod>);
@@ -18,3 +20,7 @@ A FOR UPDATE az érintett rekordot kiválasztó SELECT végére kerül. A külö
 3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).
+
+---
+
+[← 1. Szekvencia és trigger](01-1-szekvencia-es-trigger.md) · [Következő → 3. Bind és több eredménysor](03-3-bind-es-tobb-eredmenysor.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/modositas.md)

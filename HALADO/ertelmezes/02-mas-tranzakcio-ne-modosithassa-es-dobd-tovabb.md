@@ -4,6 +4,8 @@
 
 Az azonosítás és a védelem ugyanarra a sorra vonatkozzon. A munkamenet a zároló lekérdezés után ellenőrzi és módosítja a sort. A feladat szerinti hiba kiírása és a hívó értesítése két külön művelet.
 
+**A SELECT végére illeszthető záradék.**
+
 ```sql
 FOR UPDATE NOWAIT
 ```
@@ -21,3 +23,7 @@ FOR UPDATE NOWAIT
 3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).
+
+---
+
+[← „A betöltő szkript érintetlenül futtatható legyen”](01-a-betolto-szkript-erintetlenul-futtathato-legyen.md) · [Következő → „Paraméterezve, futás közben”](03-parameterezve-futas-kozben.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/modositas.md)

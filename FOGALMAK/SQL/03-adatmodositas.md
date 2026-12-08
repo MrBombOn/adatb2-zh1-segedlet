@@ -21,3 +21,7 @@ A cél és a forrás megnevezése `MERGE INTO <cél> c USING <forrás> f`. A `c`
 3. Próbálj két kapcsolódó eseményt egyetlen szülőhöz. A feltétel ettől teljesül, de a százalékot egy módosításkor egyszer alkalmazd.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 4. Kapcsolattól függő áremelés](../../ZH/zh1-pot/05-4-kapcsolattol-fuggo-aremeles.md) · [ZH1-POTPOT / 5. Összesített teljesítmény alapján frissítés](../../ZH/zh1-potpot/06-5-osszesitett-teljesitmeny-alapjan-frissites.md).
+
+---
+
+[← Lekérdezés](02-lekerdezes.md) · [Következő → Nézetek és sémaobjektumok](04-nezetek-es-semaobjektumok.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

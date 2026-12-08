@@ -43,3 +43,9 @@ SELECT id, mikor, hely, adatok, uzenet FROM eg_hiba ORDER BY id;
 ~~~
 
 Tiszta induláskor az első sor azonosítója 1. A ROLLBACK ellenére látnod kell. Saját hibakódot a -20000 és -20999 közötti tartományból válassz. A PRAGMA nevet rendel a kódhoz, a RAISE_APPLICATION_ERROR kóddal és szöveggel jelzi a hibát. A kivételkezelőben az önálló RAISE az eredeti hibát továbbítja.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A tesztnapló ROLLBACK után is megvan.
+
+[← Objektum, konstruktor és objektumlista egyben](objektum.md) · [Következő → 7 · Módosítás közös zárral, kétféle naplóval](modositas.md) · [Elakadtam](../HIBAKERESO.md)

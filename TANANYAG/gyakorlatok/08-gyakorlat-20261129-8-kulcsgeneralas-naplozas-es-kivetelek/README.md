@@ -28,3 +28,29 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../../../ZH/proba3/02-2-kozos-hibacsomag.md).
+
+## Hol dobjak saját hibát nulla vagy negatív bemenetre?
+
+~~~sql
+DECLARE
+  PROCEDURE ellenoriz(p NUMBER) IS
+  BEGIN
+    IF p IS NULL OR p <= 0 THEN
+      RAISE_APPLICATION_ERROR(-20121,'Pozitiv erteket adj meg');
+    END IF;
+  END;
+BEGIN
+  ellenoriz(0);
+EXCEPTION
+  WHEN OTHERS THEN
+    IF SQLCODE <> -20121 THEN RAISE; END IF;
+    DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+~~~
+
+Az ellenőrző blokk az elvárt -20121 hibát mutatja. Más hibát továbbenged. Tartós hibanaplóhoz külön autonóm tranzakció kell.
+
+---
+
+[← 06_dog_change_owner.prc · olvasási útmutató](../07-gyakorlat-20261129-7-dinamikus-muveletek-rowtype-es-zarolas/06-dog-change-owner-prc.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/naplo.md)

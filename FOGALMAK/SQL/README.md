@@ -17,3 +17,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 
 - [Táblák és megszorítások](01-tablak-es-megszoritasok.md)
 - [Lekérdezés](02-lekerdezes.md)
+
+---
+
+[← Dinamikus SQL, alkalmazáshiba és job](../BEHELYETTESITES/05-dinamikus-sql-alkalmazashiba-es-job.md) · [Következő → Táblák és megszorítások](01-tablak-es-megszoritasok.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

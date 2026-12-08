@@ -4,6 +4,8 @@
 
 Külön kérdés, melyik szülő nyer, és hány kapcsolt sora van. Ha az első lépésben már szétszorzod a szülőt a gyerekekkel, egy utólagos sorkorlát levághatja a nyertes második gyermekét.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/nezet.md)
+
 ```sql
 ORDER BY <nev> DESC, <egyedi_kulcs>
 ```
@@ -21,3 +23,7 @@ ORDER BY <nev> DESC, <egyedi_kulcs>
 3. Ha a győztesnek három gyereke van, három részletsort várj. Egy gyerek visszaadása arra utalhat, hogy a korlátozás túl későn történt.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 8. Utolsó megfelelő szülő az összes gyerekével](../../ZH/zh1/08-8-utolso-megfelelo-szulo-az-osszes-gyerekevel.md).
+
+---
+
+[← „Legalább”, „kevesebb mint”, „csak azok a csoportok”](03-legalabb-kevesebb-mint-csak-azok-a-csoportok.md) · [Következő → Lekérdezések értelmezése · feladatmondatok példákkal](../PELDAK.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

@@ -6,8 +6,10 @@
 
 **Szintaktikai kapaszkodó**
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/kulcs.md)
+
 ```sql
-ALTER TABLE <tabla> ADD CONSTRAINT <szabaly_neve> <szabaly>
+ALTER TABLE <tabla> ADD CONSTRAINT <szabaly_neve> <szabaly>;
 ```
 
 A szabály lehet PRIMARY KEY (<id>), UNIQUE (<nev>), CHECK (<ertek> > 0) vagy FOREIGN KEY (<fk>) REFERENCES <szulo>(<pk>). A név saját azonosító, például ck_minta_suly. A szülő hivatkozott kulcsa már létezzen.
@@ -25,3 +27,7 @@ A szabály lehet PRIMARY KEY (<id>), UNIQUE (<nev>), CHECK (<ertek> > 0) vagy FO
 3. Idegen kulcsnál előbb legyen hivatkozható szülőkulcs. Próbálj érvényes szülőt, majd ugyanabban a gyermekmezőben egy nem létező kulcsot.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 3. Névvel ellátott megszorítások](../zh1/03-3-nevvel-ellatott-megszoritasok.md) · [ZH1-POT / 2. Kulcs, egyediség és névhossz](../zh1-pot/03-2-kulcs-egyediseg-es-nevhossz.md).
+
+---
+
+[← 1. Mezőtípusok kiválasztása](02-1-mezotipusok-kivalasztasa.md) · [Következő → 3. Adatok relatív dátumokkal](04-3-adatok-relativ-datumokkal.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

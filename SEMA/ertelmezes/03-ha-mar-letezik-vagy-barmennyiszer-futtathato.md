@@ -4,6 +4,8 @@
 
 Írd fel, mi ismétlődhet: a teljes tesztséma előkészítése vagy csak egy tábla adatainak feltöltése. A kettő mást jelent. Az előkészítéshez nézd meg a célnevet és a létező objektumokat. Ismételhető feltöltésnél a meglevő adat megőrzése lehet követelmény.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/sema.md)
+
 ```sql
 WHERE username = UPPER('<nev>')
 ```
@@ -21,3 +23,7 @@ WHERE username = UPPER('<nev>')
 3. Újrafuttatáskor az elvárt végállapotot vizsgáld. Megőrzendő adatoknál a régi sor kulcsát és mezőit is ellenőrizd.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 0. Séma és jogok](../../ZH/zh1-pot/01-0-sema-es-jogok.md) · [ZH1-POTPOT / 0. Ismételhető séma-előkészítés](../../ZH/zh1-potpot/01-0-ismetelheto-sema-elokeszites.md).
+
+---
+
+[← „Add meg a megfelelő jogokat”](02-add-meg-a-megfelelo-jogokat.md) · [Következő → Séma és jogosultság · feladatmondatok példákkal](../PELDAK.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)

@@ -22,3 +22,7 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 5. Ütemezett állapotváltás és kézi próba](../../../ZH/proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md).
+
+---
+
+[← 01_sys_grant.sql · olvasási útmutató](01-sys-grant-sql.md) · [Következő → 03_dog_manager_cursor.sql · olvasási útmutató](03-dog-manager-cursor-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/idozites.md)

@@ -28,3 +28,22 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+
+## Sok találatot egyetlen PL/SQL-gyűjteménybe kérek
+
+~~~sql
+DECLARE
+  TYPE szamlista IS TABLE OF NUMBER;
+  t szamlista;
+BEGIN
+  SELECT LEVEL BULK COLLECT INTO t FROM dual CONNECT BY LEVEL <= 3;
+  DBMS_OUTPUT.PUT_LINE(t.COUNT);
+END;
+/
+~~~
+
+Az elemszám 3. Többsoros SELECT INTO helyett a BULK COLLECT tölti fel a listát. Üres eredménykor az elemszám 0.
+
+---
+
+[← 09_dbms_output.sql · olvasási útmutató](../05-gyakorlat-20261129-5-eljaras-elozmeny-csomag-es-output/09-dbms-output-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/kurzor.md)

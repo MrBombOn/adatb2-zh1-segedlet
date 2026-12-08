@@ -39,3 +39,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 **Két belépési pont**
 
 - [ZH3-próba · öt összetett feladat levezetése](zh3-levezetes.md)
+
+---
+
+[← 4. Költség, kategória és módosítás](zh2-pot/04-4-koltseg-kategoria-es-modositas.md) · [Következő → Próba ZH3 · összetett adatbázis-műveletek](proba3/README.md) · [Következő → Próba ZH2 · objektumok és készlet](proba2/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)

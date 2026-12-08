@@ -20,3 +20,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [0. Séma és jogok](01-0-sema-es-jogok.md)
 - [1. Szülő és eseménytábla](02-1-szulo-es-esemenytabla.md)
+
+---
+
+[← ZH1 pót · könyvtári feladattípusok](../zh1-pot.md) · [Következő → 0. Séma és jogok](01-0-sema-es-jogok.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/adattipus.md)

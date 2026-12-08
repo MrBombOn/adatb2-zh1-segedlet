@@ -19,3 +19,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 1. A függvény deklarált visszatérési típusát, az eljárás OUT paraméterét és a konzolos üzenetet jelöld három külön kimenetként.
 2. OUT paraméterhez írható hívói változót adj. Kiírásnál nyisd meg a megfelelő kapcsolat outputját.
 3. A hívás után olvasd vissza az eredményt onnan, ahová a feladat kéri. A megjelent üzenet önmagában nem igazolja, hogy az OUT érték beállt.
+
+---
+
+[← 07_pkg_my_package_test.tst · olvasási útmutató](07-pkg-my-package-test-tst.md) · [Következő → 09_dbms_output.sql · olvasási útmutató](09-dbms-output-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

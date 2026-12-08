@@ -5,7 +5,7 @@
 A mondat két műveletet kér. Az első a felhasználó létrehozása a szükséges jogú kapcsolatból. A második egy új bejelentkezés a megadott adatbázishoz. Egy már nyitott SQL Window továbbra is a saját kapcsolatát használja.
 
 ```sql
-SELECT USER FROM dual
+SELECT USER FROM dual;
 ```
 
 **A kódrészlet olvasása.** A USER a bejelentkezett felhasználó neve. A dual egyetlen sort ad, ezért az eredmény könnyen leolvasható. Ha MUHELY a gyakorlatban választott név, akkor ezt várd az új ablakban.
@@ -21,3 +21,7 @@ SELECT USER FROM dual
 3. Az új kapcsolat nevében futtasd a `SELECT USER FROM dual` próbát. Ha még a régi név jön vissza, másik ablakban vagy.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 1. Saját séma](../../ZH/zh1/01-1-sajat-sema.md).
+
+---
+
+[← Séma és jogosultság · feladatmondatok példákkal](README.md) · [Következő → „Add meg a megfelelő jogokat”](02-add-meg-a-megfelelo-jogokat.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)

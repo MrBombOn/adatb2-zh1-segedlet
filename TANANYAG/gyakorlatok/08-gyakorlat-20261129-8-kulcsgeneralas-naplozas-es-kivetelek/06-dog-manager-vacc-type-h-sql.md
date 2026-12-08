@@ -23,3 +23,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← 05_vacc_type_trg.trg · olvasási útmutató](05-vacc-type-trg-trg.md) · [Következő → 07_vacc_type_h_trg.trg · olvasási útmutató](07-vacc-type-h-trg-trg.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

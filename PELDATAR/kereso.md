@@ -49,3 +49,9 @@ SELECT * FROM TABLE(eg_keres('NYITOTT',12));
 ~~~
 
 A változatlan próbaadatokon rendre **2, 1, 1, 0 sor**. Az utolsó azért üres, mert a nyitott mérés pontosan 12 perces, és a feltétel szigorúan nagyobbat kér. A WHERE 1=1 után minden további rész AND-del kezdődhet. Az SQL szövegébe csak saját, állandó feltételrész kerül. A tényleges értékeket pozíció szerint a USING adja át. A belső SELECT szöveg végére nem kerül pontosvessző. Az EXECUTE IMMEDIATE PL/SQL-utasítás végére kerül. [Oracle 11g dinamikus SQL](https://docs.oracle.com/cd/E11882_01/appdev.112/e25519/dynamic.htm)
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A négy szűrés eredménye sorrendben 2, 1, 1 és 0 sor.
+
+[← 7 · Módosítás közös zárral, kétféle naplóval](modositas.md) · [Következő → 9 · Lejárt tételek állapotváltása és kézi teszt](idozites.md) · [Elakadtam](../HIBAKERESO.md)

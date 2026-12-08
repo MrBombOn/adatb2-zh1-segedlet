@@ -21,3 +21,7 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 3. Egy egyedi kulcs hiányával a hiányágat tesztelheted. Többsoros kivételhez csak olyan gyakorlólekérdezést válassz, mely tényleg több sort adhat.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 2. Egy objektumot visszaadó függvény](../../../ZH/proba2/02-2-egy-objektumot-visszaado-fuggveny.md).
+
+---
+
+[← 00_type_grant.sql · olvasási útmutató](00-type-grant-sql.md) · [Következő → 02_get_last_modification_v2.fnc · olvasási útmutató](02-get-last-modification-v2-fnc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

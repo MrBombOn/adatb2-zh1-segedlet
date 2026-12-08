@@ -43,3 +43,7 @@
 ## Hogyan válassz aloldalt?
 
 Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.
+
+---
+
+[← 8. Utolsó megfelelő szülő az összes gyerekével](zh1/08-8-utolso-megfelelo-szulo-az-osszes-gyerekevel.md) · [Következő → ZH1 pót · könyvtári feladattípusok](zh1-pot/README.md) · [Következő → ZH1 pótpót · összetett SQL](zh1-potpot.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/adattipus.md)

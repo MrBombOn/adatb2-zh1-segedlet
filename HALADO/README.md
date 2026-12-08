@@ -1,12 +1,10 @@
 # Trigger, zárolás, dinamikus SQL és job
 
-[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/modositas.md)
+## Több műveletet egy tranzakcióban kell összefogni?
 
-[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+A lapon először a szükséges táblákat és a naplózó csomagot találod. Próbáld ki előbb az érvényes módosítást, majd a NULL bemenetet és a második kapcsolatból kért zárat. [Teljes példa, futtatás és várt eredmény →](../PELDATAR/modositas.md)
 
-[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
-
-[Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
+[Szintaxis műveletenként](lepesek/README.md) · [Feladatmondatok értelmezése](ertelmezes/README.md) · [Hibakód alapján keresek](../HIBAKERESO.md)
 
 **Ha ilyesmit olvasol:** Automatikus kulcs; párhuzamos módosítás; futáskor felépített lekérdezés; ütemezés.
 
@@ -46,3 +44,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [Összetett műveletek · feladatmondatok példákkal](PELDAK.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Trigger, zárolás, dinamikus SQL és job](lepesek/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/kereso.md)

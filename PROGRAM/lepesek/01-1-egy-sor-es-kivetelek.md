@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kurzor.md)
+
 ```sql
 SELECT <oszlop> INTO <valtozo> FROM <tabla> WHERE <feltetel>;
 ```
@@ -17,3 +19,7 @@ A változót előzetesen deklaráld. Egy találatnál megkapja az értéket. Nul
 3. Egy egyedi kulcs hiányával a hiányágat tesztelheted. Többsoros kivételhez csak olyan gyakorlólekérdezést válassz, mely tényleg több sort adhat.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 2. Egy objektumot visszaadó függvény](../../ZH/proba2/02-2-egy-objektumot-visszaado-fuggveny.md).
+
+---
+
+[← Függvény, eljárás, kurzor és csomag](README.md) · [Következő → 2. Háromféle kimenet](02-2-haromfele-kimenet.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

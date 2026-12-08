@@ -18,3 +18,7 @@ A műveletek közül válaszd ki az első olyat, amelynek az eredménye még hi�
 
 - [1. Egyszerre több sor](01-1-egyszerre-tobb-sor.md)
 - [2. Üres másolat és egyeztetés](02-2-ures-masolat-es-egyeztetes.md)
+
+---
+
+[← Beszúrás, másolat és módosítás](../README.md) · [Következő → 1. Egyszerre több sor](01-1-egyszerre-tobb-sor.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/hozzaadas.md)

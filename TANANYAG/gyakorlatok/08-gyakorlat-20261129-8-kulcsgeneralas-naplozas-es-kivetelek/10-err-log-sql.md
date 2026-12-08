@@ -24,3 +24,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 
 - `CREATE TABLE` – a táblák definiálása.
 - `CREATE SEQUENCE` – a számozás beállítása.
+
+---
+
+[← 09_dog_owner_ch_trg.trg · olvasási útmutató](09-dog-owner-ch-trg-trg.md) · [Következő → 11_pkg_err_log.pck · olvasási útmutató](11-pkg-err-log-pck.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

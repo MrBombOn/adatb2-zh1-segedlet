@@ -28,3 +28,7 @@
 ## Hogyan válassz aloldalt?
 
 Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.
+
+---
+
+[← 6. Darabszám és feltételes pontozás](zh1-potpot/07-6-darabszam-es-felteteles-pontozas.md) · [Következő → Próba ZH2 · objektumok és készlet](proba2/README.md) · [Következő → ZH2 · projektek és részvételek](zh2.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/objektum.md)

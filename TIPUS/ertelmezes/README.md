@@ -16,3 +16,7 @@ Olvasd el a feladatban az igét és a megszorító szavakat is. A hozzájuk ill�
 
 - [„Csak két paramétert várjon”](01-csak-ket-parametert-varjon.md)
 - [„Listát adjon vissza” és „pontosan egy jelzőelem”](02-listat-adjon-vissza-es-pontosan-egy-jelzoelem.md)
+
+---
+
+[← 3. Kulcs szerinti tömb](../lepesek/03-3-kulcs-szerinti-tomb.md) · [Következő → „Csak két paramétert várjon”](01-csak-ket-parametert-varjon.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

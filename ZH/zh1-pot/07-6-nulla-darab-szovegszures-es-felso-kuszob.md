@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 LEFT JOIN <gyerek> g ON g.<fk> = s.<pk>
 ```
@@ -25,3 +27,7 @@ Az s a FROM-ban felvett szülő. Ha nincs gyerek, a szülő megmarad, g oszlopai
 3. Összesítés előtt keresd meg ezt a sort. A gyermek kulcsa NULL legyen, így a COUNT(gyermek_kulcs) értéke később 0.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POTPOT / 6. Darabszám és feltételes pontozás](../zh1-potpot/07-6-darabszam-es-felteteles-pontozas.md).
+
+---
+
+[← 5. Csoportösszeg és sorszám minden sor mellett](06-5-csoportosszeg-es-sorszam-minden-sor-mellett.md) · [Következő → ZH1 pótpót · összetett SQL](../zh1-potpot.md) · összetett SQL](../zh1-potpot/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

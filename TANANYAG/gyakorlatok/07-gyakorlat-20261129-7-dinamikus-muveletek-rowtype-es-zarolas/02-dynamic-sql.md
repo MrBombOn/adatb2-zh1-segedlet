@@ -26,3 +26,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 01_sys_deadlock_grant.sql · olvasási útmutató](01-sys-deadlock-grant-sql.md) · [Következő → 03_rowtype.sql · olvasási útmutató](03-rowtype-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

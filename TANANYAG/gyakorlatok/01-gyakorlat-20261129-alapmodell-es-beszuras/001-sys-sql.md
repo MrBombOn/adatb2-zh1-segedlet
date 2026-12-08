@@ -29,3 +29,7 @@ Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, m
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 · Alapmodell és beszúrás](README.md) · [Következő → 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

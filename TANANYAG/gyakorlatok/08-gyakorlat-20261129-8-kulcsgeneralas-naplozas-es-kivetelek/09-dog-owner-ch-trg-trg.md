@@ -21,3 +21,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 3. Az első ténylegesen beszúrt sort kérdezd le. Utána nézd meg, hogy a kapcsolt tesztsor ugyanarra a kulcsra mutat-e.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 1. Automatikus kulcsok a betöltés előtt](../../../ZH/proba3/01-1-automatikus-kulcsok-a-betoltes-elott.md).
+
+---
+
+[← 08_pkg_dog_owner.pck · olvasási útmutató](08-pkg-dog-owner-pck.md) · [Következő → 10_err_log.sql · olvasási útmutató](10-err-log-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

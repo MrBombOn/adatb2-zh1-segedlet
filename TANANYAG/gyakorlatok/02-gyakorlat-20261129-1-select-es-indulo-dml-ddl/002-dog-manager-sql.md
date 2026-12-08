@@ -28,3 +28,7 @@ Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos
 - `CREATE TABLE` – a táblák definiálása.
 - `INSERT INTO` – új sor felvétele.
 - `COMMIT` – a tranzakció véglegesítése.
+
+---
+
+[← 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Következő → 003_selects.sql · olvasási útmutató](003-selects-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

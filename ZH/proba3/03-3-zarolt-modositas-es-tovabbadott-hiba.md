@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/modositas.md)
+
 ```sql
 FOR UPDATE
 PRAGMA EXCEPTION_INIT(<nev>, <negativ_kod>);
@@ -24,3 +26,7 @@ A FOR UPDATE az érintett rekordot kiválasztó SELECT végére kerül. A külö
 1. Válassz ki egy azonosítót két külön munkamenethez. Az elsőben a célzott sor olvasásával együtt kérd a zárat.
 2. A másodikból ugyanazt a kulcsot próbáld meg. A NOWAIT azonnal jelez, a sima zárolás várakozhat.
 3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
+
+---
+
+[← 2. Közös hibacsomag](02-2-kozos-hibacsomag.md) · [Következő → 4. Dinamikus lekérdezés két bemenettel](04-4-dinamikus-lekerdezes-ket-bemenettel.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/modositas.md)

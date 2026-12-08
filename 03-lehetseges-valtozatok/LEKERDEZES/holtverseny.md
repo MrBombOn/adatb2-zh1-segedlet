@@ -10,6 +10,8 @@ A feladat több nyertest is megenged. Különítsd el az egyetlen győztest és 
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 DENSE_RANK() OVER (PARTITION BY <csoport> ORDER BY <pont> DESC)
 ```
@@ -29,3 +31,7 @@ Pontok: 9, 9, 7. A rangok 1, 1, 2. Első helyre két sort várj. Ha a követelm�
 1. Külön jelöld a partíciókulcsot és a sorrendet. A sorrendbe csak olyan másodlagos kulcsot tegyél, amely a kért holtversenyt megőrzi vagy a kért módon feloldja.
 2. Két azonos pontszámnál dönts, hogy külön sorszámot vagy azonos helyezést kér a mondat.
 3. Indíts egy második csoportot. Az első sorszám ott ismét 1 legyen, az eredeti tételek darabszáma maradjon változatlan.
+
+---
+
+[← LEKERDEZES · további változatok](README.md) · [Következő → Csak azok, akikhez egyetlen megfelelő esemény sem tartozik](nincs-kapcsolat.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

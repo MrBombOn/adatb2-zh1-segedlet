@@ -13,3 +13,7 @@ Ezek külön gyakorlási lehetőségek. Válassz egy változatot, írd le, miben
 
 - [Teljes hónap, időponttal tárolt dátumok](honapvege.md)
 - [Csak az utolsó lépés visszavonása](savepoint.md)
+
+---
+
+[← Mindkettőben szereplő vagy csak az elsőben lévő kulcsok](../LEKERDEZES/halmaz.md) · [Következő → Teljes hónap, időponttal tárolt dátumok](honapvege.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

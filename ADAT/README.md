@@ -1,12 +1,10 @@
 # Beszúrás, másolat és módosítás
 
-[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/archiv.md)
+## Oszlopot, új sort vagy meglévő értéket kell hozzáadni?
 
-[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+Kövesd végig ugyanazt a táblát. A szerkezetet ADD és MODIFY változtatja, az adatokat INSERT és UPDATE. A darabszám és a visszaolvasott érték mutatja, melyik történt. [Teljes példa, futtatás és várt eredmény →](../PELDATAR/hozzaadas.md)
 
-[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
-
-[Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
+[Szintaxis műveletenként](lepesek/README.md) · [Feladatmondatok értelmezése](ertelmezes/README.md) · [Hibakód alapján keresek](../HIBAKERESO.md)
 
 **Ha ilyesmit olvasol:** Egyszerre; csak ha hiányzik; válogasd szét; frissítsd.
 
@@ -51,3 +49,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [Adatmódosítás és dátumok · feladatmondatok példákkal](PELDAK.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Beszúrás, másolat és módosítás](lepesek/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/hozzaadas.md)

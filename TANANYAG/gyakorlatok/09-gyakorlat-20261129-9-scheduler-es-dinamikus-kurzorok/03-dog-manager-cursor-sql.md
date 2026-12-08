@@ -29,3 +29,7 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 
 - `FETCH` – a következő sor kiolvasása.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 02_job.sql · olvasási útmutató](02-job-sql.md) · [Következő → 04_dog_manager_dbms_sql.sql · olvasási útmutató](04-dog-manager-dbms-sql-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

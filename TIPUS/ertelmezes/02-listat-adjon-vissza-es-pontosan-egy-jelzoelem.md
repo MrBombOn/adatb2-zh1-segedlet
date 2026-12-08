@@ -4,6 +4,8 @@
 
 Írd fel a kimenet alakját három esetre. Két találatból két objektum lesz. Nulla találatból lehet inicializált üres lista. Ha külön jelzőelemet kérnek, annak ténylegesen szerepelnie kell a listában.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
 <lista>.EXTEND;
 ```
@@ -21,3 +23,7 @@
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+
+---
+
+[← „Csak két paramétert várjon”](01-csak-ket-parametert-varjon.md) · [Következő → „Szövegként használt kulccsal járd be”](03-szovegkent-hasznalt-kulccsal-jard-be.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

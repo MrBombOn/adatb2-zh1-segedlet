@@ -26,3 +26,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 
 - [Első lépések PL/SQL Developerben](KORNYEZET.md)
 - [Haladó Oracle 11g](HALADO.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](README.md) · [Következő → Haladó Oracle 11g](HALADO.md) · [Elakadtam](HIBAKERESO.md) · [Gyakorlópélda](PELDATAR/README.md)

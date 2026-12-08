@@ -17,3 +17,7 @@ A műveletek közül válaszd ki az első olyat, amelynek az eredménye még hi�
 
 - [1. Egy sor és kivételek](01-1-egy-sor-es-kivetelek.md)
 - [2. Háromféle kimenet](02-2-haromfele-kimenet.md)
+
+---
+
+[← Függvény, eljárás, kurzor és csomag](../README.md) · [Következő → 1. Egy sor és kivételek](01-1-egy-sor-es-kivetelek.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

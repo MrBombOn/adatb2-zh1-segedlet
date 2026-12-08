@@ -28,3 +28,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 
 - [Feladatmondatból művelet](FELISMERES.md)
 - [Gyakorlás az összpótra](GYAKORLAS.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](README.md) · [Következő → PL/SQL programok](PLSQL.md) · [Elakadtam](HIBAKERESO.md) · [Gyakorlópélda](PELDATAR/README.md)

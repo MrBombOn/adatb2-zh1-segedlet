@@ -21,3 +21,7 @@
 3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 6. Dátum szerinti szétválogatás](../../ZH/zh1/06-6-datum-szerinti-szetvalogatas.md) · [ZH1-POTPOT / 3. Adatok relatív dátumokkal](../../ZH/zh1-potpot/04-3-adatok-relativ-datumokkal.md).
+
+---
+
+[← Oszloplista, kifejezés, feltétel vagy rendezés?](02-oszloplista-kifejezes-feltetel-vagy-rendezes.md) · [Következő → PL/SQL-ben hová írhatok értéket?](04-pl-sql-ben-hova-irhatok-erteket.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

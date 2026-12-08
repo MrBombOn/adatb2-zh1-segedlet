@@ -6,8 +6,11 @@
 
 **Szintaktikai kapaszkodó**
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
-CREATE TYPE <lista> AS TABLE OF <elemtipus>
+CREATE TYPE <lista> AS TABLE OF <elemtipus>;
+/
 ```
 
 A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú objektumot képezz minden sorból. BULK COLLECT INTO <lista_valtozo> az összes példányt betölti. Üres gyűjtemény, NULL objektum és egyetlen jelzőelem három különböző eredmény.
@@ -25,3 +28,7 @@ A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú ob
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2-POT / 2. Hiányzó szülő és üres lista](../zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+
+---
+
+[← 1. Objektum, rövid konstruktor és listatípus](01-1-objektum-rovid-konstruktor-es-listatipus.md) · [Következő → 3. Projektfejléc és kurzoros névsor](03-3-projektfejlec-es-kurzoros-nevsor.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

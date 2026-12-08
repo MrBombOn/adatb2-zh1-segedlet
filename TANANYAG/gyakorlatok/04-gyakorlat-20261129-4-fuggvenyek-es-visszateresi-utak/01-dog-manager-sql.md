@@ -28,3 +28,7 @@ Dátum mínusz szám napokkal tol vissza. A darabszám szerinti elágazást és 
 
 - `CREATE TABLE` – a táblák definiálása.
 - `INSERT INTO` – új sor felvétele.
+
+---
+
+[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_get_prev_date.fnc · olvasási útmutató](02-get-prev-date-fnc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

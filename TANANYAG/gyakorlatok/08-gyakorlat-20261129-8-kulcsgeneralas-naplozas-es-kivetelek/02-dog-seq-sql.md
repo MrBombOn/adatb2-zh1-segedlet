@@ -25,3 +25,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE SEQUENCE` – a számozás beállítása.
+
+---
+
+[← 01_sys_grant_to_dog_manager.sql · olvasási útmutató](01-sys-grant-to-dog-manager-sql.md) · [Következő → 03_dog_seq_trg.trg · olvasási útmutató](03-dog-seq-trg-trg.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

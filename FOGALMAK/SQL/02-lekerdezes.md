@@ -27,3 +27,7 @@ Darabszámhoz `COUNT(<gyerek_pk>)`, feltételes pontozáshoz `SUM(CASE WHEN <fel
 1. Bontsd a feltételt külön elemi kérdésekre, és írd fel, AND vagy OR köti-e össze őket.
 2. Válassz olyan bemenetet, amelynél csak az első kérdés igaz, majd olyat, amelynél csak a második. Így látható, szükség van-e zárójelre.
 3. Küszöbnél teszteld a pontos egyenlőséget, hiányzó adatnál pedig a NULL esetét. A WHERE csak igaz eredménynél tartja meg a sort.
+
+---
+
+[← Táblák és megszorítások](01-tablak-es-megszoritasok.md) · [Következő → Adatmódosítás](03-adatmodositas.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

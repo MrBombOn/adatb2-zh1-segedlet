@@ -25,3 +25,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE SEQUENCE` – a számozás beállítása.
+
+---
+
+[← 03_dog_seq_trg.trg · olvasási útmutató](03-dog-seq-trg-trg.md) · [Következő → 05_vacc_type_trg.trg · olvasási útmutató](05-vacc-type-trg-trg.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

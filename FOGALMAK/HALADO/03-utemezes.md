@@ -19,3 +19,7 @@ A szükséges sorrendet és gyakoriságot a feladat adja meg. Teszt után `DBMS_
 3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 5. Ütemezett állapotváltás és kézi próba](../../ZH/proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md).
+
+---
+
+[← Dinamikus SQL](02-dinamikus-sql.md) · [Következő → Kitekintés](04-kitekintes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/idozites.md)

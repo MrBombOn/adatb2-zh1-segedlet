@@ -21,3 +21,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 3. Egy példányon ellenőrizd külön a bemenetből másolt és az alapértékkel beállított mezőt.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 1. Típus és paraméter nélküli konstruktor](../../../ZH/proba2/01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [ZH2 / 1. Objektum, rövid konstruktor és listatípus](../../../ZH/zh2/01-1-objektum-rovid-konstruktor-es-listatipus.md).
+
+---
+
+[← 06_print_all_dogs.prc · olvasási útmutató](06-print-all-dogs-prc.md) · [Következő → 08_ty_vacc_type_l.tps · olvasási útmutató](08-ty-vacc-type-l-tps.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -20,3 +20,7 @@
 ## Hogyan válassz aloldalt?
 
 Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a gyakorlati oldalon a fájl szerepét azonosítsd. A fájlok működését a saját Moodle-példányodban kövesd.
+
+---
+
+[← 13. Nem relációs tárolás, MUMPS, MongoDB, XML](../eloadasok/13-13-nem-relacios-tarolas-mumps-mongodb-xml/README.md) · [Következő → Gyakorlat-20261129 · Alapmodell és beszúrás](01-gyakorlat-20261129-alapmodell-es-beszuras/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

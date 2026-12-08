@@ -29,3 +29,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 (7) · Dinamikus műveletek, %ROWTYPE és zárolás](README.md) · [Következő → 01_sys_deadlock_grant.sql · olvasási útmutató](01-sys-deadlock-grant-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

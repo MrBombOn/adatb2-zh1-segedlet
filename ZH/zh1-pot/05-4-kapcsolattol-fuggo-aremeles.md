@@ -6,9 +6,11 @@
 
 **Szintaktikai kapaszkodó**
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 UPDATE <tabla> a SET <oszlop> = <kifejezes>
-WHERE <feltetel>
+WHERE <feltetel>;
 ```
 
 Bal oldalon a céloszlop neve áll, jobb oldalon az új érték. Kapcsolt sor meglétére EXISTS, összegküszöbhöz csoportosított forrás használható. Százalékos növelésnél 80 egység 10%-kal növelve 88. Ismételt futás újra módosít.
@@ -26,3 +28,7 @@ Bal oldalon a céloszlop neve áll, jobb oldalon az új érték. Kapcsolt sor me
 3. Próbálj két kapcsolódó eseményt egyetlen szülőhöz. A feltétel ettől teljesül, de a százalékot egy módosításkor egyszer alkalmazd.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POTPOT / 5. Összesített teljesítmény alapján frissítés](../zh1-potpot/06-5-osszesitett-teljesitmeny-alapjan-frissites.md).
+
+---
+
+[← 3. Egy utasítás két célra](04-3-egy-utasitas-ket-celra.md) · [Következő → 5. Csoportösszeg és sorszám minden sor mellett](06-5-csoportosszeg-es-sorszam-minden-sor-mellett.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 COUNT(g.<pk>)
 LISTAGG(<szoveg>, '<jel>') WITHIN GROUP (ORDER BY <rendezes>)
@@ -26,3 +28,7 @@ Ezek SELECT-listába illő külön kifejezések. A nem üres gyerekkulcsok szám
 3. Azonos nevű elemeknél tisztázd, hogy eseményeket vagy különböző elemeket kell számolni. Két eseményből a darab akkor is kettő lehet, ha mindkét címke azonos.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 7. Összesítő nézet](../zh1/07-7-osszesito-nezet.md) · [ZH1-POTPOT / 4. Rendezett lista, kétféle bekerülési ok](../zh1-potpot/05-4-rendezett-lista-ketfele-bekerulesi-ok.md).
+
+---
+
+[← 2. Egy objektumot visszaadó függvény](02-2-egy-objektumot-visszaado-fuggveny.md) · [Következő → 4. Csomag és három művelet](04-4-csomag-es-harom-muvelet.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

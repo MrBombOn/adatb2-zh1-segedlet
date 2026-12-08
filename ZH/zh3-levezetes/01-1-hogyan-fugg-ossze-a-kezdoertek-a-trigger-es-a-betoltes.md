@@ -22,3 +22,7 @@
 3. Az első ténylegesen beszúrt sort kérdezd le. Utána nézd meg, hogy a kapcsolt tesztsor ugyanarra a kulcsra mutat-e.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 1. Automatikus kulcsok a betöltés előtt](../proba3/01-1-automatikus-kulcsok-a-betoltes-elott.md).
+
+---
+
+[← ZH3-próba · öt összetett feladat levezetése](README.md) · [Következő → 2. Hogyan lesz a feladatmondatból hibacsomag?](02-2-hogyan-lesz-a-feladatmondatbol-hibacsomag.md) · [Következő → 2. Hogyan lesz a feladatmondatból hibacsomag?](02-2-hogyan-lesz-a-feladatmondatbol-hibacsomag.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/trigger.md)

@@ -33,3 +33,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 **Két belépési pont**
 
 - [Próba ZH3 · összetett adatbázis-műveletek](proba3.md)
+
+---
+
+[← 5. Ütemezett állapotváltás és kézi próba](proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md) · [Következő → ZH3-próba · öt összetett feladat levezetése](zh3-levezetes/README.md) · öt összetett feladat levezetése](zh3-levezetes/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)

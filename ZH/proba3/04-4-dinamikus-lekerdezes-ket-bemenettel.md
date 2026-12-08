@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kereso.md)
+
 ```sql
 OPEN <kurzor> FOR <sql_szoveg> USING <ertekek>;
 FETCH <kurzor> INTO <valtozok>;
@@ -24,3 +26,7 @@ A szövegben :1, :2 jelölheti az értékek helyét. A USING sorrendje egyezzen 
 1. Készíts két rövid listát. Az elsőben a bindhelyekhez tartozó bemenetek, a másodikban a SELECT oszlopaihoz tartozó célváltozók legyenek.
 2. Paraméterként add át az értékeket. Oszlop- vagy táblanevet az ellenőrzött szerkezetből válassz, mivel értékbind erre nem alkalmas.
 3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
+
+---
+
+[← 3. Zárolt módosítás és továbbadott hiba](03-3-zarolt-modositas-es-tovabbadott-hiba.md) · [Következő → 5. Ütemezett állapotváltás és kézi próba](05-5-utemezett-allapotvaltas-es-kezi-proba.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kereso.md)

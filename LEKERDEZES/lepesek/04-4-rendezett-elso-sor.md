@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/nezet.md)
+
 ```sql
 ORDER BY <nev> DESC, <kulcs>
 -- a külső lekérdezésben:
@@ -19,3 +21,7 @@ A két rész más-más lekérdezési szintre kerül. Előbb szűrd és rendezd a
 3. Ha a győztesnek három gyereke van, három részletsort várj. Egy gyerek visszaadása arra utalhat, hogy a korlátozás túl későn történt.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 8. Utolsó megfelelő szülő az összes gyerekével](../../ZH/zh1/08-8-utolso-megfelelo-szulo-az-osszes-gyerekevel.md).
+
+---
+
+[← 3. Sorszám sorvesztés nélkül](03-3-sorszam-sorvesztes-nelkul.md) · [Következő → 5. Nézet](05-5-nezet.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

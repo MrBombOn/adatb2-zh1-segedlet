@@ -27,3 +27,7 @@ A nézet eredménye változhat az alaptábla adatainak módosításakor. Módos�
 - `CREATE TABLE` – a táblák definiálása.
 - `INSERT INTO` – új sor felvétele.
 - `COMMIT` – a tranzakció véglegesítése.
+
+---
+
+[← 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Következő → 03_dog_manager_update.sql · olvasási útmutató](03-dog-manager-update-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

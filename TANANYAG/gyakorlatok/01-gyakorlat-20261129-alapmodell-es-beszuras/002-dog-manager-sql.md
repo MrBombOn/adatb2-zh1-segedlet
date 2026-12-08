@@ -25,3 +25,7 @@ Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, m
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← 001_sys.sql · olvasási útmutató](001-sys-sql.md) · [Következő → 003_vacc.sql · olvasási útmutató](003-vacc-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

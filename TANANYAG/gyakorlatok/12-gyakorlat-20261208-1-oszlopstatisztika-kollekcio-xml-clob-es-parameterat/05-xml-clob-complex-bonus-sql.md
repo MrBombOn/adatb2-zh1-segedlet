@@ -28,3 +28,7 @@ Oszloponként számolt COUNT(oszlop) kihagyja a NULL-t. A FIRST/NEXT és EXISTS 
 - `BULK COLLECT` – az eredménysorok összegyűjtése.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
 - `INSERT INTO` – új sor felvétele.
+
+---
+
+[← 04_collections.sql · olvasási útmutató](04-collections-sql.md) · [Következő → 06_reference_vs_value.sql · olvasási útmutató](06-reference-vs-value-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

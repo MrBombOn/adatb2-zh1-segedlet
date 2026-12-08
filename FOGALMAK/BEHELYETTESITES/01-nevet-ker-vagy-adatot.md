@@ -21,3 +21,7 @@
 1. Nézd meg a megelőző kulcsszót. A FROM után létező adatforrást vár az Oracle.
 2. A SELECT listájában hasonlíts össze egy oszlopnevet és az ugyanabból a névből alkotott szövegliterált.
 3. Két különböző adatú soron próbáld. A literál mindkét sorban ugyanaz, az oszlop a sor saját értékét veszi fel.
+
+---
+
+[← Mi kerülhet a helyőrzőbe?](README.md) · [Következő → Oszloplista, kifejezés, feltétel vagy rendezés?](02-oszloplista-kifejezes-feltetel-vagy-rendezes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

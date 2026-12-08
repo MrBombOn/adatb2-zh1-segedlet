@@ -29,3 +29,7 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 (9) · Scheduler és dinamikus kurzorok](README.md) · [Következő → 01_sys_grant.sql · olvasási útmutató](01-sys-grant-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

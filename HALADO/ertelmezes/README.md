@@ -17,3 +17,7 @@ Olvasd el a feladatban az igét és a megszorító szavakat is. A hozzájuk ill�
 
 - [„A betöltő szkript érintetlenül futtatható legyen”](01-a-betolto-szkript-erintetlenul-futtathato-legyen.md)
 - [„Más tranzakció ne módosíthassa” és „dobd tovább”](02-mas-tranzakcio-ne-modosithassa-es-dobd-tovabb.md)
+
+---
+
+[← 4. Ütemező](../lepesek/04-4-utemezo.md) · [Következő → „A betöltő szkript érintetlenül futtatható legyen”](01-a-betolto-szkript-erintetlenul-futtathato-legyen.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/modositas.md)

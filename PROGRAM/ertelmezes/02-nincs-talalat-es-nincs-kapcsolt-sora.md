@@ -4,6 +4,8 @@
 
 Egy létező műszernél lehet még nulla mérés. Egy ismeretlen műszer azonosítója esetén szintén nulla mérés adódik. Ha a két esetre külön választ kérnek, a szülő létezését külön olvasással állapítsd meg.
 
+**Kivételkezelő ág kezdete az EXCEPTION után.**
+
 ```sql
 WHEN NO_DATA_FOUND THEN
 ```
@@ -21,3 +23,7 @@ WHEN NO_DATA_FOUND THEN
 3. Egy egyedi kulcs hiányával a hiányágat tesztelheted. Többsoros kivételhez csak olyan gyakorlólekérdezést válassz, mely tényleg több sort adhat.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 2. Egy objektumot visszaadó függvény](../../ZH/proba2/02-2-egy-objektumot-visszaado-fuggveny.md).
+
+---
+
+[← „Adja vissza”, „adja át” és „írja ki”](01-adja-vissza-adja-at-es-irja-ki.md) · [Következő → „A kurzor kezelését az Oracle végezze”](03-a-kurzor-kezeleset-az-oracle-vegezze.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

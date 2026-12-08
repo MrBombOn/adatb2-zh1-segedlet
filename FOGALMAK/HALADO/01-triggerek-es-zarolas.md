@@ -21,3 +21,7 @@ A szekvencia kezdete `START WITH <kezdet>`, lépésköze `INCREMENT BY <lépés>
 3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).
+
+---
+
+[← Haladó Oracle 11g](README.md) · [Következő → Dinamikus SQL](02-dinamikus-sql.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/modositas.md)

@@ -29,3 +29,7 @@ A nézet eredménye változhat az alaptábla adatainak módosításakor. Módos�
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 (3) · Nézet és módosítás](README.md) · [Következő → 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

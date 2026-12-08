@@ -16,3 +16,7 @@ A műveletek közül válaszd ki az első olyat, amelynek az eredménye még hi�
 
 - [1. Konstruktor](01-1-konstruktor.md)
 - [2. Objektumok listája](02-2-objektumok-listaja.md)
+
+---
+
+[← Objektum és gyűjtemény](../README.md) · [Következő → 1. Konstruktor](01-1-konstruktor.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

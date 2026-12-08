@@ -10,6 +10,8 @@ A „nincs mérés” és a „nincs hibás mérés” két külön halmaz. Az u
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 NOT EXISTS (<kapcsolt_lekerdezes>)
 ```
@@ -29,3 +31,7 @@ A-nak csak jó eseménye van, B-nek hibás is, C-nek semmilyen. A „nincs hibá
 1. Írd fel az aktuális szülőhöz tartozó események kulcsait.
 2. Csak a tiltott állapotú eseményeket keresd meg a belső lekérdezésben.
 3. Piros nélküli és teljesen üres szülő is bekerül. Egy piros esemény már kizárja a szülőt.
+
+---
+
+[← Minden első helyezett egy csoportban](holtverseny.md) · [Következő → Két független gyermeklista összesítése](ket-ag.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

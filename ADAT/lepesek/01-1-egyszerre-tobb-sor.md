@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/hozzaadas.md)
+
 ```sql
 INTO <tabla> (<oszlopok>) VALUES (<ertekek>)
 ```
@@ -17,3 +19,7 @@ Az INSERT ALL után minden új sorhoz egy INTO ág kerül. A végén SELECT 1 FR
 3. Próbáld két új sorral. Ha a forráslekérdezés két sort ad, minden feltétel nélküli ág mindkét forrássorra lefut.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 4. Öt-öt kapcsolódó sor](../../ZH/zh1/04-4-ot-ot-kapcsolodo-sor.md) · [ZH1-POT / 3. Egy utasítás két célra](../../ZH/zh1-pot/04-3-egy-utasitas-ket-celra.md).
+
+---
+
+[← Beszúrás, másolat és módosítás](README.md) · [Következő → 2. Üres másolat és egyeztetés](02-2-ures-masolat-es-egyeztetes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/hozzaadas.md)

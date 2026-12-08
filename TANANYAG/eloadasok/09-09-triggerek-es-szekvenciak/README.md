@@ -13,3 +13,24 @@ Válaszd meg az eseményt, az időpontot és a szintet. Sortriggerben az OLD és
 3. Az első ténylegesen beszúrt sort kérdezd le. Utána nézd meg, hogy a kapcsolt tesztsor ugyanarra a kulcsra mutat-e.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 1. Automatikus kulcsok a betöltés előtt](../../../ZH/proba3/01-1-automatikus-kulcsok-a-betoltes-elott.md).
+
+## Kell-e a kulcsot az INSERT-be írni?
+
+~~~sql
+CREATE TABLE eg_jeladas (id NUMBER PRIMARY KEY, jel CHAR(1));
+CREATE SEQUENCE eg_jeladas_seq START WITH 81;
+CREATE OR REPLACE TRIGGER eg_jeladas_bi BEFORE INSERT ON eg_jeladas
+FOR EACH ROW
+BEGIN
+  IF :NEW.id IS NULL THEN :NEW.id := eg_jeladas_seq.NEXTVAL; END IF;
+END;
+/
+INSERT INTO eg_jeladas (jel) VALUES ('A');
+SELECT id,jel FROM eg_jeladas;
+~~~
+
+Tiszta induláskor 81 és A. Ha a következő sorszámot próbaként előre lekéred, elfogy. A rollback sem tekeri vissza a szekvenciát.
+
+---
+
+[← 08. Tranzakciók, zárak és autonóm műveletek](../08-08-tranzakciok-zarak-es-autonom-muveletek/README.md) · [Következő → 10. Kivételek és jobok](../10-10-kivetelek-es-jobok/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/trigger.md)

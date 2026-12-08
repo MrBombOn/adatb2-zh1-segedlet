@@ -21,3 +21,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+
+---
+
+[← 02_dog_manager_col_stats.sql · olvasási útmutató](02-dog-manager-col-stats-sql.md) · [Következő → 04_collections.sql · olvasási útmutató](04-collections-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

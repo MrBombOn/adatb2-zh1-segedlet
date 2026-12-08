@@ -80,3 +80,9 @@ SELECT hely,adatok,uzenet FROM eg_hiba ORDER BY id DESC;
 ~~~
 
 Első futáskor 42 és 21 látszik, a sikerbejegyzés OK. A rollback után visszakapod a 41 és 12 értéket. Másodszor az időtartam ellenőrzésénél áll meg a kód. A NULL külön vizsgálatot igényel, mivel a NULL <= 0 feltétel értéke ismeretlen. Két ablakos zárpróbánál az elsőben futtasd a sikerágat véglegesítés nélkül. A másodikban a NOWAIT azonnal hibát jelez a zárnál. Végül mindkét ablakban zárd le a tranzakciót.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A sikerág tesztjét visszagörgetted, a hiba helye látható a naplóban.
+
+[← 6 · Saját hiba és a visszagörgetést túlélő napló](naplo.md) · [Következő → 8 · Két opcionális szűrő dinamikus SQL-ben, saját típuslistával](kereso.md) · [Elakadtam](../HIBAKERESO.md)

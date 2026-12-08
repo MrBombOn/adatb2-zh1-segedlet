@@ -22,3 +22,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [ZH1 · alap SQL](zh1.md)
 - [ZH1 pót · könyvtári feladattípusok](zh1-pot.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → ZH1 · alap SQL](zh1.md) · [Következő → ZH1 · alap SQL](zh1.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)

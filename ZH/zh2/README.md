@@ -17,3 +17,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [1. Objektum, rövid konstruktor és listatípus](01-1-objektum-rovid-konstruktor-es-listatipus.md)
 - [2. Dolgozóhoz tartozó objektumlista](02-2-dolgozohoz-tartozo-objektumlista.md)
+
+---
+
+[← ZH2 · projektek és részvételek](../zh2.md) · [Következő → 1. Objektum, rövid konstruktor és listatípus](01-1-objektum-rovid-konstruktor-es-listatipus.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

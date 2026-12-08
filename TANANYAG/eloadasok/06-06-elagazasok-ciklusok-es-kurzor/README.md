@@ -13,3 +13,27 @@ Egy sorhoz SELECT INTO, több sor feldolgozásához kurzor vagy tömeges gyűjt�
 3. Két találatból két feldolgozást várj. Ha az utolsó sor ismétlődik, nézd meg, hol van a kilépés a feldolgozáshoz képest.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 3. Projektfejléc és kurzoros névsor](../../../ZH/zh2/03-3-projektfejlec-es-kurzoros-nevsor.md).
+
+## Mikor álljak meg explicit FETCH esetén?
+
+~~~sql
+DECLARE
+  CURSOR c IS SELECT LEVEL AS n FROM dual CONNECT BY LEVEL <= 3;
+  v NUMBER;
+BEGIN
+  OPEN c;
+  LOOP
+    FETCH c INTO v;
+    EXIT WHEN c%NOTFOUND;
+    DBMS_OUTPUT.PUT_LINE(v);
+  END LOOP;
+  CLOSE c;
+END;
+/
+~~~
+
+1, 2, 3 jelenik meg. Az EXIT a FETCH után és a feldolgozás előtt van. Ha áthelyezed a kiírás utánra, sikertelen olvasást is feldolgozhatsz.
+
+---
+
+[← 05. Tárolt programok és csomagok](../05-05-tarolt-programok-es-csomagok/README.md) · [Következő → 07. Objektumok, gyűjtemények és LOB](../07-07-objektumok-gyujtemenyek-es-lob/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/kurzor.md)

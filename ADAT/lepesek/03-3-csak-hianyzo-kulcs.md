@@ -2,9 +2,13 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/archiv.md)
+
 ```sql
 MERGE INTO <cel> c USING <forras> f
 ON (c.<kulcs> = f.<kulcs>)
+WHEN NOT MATCHED THEN
+  INSERT (<kulcs>) VALUES (f.<kulcs>);
 ```
 
 A c és f a táblák rövid neve. A hiányzó kulcsot a WHEN NOT MATCHED THEN INSERT ág kezeli. Az oszloplista a célhoz, az értéklista a forráshoz tartozik. Kétszeri feltöltés után is ugyanannyi különböző kulcsot várj.
@@ -18,3 +22,7 @@ A c és f a táblák rövid neve. A hiányzó kulcsot a WHEN NOT MATCHED THEN IN
 3. Másodszorra azonos bemenettel nulla új sort várj. A már meglévő 2-es egy nem kulcs mezője is maradjon meg, ha kizárólag beszúrást kértek.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 5. Üres másolat és ismételhető feltöltés](../../ZH/zh1/05-5-ures-masolat-es-ismetelheto-feltoltes.md).
+
+---
+
+[← 2. Üres másolat és egyeztetés](02-2-ures-masolat-es-egyeztetes.md) · [Következő → 4. Dátum alapján szétválogatás](04-4-datum-alapjan-szetvalogatas.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/archiv.md)

@@ -19,3 +19,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 1. A hívás előtt írd ki a választott bemenetet, és számold ki egy kis mintára a várható eredményt.
 2. Nézd meg az aláírást: a függvényértéket, OUT változót és konzolos sort három külön helyen lehet ellenőrizni.
 3. Futtasd a normál próba után az üres vagy hiányzó adat esetét is. Módosító programnál ellenőrző SELECT-tel olvasd vissza a célkulcsot.
+
+---
+
+[← 02_add_vacc_type.prc · olvasási útmutató](02-add-vacc-type-prc.md) · [Következő → 04_dog_owner_hist.sql · olvasási útmutató](04-dog-owner-hist-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

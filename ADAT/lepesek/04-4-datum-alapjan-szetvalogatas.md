@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/hozzaadas.md)
+
 ```sql
 ADD_MONTHS(<datum>, <honapok>)
 ```
@@ -17,3 +19,7 @@ A negatív hónapszám visszafelé számol. A napi pontossághoz TRUNC használh
 3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 6. Dátum szerinti szétválogatás](../../ZH/zh1/06-6-datum-szerinti-szetvalogatas.md) · [ZH1-POTPOT / 3. Adatok relatív dátumokkal](../../ZH/zh1-potpot/04-3-adatok-relativ-datumokkal.md).
+
+---
+
+[← 3. Csak hiányzó kulcs](03-3-csak-hianyzo-kulcs.md) · [Következő → 5. Célzott módosítás](05-5-celzott-modositas.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/hozzaadas.md)

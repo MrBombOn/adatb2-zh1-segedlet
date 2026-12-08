@@ -18,3 +18,7 @@ A műveletek közül válaszd ki az első olyat, amelynek az eredménye még hi�
 
 - [1. Kapcsolás](01-1-kapcsolas.md)
 - [2. Csoport és lista](02-2-csoport-es-lista.md)
+
+---
+
+[← Kapcsolás, összesítés és rangsor](../README.md) · [Következő → 1. Kapcsolás](01-1-kapcsolas.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

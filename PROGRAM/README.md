@@ -1,12 +1,10 @@
 # Függvény, eljárás, kurzor és csomag
 
-[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/kurzor.md)
+## Hogy jut el az adat a hívótól az eredményig?
 
-[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+Írd fel az IN és OUT paramétereket. Fordítsd le az eljárást, utána ugyanabban a sémában futtasd a tesztblokkot, és olvasd ki mindkét kimenetet. [Teljes példa, futtatás és várt eredmény →](../PELDATAR/kurzor.md)
 
-[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
-
-[Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
+[Szintaxis műveletenként](lepesek/README.md) · [Feladatmondatok értelmezése](ertelmezes/README.md) · [Hibakód alapján keresek](../HIBAKERESO.md)
 
 **Ha ilyesmit olvasol:** Adja vissza; írja ki; járja be; inicializálja.
 
@@ -46,3 +44,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [PL/SQL vezérlés és kimenet · feladatmondatok példákkal](PELDAK.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Függvény, eljárás, kurzor és csomag](lepesek/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/kurzor.md)

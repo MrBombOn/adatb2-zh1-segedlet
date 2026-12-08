@@ -6,8 +6,10 @@
 
 **Szintaktikai kapaszkodó**
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/sema.md)
+
 ```sql
-CREATE USER <nev> IDENTIFIED BY <jelszo>
+CREATE USER <nev> IDENTIFIED BY <jelszo>;
 ```
 
 A <nev> a feladatban kért sémanév. A <jelszo> a hozzá tartozó jelszó. A két helyre külön érték kerül. Egyszerű, idézőjel nélküli névre saját példa a MUHELY. A jelszó kis- és nagybetűi számítanak.
@@ -23,3 +25,7 @@ A <nev> a feladatban kért sémanév. A <jelszo> a hozzá tartozó jelszó. A k�
 1. Válaszd ki a feladatban megnevezett adatbázist és a létrehozásra jogosult kapcsolatot.
 2. Írd külön sorba a séma nevét és a bejelentkezési adatot. A CREATE USER után az előbbi kerül, az IDENTIFIED BY után az utóbbi.
 3. Az új kapcsolat nevében futtasd a `SELECT USER FROM dual` próbát. Ha még a régi név jön vissza, másik ablakban vagy.
+
+---
+
+[← ZH1 · alap SQL](README.md) · [Következő → 2. Két összefüggő tábla](02-2-ket-osszefuggo-tabla.md) · [Következő → 2. Két összefüggő tábla](02-2-ket-osszefuggo-tabla.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)

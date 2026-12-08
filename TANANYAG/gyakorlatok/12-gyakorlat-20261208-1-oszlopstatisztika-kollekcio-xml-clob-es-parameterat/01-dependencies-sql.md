@@ -24,3 +24,7 @@ Oszloponként számolt COUNT(oszlop) kihagyja a NULL-t. A FIRST/NEXT és EXISTS 
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_dog_manager_col_stats.sql · olvasási útmutató](02-dog-manager-col-stats-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

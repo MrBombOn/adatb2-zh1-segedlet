@@ -4,6 +4,8 @@
 
 A mező helyét úgy döntsd el, hogy megkérdezed, változhat-e az értéke két esemény között. Egy műszer gyári száma a műszeré. A mérés dátuma minden méréskor más lehet, ezért az esemény sorához tartozik.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kulcs.md)
+
 ```sql
 FOREIGN KEY (<esemeny_szulo_id>) REFERENCES <torzs>(<id>)
 ```
@@ -21,3 +23,7 @@ FOREIGN KEY (<esemeny_szulo_id>) REFERENCES <torzs>(<id>)
 3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).
+
+---
+
+[← Táblatervezés · feladatmondatok példákkal](README.md) · [Következő → „Kötelező”, „egyedi”, „pozitív”](02-kotelezo-egyedi-pozitiv.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

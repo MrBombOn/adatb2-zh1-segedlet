@@ -48,3 +48,7 @@
 ## Hogyan válassz aloldalt?
 
 Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.
+
+---
+
+[← Korábbi feladatsorok](README.md) · [Következő → ZH1 · alap SQL](zh1/README.md) · könyvtári feladattípusok](zh1-pot.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)

@@ -18,3 +18,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [1. Automatikus kulcsok a betöltés előtt](01-1-automatikus-kulcsok-a-betoltes-elott.md)
 - [2. Közös hibacsomag](02-2-kozos-hibacsomag.md)
+
+---
+
+[← Próba ZH3 · összetett adatbázis-műveletek](../proba3.md) · [Következő → 1. Automatikus kulcsok a betöltés előtt](01-1-automatikus-kulcsok-a-betoltes-elott.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

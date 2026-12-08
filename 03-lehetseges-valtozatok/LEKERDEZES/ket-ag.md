@@ -10,6 +10,8 @@ Egy műhelyhez szerelők és gépek is tartoznak. Mindkét ág darabszámát ké
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/nezet.md)
+
 ```sql
 GROUP BY <szulo_id>
 ```
@@ -31,3 +33,7 @@ Két szerelő és három gép közvetlen összekapcsolása hat kombináció. A v
 3. Azonos nevű elemeknél tisztázd, hogy eseményeket vagy különböző elemeket kell számolni. Két eseményből a darab akkor is kettő lehet, ha mindkét címke azonos.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 3. Nevek 0, 1 vagy több kapcsolatnál](../../ZH/proba2/03-3-nevek-0-1-vagy-tobb-kapcsolatnal.md) · [ZH1 / 7. Összesítő nézet](../../ZH/zh1/07-7-osszesito-nezet.md).
+
+---
+
+[← Csak azok, akikhez egyetlen megfelelő esemény sem tartozik](nincs-kapcsolat.md) · [Következő → Mindkettőben szereplő vagy csak az elsőben lévő kulcsok](halmaz.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

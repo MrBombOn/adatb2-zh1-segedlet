@@ -27,3 +27,7 @@ Oszloponként számolt COUNT(oszlop) kihagyja a NULL-t. A FIRST/NEXT és EXISTS 
 
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
 - `EXECUTE IMMEDIATE` – a futáskor összeállított utasítás végrehajtása.
+
+---
+
+[← 01_dependencies.sql · olvasási útmutató](01-dependencies-sql.md) · [Következő → 03_ty_vacc_type_l.tps · olvasási útmutató](03-ty-vacc-type-l-tps.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

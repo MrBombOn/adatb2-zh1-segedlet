@@ -54,3 +54,9 @@ BEGIN
 END;
 /
 ~~~
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A lejárt nyitott sor állapota megváltozott, a kész soré változatlan.
+
+[← 8 · Két opcionális szűrő dinamikus SQL-ben, saját típuslistával](kereso.md) · [Következő → Gyakorlás az összpótra](../GYAKORLAS.md) · [Elakadtam](../HIBAKERESO.md)

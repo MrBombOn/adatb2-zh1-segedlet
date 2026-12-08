@@ -19,3 +19,7 @@ A nézet eredménye változhat az alaptábla adatainak módosításakor. Módos�
 1. Előbb külön futtasd a nézetbe szánt SELECT-et. Nevezd el a számított kimeneti oszlopokat.
 2. Készítsd el a nézetet, majd a nézet nevéből indított olvasással próbáld. A végeredmény megjelenítési sorrendjét a használó lekérdezésben add meg.
 3. Ugyanabban a munkamenetben változtass egy próbaalapsort és olvasd vissza a normál nézetet. A várt változásnak látszania kell.
+
+---
+
+[← 03_dog_manager_update.sql · olvasási útmutató](03-dog-manager-update-sql.md) · [Következő → Gyakorlat-20261129 (4) · Függvények és visszatérési utak](../04-gyakorlat-20261129-4-fuggvenyek-es-visszateresi-utak/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

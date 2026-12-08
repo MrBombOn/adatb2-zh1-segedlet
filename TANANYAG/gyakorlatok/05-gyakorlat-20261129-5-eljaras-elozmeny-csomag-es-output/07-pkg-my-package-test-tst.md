@@ -19,3 +19,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 1. A hívás előtt írd ki a választott bemenetet, és számold ki egy kis mintára a várható eredményt.
 2. Nézd meg az aláírást: a függvényértéket, OUT változót és konzolos sort három külön helyen lehet ellenőrizni.
 3. Futtasd a normál próba után az üres vagy hiányzó adat esetét is. Módosító programnál ellenőrző SELECT-tel olvasd vissza a célkulcsot.
+
+---
+
+[← 06_pkg_my_package.pck · olvasási útmutató](06-pkg-my-package-pck.md) · [Következő → 08_all_dog_details.prc · olvasási útmutató](08-all-dog-details-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

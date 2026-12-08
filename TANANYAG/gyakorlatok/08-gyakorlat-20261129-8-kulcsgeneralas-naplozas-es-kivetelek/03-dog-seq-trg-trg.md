@@ -25,3 +25,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `BEFORE INSERT` – a beszúrás előtti esemény.
+
+---
+
+[← 02_dog_seq.sql · olvasási útmutató](02-dog-seq-sql.md) · [Következő → 04_dog_manager_vacc_type_alters_seq.sql · olvasási útmutató](04-dog-manager-vacc-type-alters-seq-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

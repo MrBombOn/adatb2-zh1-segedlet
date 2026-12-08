@@ -10,6 +10,8 @@ A bónuszpélda több átalakítást kapcsol össze: relációs sorok → objekt
 
 CLOB olvasási részlet:
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
 DBMS_LOB.SUBSTR(<clob>, <hossz>, <kezdo_pozicio>)
 ```
@@ -23,3 +25,7 @@ A hossz itt a kért karakterek száma, a kezdőpozíció 1-től számít. Az ABC
 1. Döntsd el, hogy a kimenet hossz, kezdőpozíció vagy maga a részszöveg. Ezek három különböző típusú kérés.
 2. A DBMS_LOB.SUBSTR argumentumainál a kért hossz megelőzi az 1-től induló pozíciót. CLOB-nál karakterekben gondolkozz.
 3. Az ABCDEF mintából a negyedik karaktertől kért kettő DE. Próbálj a szöveg végénél induló olvasást is.
+
+---
+
+[← Oszloponkénti statisztika ismeretlen oszlopnevekkel](oszloponkenti-statisztika-ismeretlen-oszlopnevekkel.md) · [Következő → Függőségek, napló és jogosultság több egységnél](fuggosegek-naplo-es-jogosultsag-tobb-egysegnel.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

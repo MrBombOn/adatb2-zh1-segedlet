@@ -1,12 +1,10 @@
 # Kapcsolás, összesítés és rangsor
 
-[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/nezet.md)
+## Milyen egy eredménysor?
 
-[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+Indulj a megőrzendő táblából. A példában két mérés és egy üres műszer összesen három eredménysort ad. Ezen ellenőrizd az összesítést és a rangsort. [Teljes példa, futtatás és várt eredmény →](../PELDATAR/nezet.md)
 
-[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
-
-[Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
+[Szintaxis műveletenként](lepesek/README.md) · [Feladatmondatok értelmezése](ertelmezes/README.md) · [Hibakód alapján keresek](../HIBAKERESO.md)
 
 **Ha ilyesmit olvasol:** Pár nélkül is; csoportonként; minden sor mellett; legutolsó.
 
@@ -51,3 +49,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [Lekérdezések értelmezése · feladatmondatok példákkal](PELDAK.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Kapcsolás, összesítés és rangsor](lepesek/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/nezet.md)

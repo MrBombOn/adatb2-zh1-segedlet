@@ -17,3 +17,7 @@ Olvasd el a feladatban az igét és a megszorító szavakat is. A hozzájuk ill�
 
 - [„Adja vissza”, „adja át” és „írja ki”](01-adja-vissza-adja-at-es-irja-ki.md)
 - [„Nincs találat” és „nincs kapcsolt sora”](02-nincs-talalat-es-nincs-kapcsolt-sora.md)
+
+---
+
+[← 4. Csomag és inicializálás](../lepesek/04-4-csomag-es-inicializalas.md) · [Következő → „Adja vissza”, „adja át” és „írja ki”](01-adja-vissza-adja-at-es-irja-ki.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

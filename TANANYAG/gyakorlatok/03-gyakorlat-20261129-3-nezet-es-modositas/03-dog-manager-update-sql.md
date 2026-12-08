@@ -19,3 +19,7 @@ A nézet eredménye változhat az alaptábla adatainak módosításakor. Módos�
 1. Külön SELECT-ben listázd ki az érintett szülőkulcsokat és a tervezett új értékeket.
 2. Számold ki egy soron kézzel: 120 tíz százalékkal növelve 132. Kétszeri növelés már más eredményt ad.
 3. Próbálj két kapcsolódó eseményt egyetlen szülőhöz. A feltétel ettől teljesül, de a százalékot egy módosításkor egyszer alkalmazd.
+
+---
+
+[← 02_view.sql · olvasási útmutató](02-view-sql.md) · [Következő → 04_select_view.sql · olvasási útmutató](04-select-view-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

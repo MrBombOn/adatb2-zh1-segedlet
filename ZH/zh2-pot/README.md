@@ -17,3 +17,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [1. Kétparaméteres konstruktor](01-1-ketparameteres-konstruktor.md)
 - [2. Hiányzó szülő és üres lista](02-2-hianyzo-szulo-es-ures-lista.md)
+
+---
+
+[← ZH2 pót · bérlések és csomagállapot](../zh2-pot.md) · [Következő → 1. Kétparaméteres konstruktor](01-1-ketparameteres-konstruktor.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

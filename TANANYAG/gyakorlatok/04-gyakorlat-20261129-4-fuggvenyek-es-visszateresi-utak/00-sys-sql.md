@@ -29,3 +29,7 @@ Dátum mínusz szám napokkal tol vissza. A darabszám szerinti elágazást és 
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 (4) · Függvények és visszatérési utak](README.md) · [Következő → 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

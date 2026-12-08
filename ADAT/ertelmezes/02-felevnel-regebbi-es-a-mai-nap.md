@@ -4,6 +4,8 @@
 
 Döntsd el, hogy időponttal vagy naptári nappal kell számolni. Naptári hónapok eltolásánál számolj hónapban. A határ pontos napjára a két szigorú egyenlőtlenség egyike sem igaz.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/hozzaadas.md)
+
 ```sql
 ADD_MONTHS(<viszonyitasi_nap>, -6)
 ```
@@ -21,3 +23,7 @@ ADD_MONTHS(<viszonyitasi_nap>, -6)
 3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 6. Dátum szerinti szétválogatás](../../ZH/zh1/06-6-datum-szerinti-szetvalogatas.md) · [ZH1-POTPOT / 3. Adatok relatív dátumokkal](../../ZH/zh1-potpot/04-3-adatok-relativ-datumokkal.md).
+
+---
+
+[← „Egyszerre több sort” és „ha már megvan”](01-egyszerre-tobb-sort-es-ha-mar-megvan.md) · [Következő → „Növeld valamennyivel” és „legyen az új érték”](03-noveld-valamennyivel-es-legyen-az-uj-ertek.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/hozzaadas.md)

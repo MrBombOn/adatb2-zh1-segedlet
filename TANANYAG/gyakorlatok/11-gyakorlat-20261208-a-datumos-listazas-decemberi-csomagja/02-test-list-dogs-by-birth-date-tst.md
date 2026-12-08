@@ -20,3 +20,7 @@ Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát é
 1. A hívás előtt írd ki a választott bemenetet, és számold ki egy kis mintára a várható eredményt.
 2. Nézd meg az aláírást: a függvényértéket, OUT változót és konzolos sort három külön helyen lehet ellenőrizni.
 3. Futtasd a normál próba után az üres vagy hiányzó adat esetét is. Módosító programnál ellenőrző SELECT-tel olvasd vissza a célkulcsot.
+
+---
+
+[← 01_list_dogs_by_birth_date.fnc · olvasási útmutató](01-list-dogs-by-birth-date-fnc.md) · [Következő → 03_dependencies.sql · olvasási útmutató](03-dependencies-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -1,12 +1,10 @@
 # Objektum és gyűjtemény
 
-[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/kereso.md)
+## Egy érték, egy objektum vagy objektumok listája kell?
 
-[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+Fordítsd a specifikációt, a típustörzset és a listatípust ebben a sorrendben. A tesztben az egy- és kétargumentumos konstruktor eltérő eredményt ad. [Teljes példa, futtatás és várt eredmény →](../PELDATAR/objektum.md)
 
-[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
-
-[Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
+[Szintaxis műveletenként](lepesek/README.md) · [Feladatmondatok értelmezése](ertelmezes/README.md) · [Hibakód alapján keresek](../HIBAKERESO.md)
 
 **Ha ilyesmit olvasol:** Saját típus; konstruktor; lista; asszociatív tömb.
 
@@ -41,3 +39,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [Objektumok és listák · feladatmondatok példákkal](PELDAK.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Objektum és gyűjtemény](lepesek/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/objektum.md)

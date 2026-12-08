@@ -24,3 +24,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 
 - `INSERT INTO` – új sor felvétele.
 - `COMMIT` – a tranzakció véglegesítése.
+
+---
+
+[← 10_err_log.sql · olvasási útmutató](10-err-log-sql.md) · [Következő → 12_pkg_exception.pks · olvasási útmutató](12-pkg-exception-pks.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

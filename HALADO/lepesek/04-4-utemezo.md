@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Scheduler-hívások helye egy BEGIN … END; blokkban.**
+
 ```sql
 DBMS_SCHEDULER.CREATE_JOB(...)
 DBMS_SCHEDULER.RUN_JOB(...)
@@ -18,3 +20,7 @@ A job_name a job neve, job_action a futtatandó művelet. Tárolt eljárásnál 
 3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 5. Ütemezett állapotváltás és kézi próba](../../ZH/proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md).
+
+---
+
+[← 3. Bind és több eredménysor](03-3-bind-es-tobb-eredmenysor.md) · [Következő → Összetett műveletek · feladatmondatok példákkal](../ertelmezes/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/idozites.md)

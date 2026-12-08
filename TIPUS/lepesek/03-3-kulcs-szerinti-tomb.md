@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kulcs.md)
+
 ```sql
 TYPE <nev> IS TABLE OF VARCHAR2(100) INDEX BY VARCHAR2(40);
 ```
@@ -17,3 +19,7 @@ A bal oldali típus a tárolt értéké, a jobb oldali a kulcsé. A tömböt tö
 3. Az utolsó kulcs után a NEXT eredménye NULL. A kimenetben két elem között egy elválasztónak kell állnia.
 
 **Hasonló művelet korábbi lapon:** [ZH2-POT / 3. Asszociatív tömb és OUT szöveg](../../ZH/zh2-pot/03-3-asszociativ-tomb-es-out-szoveg.md).
+
+---
+
+[← 2. Objektumok listája](02-2-objektumok-listaja.md) · [Következő → Objektumok és listák · feladatmondatok példákkal](../ertelmezes/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

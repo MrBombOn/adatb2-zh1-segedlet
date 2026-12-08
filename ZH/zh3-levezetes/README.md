@@ -18,3 +18,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [1. Hogyan függ össze a kezdőérték, a trigger és a betöltés?](01-1-hogyan-fugg-ossze-a-kezdoertek-a-trigger-es-a-betoltes.md)
 - [2. Hogyan lesz a feladatmondatból hibacsomag?](02-2-hogyan-lesz-a-feladatmondatbol-hibacsomag.md)
+
+---
+
+[← ZH3-próba · öt összetett feladat levezetése](../zh3-levezetes.md) · [Következő → 1. Hogyan függ össze a kezdőérték, a trigger és a betöltés?](01-1-hogyan-fugg-ossze-a-kezdoertek-a-trigger-es-a-betoltes.md) · [Következő → 1. Hogyan függ össze a kezdőérték, a trigger és a betöltés?](01-1-hogyan-fugg-ossze-a-kezdoertek-a-trigger-es-a-betoltes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

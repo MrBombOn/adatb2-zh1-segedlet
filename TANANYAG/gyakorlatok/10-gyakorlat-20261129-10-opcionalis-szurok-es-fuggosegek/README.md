@@ -16,3 +16,18 @@ Próbáld ki a név- és dátumszűrőt négy kombinációban: egyik sem, csak a
 1. Az első fordítási hibát olvasd el a USER_ERRORS nézetben. Írd fel a program nevét és típusát is, mert a csomag fejlécének és törzsének neve egyezik.
 2. A USER_DEPENDENCIES alapján ellenőrizd a hivatkozott típus vagy csomag állapotát. Előbbről indulj a függőségi láncon.
 3. A javítás után az alapprogramot és a ráépülő rutint külön fordítsd, majd hívd meg egy ismert bemenettel.
+
+## Honnan látom, mit kell előbb fordítani?
+
+~~~sql
+SELECT name, type, referenced_name, referenced_type
+FROM user_dependencies
+WHERE name = 'EG_KERES' AND referenced_owner = USER
+ORDER BY referenced_type,referenced_name;
+~~~
+
+Az EG_KERES keresőfüggvény létrehozása után itt találod a saját sémában létező hivatkozásait. Üres eredménynél ellenőrizd a nevet. A dinamikus SQL szövegébe írt táblanevek nem feltétlenül jelennek meg statikus függőségként.
+
+---
+
+[← 05_dog_manager_execute_immediate.sql · olvasási útmutató](../09-gyakorlat-20261129-9-scheduler-es-dinamikus-kurzorok/05-dog-manager-execute-immediate-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/kereso.md)

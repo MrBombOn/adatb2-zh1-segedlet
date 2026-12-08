@@ -27,3 +27,7 @@ A nézet eredménye változhat az alaptábla adatainak módosításakor. Módos�
 
 - `CREATE TABLE` – a táblák definiálása.
 - `INSERT INTO` – új sor felvétele.
+
+---
+
+[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_view.sql · olvasási útmutató](02-view-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

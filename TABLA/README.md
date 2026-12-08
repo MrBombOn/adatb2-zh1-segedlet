@@ -1,12 +1,10 @@
 # Táblák és megszorítások
 
-[Teljes gyakorlópélda kóddal és ellenőrzéssel](../PELDATAR/kulcs.md)
+## A diagramtól a kész táblákig
 
-[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+Válassz adattípust, hozd létre az oszlopokat, majd add meg a szülő elsődleges kulcsát és a gyermek idegen kulcsát. Az utolsó SELECT a bekötést ellenőrzi. [Teljes példa, futtatás és várt eredmény →](../PELDATAR/kulcs.md)
 
-[Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
-
-[Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
+[Szintaxis műveletenként](lepesek/README.md) · [Feladatmondatok értelmezése](ertelmezes/README.md) · [Hibakód alapján keresek](../HIBAKERESO.md)
 
 **Ha ilyesmit olvasol:** Tároljuk; kötelező; egyedi; utólag add hozzá.
 
@@ -41,3 +39,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [Táblatervezés · feladatmondatok példákkal](PELDAK.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Táblák és megszorítások](lepesek/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/kulcs.md)

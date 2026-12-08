@@ -35,3 +35,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 **Két belépési pont**
 
 - [Tananyagmutató](TANANYAG.md)
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](README.md) · [Következő → Oracle 11g példatár · csillagászati megfigyelések](PELDATAR/README.md) · [Elakadtam](HIBAKERESO.md)

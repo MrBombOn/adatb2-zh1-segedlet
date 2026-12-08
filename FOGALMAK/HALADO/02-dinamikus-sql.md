@@ -21,3 +21,7 @@ Kivételágban `IF v_cur%ISOPEN THEN CLOSE v_cur; END IF;`, majd a feladat szeri
 3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../../ZH/proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
+
+---
+
+[← Triggerek és zárolás](01-triggerek-es-zarolas.md) · [Következő → Ütemezés](03-utemezes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kereso.md)

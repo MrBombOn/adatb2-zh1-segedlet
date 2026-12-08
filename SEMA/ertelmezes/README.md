@@ -16,3 +16,7 @@ Olvasd el a feladatban az igét és a megszorító szavakat is. A hozzájuk ill�
 
 - [„Hozd létre, és ebben dolgozz tovább”](01-hozd-letre-es-ebben-dolgozz-tovabb.md)
 - [„Add meg a megfelelő jogokat”](02-add-meg-a-megfelelo-jogokat.md)
+
+---
+
+[← 5. Ismételhető előkészítés](../lepesek/05-5-ismetelheto-elokeszites.md) · [Következő → „Hozd létre, és ebben dolgozz tovább”](01-hozd-letre-es-ebben-dolgozz-tovabb.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)

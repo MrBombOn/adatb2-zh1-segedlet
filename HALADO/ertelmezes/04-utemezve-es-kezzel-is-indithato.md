@@ -4,6 +4,8 @@
 
 Három dolgot próbálj külön: mely rekordok jogosultak, mit módosít rajtuk a rutin, és melyik rutint indítja a job. Egy kézi indításnál ugyanazt az adathatást kell megfigyelned, amelyet az időzített futástól vársz.
 
+**Név szerinti argumentum a RUN_JOB hívásban.**
+
 ```sql
 use_current_session => TRUE
 ```
@@ -21,3 +23,7 @@ use_current_session => TRUE
 3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 5. Ütemezett állapotváltás és kézi próba](../../ZH/proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md).
+
+---
+
+[← „Paraméterezve, futás közben”](03-parameterezve-futas-kozben.md) · [Következő → Összetett műveletek · feladatmondatok példákkal](../PELDAK.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/idozites.md)

@@ -22,3 +22,7 @@
 3. Próbálj üres eredményt és aposztrófot tartalmazó keresett szöveget. A sikeres és hibás futások után vizsgáld a kurzor lezárását.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 4. Dinamikus lekérdezés két bemenettel](../proba3/04-4-dinamikus-lekerdezes-ket-bemenettel.md).
+
+---
+
+[← 3. Zárolt módosítás · a négy futási út](03-3-zarolt-modositas-a-negy-futasi-ut.md) · [Következő → 5. Ütemezett állapotváltás · hogyan ellenőrizhető lépésenként?](05-5-utemezett-allapotvaltas-hogyan-ellenorizheto-lepesenkent.md) · [Következő → 5. Ütemezett állapotváltás · hogyan ellenőrizhető lépésenként?](05-5-utemezett-allapotvaltas-hogyan-ellenorizheto-lepesenkent.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kereso.md)

@@ -43,3 +43,7 @@
 ## Hogyan válassz aloldalt?
 
 Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemenetét, majd keresd ki a lapról a szintaktikai kapaszkodót. A feladat végén az önellenőrzéssel ellenőrizd a saját megoldásodat.
+
+---
+
+[← 6. Nulla darab, szövegszűrés és felső küszöb](zh1-pot/07-6-nulla-darab-szovegszures-es-felso-kuszob.md) · [Következő → ZH1 pótpót · összetett SQL](zh1-potpot/README.md) · [Következő → Próba ZH2 · objektumok és készlet](proba2.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)

@@ -22,3 +22,7 @@
 ## Hogyan válassz aloldalt?
 
 Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a gyakorlati oldalon a fájl szerepét azonosítsd. A fájlok működését a saját Moodle-példányodban kövesd.
+
+---
+
+[← Tananyag](../README.md) · [Következő → 00. Bevezetés és Oracle a gyakorlatban](00-00-bevezetes-es-oracle-a-gyakorlatban/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

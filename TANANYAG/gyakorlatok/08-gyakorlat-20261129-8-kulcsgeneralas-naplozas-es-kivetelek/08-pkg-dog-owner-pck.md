@@ -21,3 +21,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 3. Hívd meg kétszer ugyanabban a kapcsolatban, majd új kapcsolatban is. A munkamenetek csomagállapota elkülönül.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 4. Csomag és három művelet](../../../ZH/proba2/04-4-csomag-es-harom-muvelet.md) · [ZH2 / 4. Óradíjkezelő csomag](../../../ZH/zh2/04-4-oradijkezelo-csomag.md).
+
+---
+
+[← 07_vacc_type_h_trg.trg · olvasási útmutató](07-vacc-type-h-trg-trg.md) · [Következő → 09_dog_owner_ch_trg.trg · olvasási útmutató](09-dog-owner-ch-trg-trg.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

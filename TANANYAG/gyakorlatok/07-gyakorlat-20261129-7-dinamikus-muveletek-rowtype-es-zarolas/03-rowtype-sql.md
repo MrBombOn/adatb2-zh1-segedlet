@@ -28,3 +28,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 
 - `BULK COLLECT` – az eredménysorok összegyűjtése.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 02_dynamic.sql · olvasási útmutató](02-dynamic-sql.md) · [Következő → 04_dog_manager_deadlock.pdc · olvasási útmutató](04-dog-manager-deadlock-pdc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

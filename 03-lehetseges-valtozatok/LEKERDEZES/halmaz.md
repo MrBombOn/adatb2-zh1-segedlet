@@ -10,6 +10,8 @@ Mindkét listából ugyanazt az üzleti azonosítót válaszd ki. Ha mellé a me
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kulcs.md)
+
 ```sql
 <elso_select> MINUS <masodik_select>
 ```
@@ -29,3 +31,7 @@ A bemenet 2, 2, 5 és 5, 7. A különbség az első irányban egyetlen 2, fordí
 1. Mindkét oldalon ugyanazt az üzleti azonosítót és azonos számú, kompatibilis oszlopot válassz.
 2. A két oldal sorrendjét a kérdés iránya dönti el. A MINUS a bal oldal különböző, jobb oldalon hiányzó sorait adja.
 3. A 4, 4, 9 és a 9, 12 listákból balról jobbra csak 4 várható. A duplikált előfordulás egyszer jelenik meg.
+
+---
+
+[← Két független gyermeklista összesítése](ket-ag.md) · [Következő → ADAT · további változatok](../ADAT/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

@@ -23,3 +23,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 08_all_dog_details.prc · olvasási útmutató](08-all-dog-details-prc.md) · [Következő → Gyakorlat-20261129 (6) · Kurzorváltozatok, típus, BULK COLLECT](../06-gyakorlat-20261129-6-kurzorvaltozatok-tipus-bulk-collect/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

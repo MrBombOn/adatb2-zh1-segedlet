@@ -20,3 +20,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [0. Ismételhető séma-előkészítés](01-0-ismetelheto-sema-elokeszites.md)
 - [1. Mezőtípusok kiválasztása](02-1-mezotipusok-kivalasztasa.md)
+
+---
+
+[← ZH1 pótpót · összetett SQL](../zh1-potpot.md) · [Következő → 0. Ismételhető séma-előkészítés](01-0-ismetelheto-sema-elokeszites.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

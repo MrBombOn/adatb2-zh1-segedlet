@@ -45,3 +45,9 @@ END;
 ~~~
 
 A 41-es sorában két cím és „ismetelt”, a 42-esnél „- (ures)” jelenik meg. A tömb kulcsa mérési ID, így az ismétlődő címek sem írják felül egymást. A FIRST és NEXT valóban létező szöveges kulcsra lép. Szöveges indexelésnél a bejárás sorrendje nem garantált számsorrend. Nagy listánál a VARCHAR2 mérethatárát és a hívó kimeneti változójának méretét is figyelembe kell venni.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** Mindkét műszerhez láttad az OUT eredményt, az üreshez kötőjelet.
+
+[← 4 · Archívum feltöltése ismételhető MERGE utasítással](archiv.md) · [Következő → Objektum, konstruktor és objektumlista egyben](objektum.md) · [Elakadtam](../HIBAKERESO.md)

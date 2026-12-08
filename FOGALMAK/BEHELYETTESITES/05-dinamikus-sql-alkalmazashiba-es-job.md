@@ -17,3 +17,7 @@
 3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../../ZH/proba3/02-2-kozos-hibacsomag.md).
+
+---
+
+[← PL/SQL-ben hová írhatok értéket?](04-pl-sql-ben-hova-irhatok-erteket.md) · [Következő → Oracle 11g SQL](../SQL/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kereso.md)

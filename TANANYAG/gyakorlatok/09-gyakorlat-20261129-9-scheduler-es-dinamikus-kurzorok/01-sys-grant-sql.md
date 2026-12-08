@@ -23,3 +23,7 @@ Azonosítsd a deklarált típust vagy a hívott programegységet. Nézd meg a f�
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `GRANT` – jogok kiosztása.
+
+---
+
+[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_job.sql · olvasási útmutató](02-job-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

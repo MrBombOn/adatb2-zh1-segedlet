@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 ADD_MONTHS(<datum>, <honapok>)
 ```
@@ -25,3 +27,7 @@ A negatív hónapszám visszafelé számol. A napi pontossághoz TRUNC használh
 3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 6. Dátum szerinti szétválogatás](../zh1/06-6-datum-szerinti-szetvalogatas.md).
+
+---
+
+[← 2. Megszorítások utólag](03-2-megszoritasok-utolag.md) · [Következő → 4. Rendezett lista, kétféle bekerülési ok](05-4-rendezett-lista-ketfele-bekerulesi-ok.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

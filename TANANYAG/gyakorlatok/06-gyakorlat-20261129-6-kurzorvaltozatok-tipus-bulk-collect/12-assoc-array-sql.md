@@ -26,3 +26,7 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 11_single_type.sql · olvasási útmutató](11-single-type-sql.md) · [Következő → Gyakorlat-20261129 (7) · Dinamikus műveletek, %ROWTYPE és zárolás](../07-gyakorlat-20261129-7-dinamikus-muveletek-rowtype-es-zarolas/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

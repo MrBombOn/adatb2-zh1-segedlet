@@ -19,3 +19,7 @@ Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, m
 1. A FROM oldalra kerüljön a megtartandó entitás. Az ON feltételben először csak a kulcskapcsolatot vizsgáld.
 2. Adj hozzá egy szülőt gyermek nélkül. Döntsd el, hogy a gyermekre vonatkozó további szűrés az ON-ba vagy a WHERE-be való.
 3. Összesítés előtt keresd meg ezt a sort. A gyermek kulcsa NULL legyen, így a COUNT(gyermek_kulcs) értéke később 0.
+
+---
+
+[← 004_dog_manager_insert_data.sql · olvasási útmutató](004-dog-manager-insert-data-sql.md) · [Következő → Gyakorlat-20261129 (1) · SELECT és induló DML/DDL](../02-gyakorlat-20261129-1-select-es-indulo-dml-ddl/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -24,3 +24,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `INSERT INTO` – új sor felvétele.
+
+---
+
+[← 05_table.sql · olvasási útmutató](05-table-sql.md) · [Következő → Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek](../08-gyakorlat-20261129-8-kulcsgeneralas-naplozas-es-kivetelek/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

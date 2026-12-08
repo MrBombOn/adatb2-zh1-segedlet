@@ -18,3 +18,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 
 - [Nevet kér vagy adatot?](01-nevet-ker-vagy-adatot.md)
 - [Oszloplista, kifejezés, feltétel vagy rendezés?](02-oszloplista-kifejezes-feltetel-vagy-rendezes.md)
+
+---
+
+[← Szintaxis és fogalmak](../README.md) · [Következő → Nevet kér vagy adatot?](01-nevet-ker-vagy-adatot.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

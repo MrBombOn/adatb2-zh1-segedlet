@@ -32,3 +32,7 @@ Ezeket a változatokat a megismert tananyagból állítottuk össze. Tanuláskor
 ## Hogyan válassz aloldalt?
 
 Ezek külön gyakorlási lehetőségek. Válassz egy változatot, írd le, miben tér el az alapesettől, majd ugyanazon próbaadatokon számold ki mindkettő várt eredményét.
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → LEKERDEZES · további változatok](LEKERDEZES/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)

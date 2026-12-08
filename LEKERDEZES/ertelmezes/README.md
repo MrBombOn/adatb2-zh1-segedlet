@@ -17,3 +17,7 @@ Olvasd el a feladatban az igét és a megszorító szavakat is. A hozzájuk ill�
 
 - [„Minden szülő, akkor is, ha nulla”](01-minden-szulo-akkor-is-ha-nulla.md)
 - [„Csoportonként” és „minden sor mellett”](02-csoportonkent-es-minden-sor-mellett.md)
+
+---
+
+[← 5. Nézet](../lepesek/05-5-nezet.md) · [Következő → „Minden szülő, akkor is, ha nulla”](01-minden-szulo-akkor-is-ha-nulla.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

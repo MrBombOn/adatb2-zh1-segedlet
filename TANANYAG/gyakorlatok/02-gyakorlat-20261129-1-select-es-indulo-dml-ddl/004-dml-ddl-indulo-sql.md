@@ -31,3 +31,7 @@ Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos
 - `CREATE TABLE` – a táblák definiálása.
 - `FOR UPDATE` – a sor zárolása.
 - `ROLLBACK` – a változások visszavonása.
+
+---
+
+[← 003_selects.sql · olvasási útmutató](003-selects-sql.md) · [Következő → Gyakorlat-20261129 (3) · Nézet és módosítás](../03-gyakorlat-20261129-3-nezet-es-modositas/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

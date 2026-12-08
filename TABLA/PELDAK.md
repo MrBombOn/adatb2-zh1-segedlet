@@ -23,3 +23,7 @@
 ## Hogyan válassz aloldalt?
 
 Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+---
+
+[← „Összesen hat számjegy, három tizedes”](ertelmezes/03-osszesen-hat-szamjegy-harom-tizedes.md) · [Következő → 1 · A rajztól a működő idegen kulcsig](../PELDATAR/kulcs.md) · [Elakadtam](../HIBAKERESO.md)

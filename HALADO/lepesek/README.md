@@ -17,3 +17,7 @@ A műveletek közül válaszd ki az első olyat, amelynek az eredménye még hi�
 
 - [1. Szekvencia és trigger](01-1-szekvencia-es-trigger.md)
 - [2. Zárolás és hiba](02-2-zarolas-es-hiba.md)
+
+---
+
+[← Trigger, zárolás, dinamikus SQL és job](../README.md) · [Következő → 1. Szekvencia és trigger](01-1-szekvencia-es-trigger.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kereso.md)

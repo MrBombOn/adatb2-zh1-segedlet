@@ -27,3 +27,7 @@ Az utólagos szabály alakja `ALTER TABLE <tábla> ADD CONSTRAINT <név> <szabá
 3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).
+
+---
+
+[← Oracle 11g SQL](README.md) · [Következő → Lekérdezés](02-lekerdezes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

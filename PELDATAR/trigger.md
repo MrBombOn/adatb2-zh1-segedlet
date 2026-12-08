@@ -65,3 +65,9 @@ UPDATE eg_meres SET ido_perc = 15 WHERE id = 71;
 SELECT muvelet, verzio, os_nev FROM eg_meres WHERE id = 71;
 ROLLBACK TO proba;
 ~~~
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A két mérés azonosítója 71 és 72. Az auditpróbát visszagörgetted.
+
+[← ALTER TABLE · Mit írhatsz az utasítás után?](alter.md) · [Következő → 3 · Üres szülősor, részletek, csoportösszeg és sorszám](nezet.md) · [Elakadtam](../HIBAKERESO.md)

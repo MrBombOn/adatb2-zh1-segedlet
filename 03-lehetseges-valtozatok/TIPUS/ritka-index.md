@@ -10,6 +10,8 @@ A lista elemszáma és a legnagyobb index eltérhet. Bejárás előtt ellenőriz
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
 k := <lista>.NEXT(k);
 ```
@@ -31,3 +33,7 @@ Az első létező indexet FIRST adja. Az elem kiolvasása után NEXT-tel lépj t
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+
+---
+
+[← TIPUS · további változatok](README.md) · [Következő → HALADO · további változatok](../HALADO/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

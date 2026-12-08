@@ -30,3 +30,7 @@ Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát é
 - `EXECUTE IMMEDIATE` – a futáskor összeállított utasítás végrehajtása.
 - `BULK COLLECT` – az eredménysorok összegyűjtése.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_test_list_dogs_by_birth_date.tst · olvasási útmutató](02-test-list-dogs-by-birth-date-tst.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

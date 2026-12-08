@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kurzor.md)
+
 ```sql
 TYPE <nev> IS TABLE OF VARCHAR2(100) INDEX BY VARCHAR2(40);
 ```
@@ -23,3 +25,7 @@ A bal oldali típus a tárolt értéké, a jobb oldali a kulcsé. A tömböt tö
 1. Írd fel külön a tömb kulcsának és értékének típusát. Számkulcs szöveggé alakításához gondoskodj következetes formáról.
 2. Töltsd fel két nem szomszédos kulccsal és járd be FIRST, majd NEXT segítségével.
 3. Az utolsó kulcs után a NEXT eredménye NULL. A kimenetben két elem között egy elválasztónak kell állnia.
+
+---
+
+[← 2. Hiányzó szülő és üres lista](02-2-hianyzo-szulo-es-ures-lista.md) · [Következő → 4. Költség, kategória és módosítás](04-4-koltseg-kategoria-es-modositas.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

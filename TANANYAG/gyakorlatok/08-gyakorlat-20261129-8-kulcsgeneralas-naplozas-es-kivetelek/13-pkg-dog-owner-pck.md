@@ -22,3 +22,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 3. Hívd meg kétszer ugyanabban a kapcsolatban, majd új kapcsolatban is. A munkamenetek csomagállapota elkülönül.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 4. Csomag és három művelet](../../../ZH/proba2/04-4-csomag-es-harom-muvelet.md) · [ZH2 / 4. Óradíjkezelő csomag](../../../ZH/zh2/04-4-oradijkezelo-csomag.md).
+
+---
+
+[← 12_pkg_exception.pks · olvasási útmutató](12-pkg-exception-pks.md) · [Következő → Gyakorlat-20261129 (9) · Scheduler és dinamikus kurzorok](../09-gyakorlat-20261129-9-scheduler-es-dinamikus-kurzorok/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -4,6 +4,8 @@
 
 Az első kitétel az SQL-utasítások számára, a második az újrafuttatás eredményére vonatkozik. Írj fel két kulcslistát, mielőtt utasítást választasz.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/hozzaadas.md)
+
 ```sql
 WHEN NOT MATCHED THEN INSERT (<celoszlopok>) VALUES (<forrasertekek>)
 ```
@@ -21,3 +23,7 @@ WHEN NOT MATCHED THEN INSERT (<celoszlopok>) VALUES (<forrasertekek>)
 3. Másodszorra azonos bemenettel nulla új sort várj. A már meglévő 2-es egy nem kulcs mezője is maradjon meg, ha kizárólag beszúrást kértek.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 5. Üres másolat és ismételhető feltöltés](../../ZH/zh1/05-5-ures-masolat-es-ismetelheto-feltoltes.md).
+
+---
+
+[← Adatmódosítás és dátumok · feladatmondatok példákkal](README.md) · [Következő → „Félévnél régebbi” és „a mai nap”](02-felevnel-regebbi-es-a-mai-nap.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/hozzaadas.md)

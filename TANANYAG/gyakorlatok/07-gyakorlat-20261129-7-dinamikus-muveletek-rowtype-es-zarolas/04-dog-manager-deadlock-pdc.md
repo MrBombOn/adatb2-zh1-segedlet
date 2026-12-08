@@ -27,3 +27,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 
 - `FOR UPDATE` – a sor zárolása.
 - `ROLLBACK` – a változások visszavonása.
+
+---
+
+[← 03_rowtype.sql · olvasási útmutató](03-rowtype-sql.md) · [Következő → 05_table.sql · olvasási útmutató](05-table-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

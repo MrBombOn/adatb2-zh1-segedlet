@@ -4,6 +4,8 @@
 
 Olvasd el, mely tábláknál hagyja el az INSERT az azonosítót, és mely későbbi sorok hivatkoznak az így keletkező értékre. Táblánként külön ellenőrizd a kezdőértéket és a lefordult trigger státuszát.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/modositas.md)
+
 ```sql
 <szekvencia>.NEXTVAL
 ```
@@ -21,3 +23,7 @@ Olvasd el, mely tábláknál hagyja el az INSERT az azonosítót, és mely kés�
 3. Az első ténylegesen beszúrt sort kérdezd le. Utána nézd meg, hogy a kapcsolt tesztsor ugyanarra a kulcsra mutat-e.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 1. Automatikus kulcsok a betöltés előtt](../../ZH/proba3/01-1-automatikus-kulcsok-a-betoltes-elott.md).
+
+---
+
+[← Összetett műveletek · feladatmondatok példákkal](README.md) · [Következő → „Más tranzakció ne módosíthassa” és „dobd tovább”](02-mas-tranzakcio-ne-modosithassa-es-dobd-tovabb.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/modositas.md)

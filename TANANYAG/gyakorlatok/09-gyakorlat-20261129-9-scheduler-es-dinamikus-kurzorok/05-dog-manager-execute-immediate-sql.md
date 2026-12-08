@@ -30,3 +30,7 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 - `EXECUTE IMMEDIATE` – a futáskor összeállított utasítás végrehajtása.
 - `BULK COLLECT` – az eredménysorok összegyűjtése.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 04_dog_manager_dbms_sql.sql · olvasási útmutató](04-dog-manager-dbms-sql-sql.md) · [Következő → Gyakorlat-20261129 (10) · Opcionális szűrők és függőségek](../10-gyakorlat-20261129-10-opcionalis-szurok-es-fuggosegek/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

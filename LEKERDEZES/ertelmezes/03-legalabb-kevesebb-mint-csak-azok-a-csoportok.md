@@ -4,6 +4,8 @@
 
 A sor tulajdonságát a csoportképzés előtt, az elkészült csoport méretét utána lehet szűrni. A névben szereplő betű sorjellemző. A kapcsolódó sorok darabszáma csoportjellemző.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/nezet.md)
+
 ```sql
 HAVING COUNT(<kulcs>) < <hatar>
 ```
@@ -21,3 +23,7 @@ HAVING COUNT(<kulcs>) < <hatar>
 3. Azonos nevű elemeknél tisztázd, hogy eseményeket vagy különböző elemeket kell számolni. Két eseményből a darab akkor is kettő lehet, ha mindkét címke azonos.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 3. Nevek 0, 1 vagy több kapcsolatnál](../../ZH/proba2/03-3-nevek-0-1-vagy-tobb-kapcsolatnal.md) · [ZH1 / 7. Összesítő nézet](../../ZH/zh1/07-7-osszesito-nezet.md).
+
+---
+
+[← „Csoportonként” és „minden sor mellett”](02-csoportonkent-es-minden-sor-mellett.md) · [Következő → „A legutolsóhoz tartozó összes adat”](04-a-legutolsohoz-tartozo-osszes-adat.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

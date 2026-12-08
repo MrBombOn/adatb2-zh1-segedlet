@@ -24,3 +24,7 @@ Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, m
 
 - `INSERT INTO` – új sor felvétele.
 - `COMMIT` – a tranzakció véglegesítése.
+
+---
+
+[← 003_vacc.sql · olvasási útmutató](003-vacc-sql.md) · [Következő → 005_selects.sql · olvasási útmutató](005-selects-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

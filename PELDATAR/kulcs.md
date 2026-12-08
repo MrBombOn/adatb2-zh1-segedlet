@@ -55,3 +55,9 @@ WHERE c.constraint_type = 'R' AND c.table_name = 'EG_MERES';
 ~~~
 
 Ebben az egysémás példában egy sort várj: EG_MERES.MUSZER_ID → EG_MUSZER.ID. ORA-02270 esetén vizsgáld meg a célkulcsot. ORA-02291 esetén a beszúrandó gyermekhez hiányzik a szülősor. A következő lapon [szülőt, majd gyermeket szúrunk be](trigger.md).
+
+---
+
+**Ellenőrzés a továbblépés előtt.** Az adatszótárban az EG_MERES.MUSZER_ID az EG_MUSZER.ID-re mutat.
+
+[← Mit írhatok az oszlop típusához és a VALUES után?](adattipus.md) · [Következő → „Adj hozzá…” · oszlopot, szabályt, sort vagy értéket?](hozzaadas.md) · [Elakadtam](../HIBAKERESO.md)

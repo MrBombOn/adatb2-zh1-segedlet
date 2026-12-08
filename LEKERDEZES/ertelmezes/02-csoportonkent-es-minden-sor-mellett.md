@@ -4,6 +4,8 @@
 
 Egy csoportban a mért értékek 4, 6 és 10. Csoportonkénti összegnél egy eredménysor kell 20-szal. Minden mérés mellett szereplő csoportösszegnél három sor kell, mindegyiken 20-szal.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/nezet.md)
+
 ```sql
 SUM(<ertek>) OVER (PARTITION BY <csoport>)
 ```
@@ -21,3 +23,7 @@ SUM(<ertek>) OVER (PARTITION BY <csoport>)
 3. Indíts egy második csoportot. Az első sorszám ott ismét 1 legyen, az eredeti tételek darabszáma maradjon változatlan.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 5. Csoportösszeg és sorszám minden sor mellett](../../ZH/zh1-pot/06-5-csoportosszeg-es-sorszam-minden-sor-mellett.md).
+
+---
+
+[← „Minden szülő, akkor is, ha nulla”](01-minden-szulo-akkor-is-ha-nulla.md) · [Következő → „Legalább”, „kevesebb mint”, „csak azok a csoportok”](03-legalabb-kevesebb-mint-csak-azok-a-csoportok.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/nezet.md)

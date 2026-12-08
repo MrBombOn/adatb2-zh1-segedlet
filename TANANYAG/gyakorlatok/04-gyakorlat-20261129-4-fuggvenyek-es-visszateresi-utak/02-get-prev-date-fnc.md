@@ -21,3 +21,7 @@ Dátum mínusz szám napokkal tol vissza. A darabszám szerinti elágazást és 
 3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 6. Dátum szerinti szétválogatás](../../../ZH/zh1/06-6-datum-szerinti-szetvalogatas.md) · [ZH1-POTPOT / 3. Adatok relatív dátumokkal](../../../ZH/zh1-potpot/04-3-adatok-relativ-datumokkal.md).
+
+---
+
+[← 01_dog_manager.sql · olvasási útmutató](01-dog-manager-sql.md) · [Következő → Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output](../05-gyakorlat-20261129-5-eljaras-elozmeny-csomag-es-output/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

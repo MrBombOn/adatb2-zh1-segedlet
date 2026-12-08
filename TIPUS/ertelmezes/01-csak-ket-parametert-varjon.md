@@ -4,6 +4,8 @@
 
 Írd fel az összes tárolt attribútumot az egyik oszlopba, a bemeneteket a másikba. Egy mintacímkéhez lehet két bemenet, például név és jel, miközben az objektum harmadik mezője az induló sorszám.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
 SELF.<attributum> := <parameter>;
 ```
@@ -21,3 +23,7 @@ SELF.<attributum> := <parameter>;
 3. Egy példányon ellenőrizd külön a bemenetből másolt és az alapértékkel beállított mezőt.
 
 **Hasonló művelet korábbi lapon:** [PROBA2 / 1. Típus és paraméter nélküli konstruktor](../../ZH/proba2/01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [ZH2 / 1. Objektum, rövid konstruktor és listatípus](../../ZH/zh2/01-1-objektum-rovid-konstruktor-es-listatipus.md).
+
+---
+
+[← Objektumok és listák · feladatmondatok példákkal](README.md) · [Következő → „Listát adjon vissza” és „pontosan egy jelzőelem”](02-listat-adjon-vissza-es-pontosan-egy-jelzoelem.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

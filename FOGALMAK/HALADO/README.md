@@ -17,3 +17,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 
 - [Triggerek és zárolás](01-triggerek-es-zarolas.md)
 - [Dinamikus SQL](02-dinamikus-sql.md)
+
+---
+
+[← Objektumok és kollekciók](../PLSQL/03-objektumok-es-kollekciok.md) · [Következő → Triggerek és zárolás](01-triggerek-es-zarolas.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

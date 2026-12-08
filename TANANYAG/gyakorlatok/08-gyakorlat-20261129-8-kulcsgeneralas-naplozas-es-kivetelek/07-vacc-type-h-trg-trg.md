@@ -25,3 +25,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `INSERT INTO` – új sor felvétele.
+
+---
+
+[← 06_dog_manager_vacc_type_h.sql · olvasási útmutató](06-dog-manager-vacc-type-h-sql.md) · [Következő → 08_pkg_dog_owner.pck · olvasási útmutató](08-pkg-dog-owner-pck.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

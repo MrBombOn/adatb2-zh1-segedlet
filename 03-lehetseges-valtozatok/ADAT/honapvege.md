@@ -10,6 +10,8 @@ Az utolsó napon délután is lehet esemény. A zárónap éjféli időpontján�
 
 ## Melyik szintaxist keresd?
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 <nap> >= <kezdet> AND <nap> < ADD_MONTHS(<kezdet>, 1)
 ```
@@ -31,3 +33,7 @@ A kezdet legyen a hónap első napja éjfélkor. A következő hónap első pill
 3. Ha minden bemenő sornak egy célba kell kerülnie, vesd össze a forrás darabszámát a célágak együttes növekményével.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 6. Dátum szerinti szétválogatás](../../ZH/zh1/06-6-datum-szerinti-szetvalogatas.md) · [ZH1-POTPOT / 3. Adatok relatív dátumokkal](../../ZH/zh1-potpot/04-3-adatok-relativ-datumokkal.md).
+
+---
+
+[← ADAT · további változatok](README.md) · [Következő → Csak az utolsó lépés visszavonása](savepoint.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

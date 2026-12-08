@@ -24,3 +24,7 @@
 3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).
+
+---
+
+[← 2. Hogyan lesz a feladatmondatból hibacsomag?](02-2-hogyan-lesz-a-feladatmondatbol-hibacsomag.md) · [Következő → 4. Dinamikus SQL · két bemenet és több kimeneti oszlop](04-4-dinamikus-sql-ket-bemenet-es-tobb-kimeneti-oszlop.md) · két bemenet és több kimeneti oszlop](04-4-dinamikus-sql-ket-bemenet-es-tobb-kimeneti-oszlop.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/modositas.md)

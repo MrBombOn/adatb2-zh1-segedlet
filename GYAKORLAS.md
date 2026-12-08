@@ -41,3 +41,9 @@ Az első 90 perces kör után helyezd sorrendbe a hibákat pontvesztés és ism�
 ## Alkalmazás gyakorlás közben
 
 Első körben nyitott segédlettel írd le a feladat kimenetét és egy határesetet. Második körben azonos logikát próbálj eltérő számokkal vagy kapcsolatokkal. Harmadik körben önállóan oldd meg üres fájlból, majd a várt eredménnyel hasonlítsd össze.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** Válassz feladatsort, és haladj a számozott feladatok sorrendjében.
+
+[← 9 · Lejárt tételek állapotváltása és kézi teszt](PELDATAR/idozites.md) · [Következő → Korábbi feladatsorok](ZH/README.md) · [Elakadtam](HIBAKERESO.md)

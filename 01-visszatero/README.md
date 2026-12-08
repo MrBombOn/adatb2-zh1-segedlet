@@ -19,3 +19,7 @@ A hét különböző lap közül három a ZH1, három a ZH2 köréhez tartozik, 
 ## Hogyan válassz aloldalt?
 
 Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Oracle 11g példatár · csillagászati megfigyelések](../PELDATAR/README.md) · [Elakadtam](../HIBAKERESO.md)

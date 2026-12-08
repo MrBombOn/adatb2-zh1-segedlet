@@ -23,3 +23,7 @@ Nullaparaméteres konstruktor esetén a fejléc és a törzs ne tartalmazzon for
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+
+---
+
+[← Kurzor és csomag](02-kurzor-es-csomag.md) · [Következő → Haladó Oracle 11g](../HALADO/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

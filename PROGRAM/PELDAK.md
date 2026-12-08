@@ -28,3 +28,7 @@
 ## Hogyan válassz aloldalt?
 
 Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
+
+---
+
+[← „Privát”, „csomagszintű”, „inicializáláskor”](ertelmezes/04-privat-csomagszintu-inicializalaskor.md) · [Következő → 5 · Explicit kurzorból szövegindexű tömb, majd két kimenet](../PELDATAR/kurzor.md) · [Elakadtam](../HIBAKERESO.md)

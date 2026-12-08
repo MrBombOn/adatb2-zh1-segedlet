@@ -16,3 +16,7 @@ Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter
 
 - [Függvény eljárás kivétel](01-fuggveny-eljaras-kivetel.md)
 - [Kurzor és csomag](02-kurzor-es-csomag.md)
+
+---
+
+[← Nézetek és sémaobjektumok](../SQL/04-nezetek-es-semaobjektumok.md) · [Következő → Függvény eljárás kivétel](01-fuggveny-eljaras-kivetel.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

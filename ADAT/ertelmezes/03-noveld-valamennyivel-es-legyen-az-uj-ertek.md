@@ -4,6 +4,8 @@
 
 Az egyik megfogalmazás a régi értékhez ad, a másik egy kiszámított értékkel felülír. A módosítás előtt egy SELECT eredményében tedd egymás mellé a régi és a tervezett új értéket.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/hozzaadas.md)
+
 ```sql
 <regi_ertek> * (1 + <szazalek> / 100)
 ```
@@ -21,3 +23,7 @@ Az egyik megfogalmazás a régi értékhez ad, a másik egy kiszámított érté
 3. Próbálj két kapcsolódó eseményt egyetlen szülőhöz. A feltétel ettől teljesül, de a százalékot egy módosításkor egyszer alkalmazd.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 4. Kapcsolattól függő áremelés](../../ZH/zh1-pot/05-4-kapcsolattol-fuggo-aremeles.md) · [ZH1-POTPOT / 5. Összesített teljesítmény alapján frissítés](../../ZH/zh1-potpot/06-5-osszesitett-teljesitmeny-alapjan-frissites.md).
+
+---
+
+[← „Félévnél régebbi” és „a mai nap”](02-felevnel-regebbi-es-a-mai-nap.md) · [Következő → Adatmódosítás és dátumok · feladatmondatok példákkal](../PELDAK.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/hozzaadas.md)

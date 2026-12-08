@@ -29,3 +29,7 @@ Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL éle
 
 - `DBMS_SQL.PARSE` – a dinamikus utasítás elemzése.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 03_dog_manager_cursor.sql · olvasási útmutató](03-dog-manager-cursor-sql.md) · [Következő → 05_dog_manager_execute_immediate.sql · olvasási útmutató](05-dog-manager-execute-immediate-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

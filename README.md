@@ -1,19 +1,19 @@
-# Adatbázisok 2 · Oracle 11g összpót
+# Adatbázisok 2 · Oracle 11g
 
-**Teljes, másolható Oracle-példát keresel?** [Példatár futtatási sorrenddel](PELDATAR/README.md) · [Elsődleges és idegen kulcs összekötése](PELDATAR/kulcs.md) · [ALTER TABLE változatok](PELDATAR/alter.md) · [Dinamikus keresés](PELDATAR/kereso.md).
+**[Kezdd itt: megnyitom a klienst, belépek és ellenőrzöm a kapcsolatot →](KORNYEZET.md)**
 
-## Melyik mappát nyisd meg először?
+Haladj a lapok alján lévő **Következő** hivatkozással. A közös példában először létrehozol két összekapcsolt táblát, betöltöd őket, aztán ugyanazokon az adatokon írsz lekérdezést, eljárást és ütemezett módosítást. Ha a feladat kész sémát vagy betöltőszkriptet ad, ott kapcsolódj be, ahol a saját adatbázisod tart.
 
-1. **[Több ZH-ban visszatérő feladatok](01-visszatero/README.md)** – séma, megszorítás, lekérdezés, objektum és PL/SQL csomag. Innen indulj, ha a legtöbbször gyakorolt alapokat keresed.
-2. **[Igazolt összetett változatok és ZH3](02-igazolt-valtozatok/README.md)** – ha a feladat több lépést köt össze, vagy a ZH3-próba öt levezetését keresed.
-3. **[További lehetséges változatok](03-lehetseges-valtozatok/README.md)** – külön feladatlap holtversenyre, több gyermeklista összesítésére, hiányzó kapcsolatra, mentési pontra és más határesetekre.
+| Most hol tartasz? | Innen folytasd |
+|---|---|
+| Új sémát kérnek, vagy a felhasználó már létezik | [Kapcsolat ellenőrzése → fiók kiválasztása vagy CREATE USER → jogok → belépési próba](PELDATAR/sema.md) |
+| Van sémám, a diagram alapján meg kell írnom a táblákat | [Oszlop típusa és elfogadható érték](PELDATAR/adattipus.md) → [teljes CREATE TABLE és két tábla összekötése](PELDATAR/kulcs.md) |
+| „Adj hozzá…” – új mezőt, új sort vagy szabályt? | [ADD, MODIFY, INSERT és UPDATE ugyanazon a táblán](PELDATAR/hozzaadas.md) · [további ALTER változatok](PELDATAR/alter.md) |
+| Már megvannak a táblák, de hiányoznak az ID-k | [Automatikus kulcs → betöltés → ellenőrzés](PELDATAR/trigger.md) |
+| Hibaüzenetet kaptam | [Hibakód, ok, ellenőrző parancs, javítás](HIBAKERESO.md) |
+| Korábbi ZH-t vagy egy órát követek | [Feladatsorok sorrendben](ZH/README.md) · [14 előadás](TANANYAG/eloadasok/README.md) · [12 gyakorlati csomag](TANANYAG/gyakorlatok/README.md) |
 
-**Közvetlenül a tananyagba:** [Behelyettesítés és fogalmak](FOGALMAK/README.md) · [14 előadás, 12 gyakorlati csomag és fájlonkénti útmutatók](TANANYAG/README.md).
-
-
-**Gyors ugrás:** [Mit írhatok a helyőrzőbe?](BEHELYETTESITES.md) · [A ZH3 öt feladatának levezetése](ZH/zh3-levezetes.md) · [Minden előadás és gyakorlati csomag](TANANYAG.md)
-
-A böngésző és a segédanyagok használatáról az aktuális [alkalmi szabályokat](SZABALYOK.md) olvasd el.
+[Az egész gyakorlóút állomásai](PELDATAR/README.md) · [Behelyettesítés és fogalmak](FOGALMAK/README.md) · [Gyakorlási terv](GYAKORLAS.md)
 
 ## Mit kér a feladat?
 
@@ -32,28 +32,8 @@ A böngésző és a segédanyagok használatáról az aktuális [alkalmi szabál
 **Korábbi ZH-t gyakorolsz?** [Válassz feladatsort és feladatszámot](ZH/README.md).
 
 
-## Innen indulj
+## Hol fordult már elő?
 
-1. [Első futtatás PL/SQL Developerben](KORNYEZET.md) — kapcsolat, séma, SQL Window, Command Window, fordítás és teszt.
-2. [Feladatmondatok felismerése](FELISMERES.md) — a feladat igéjétől és elvárt eredményétől a megfelelő eszközig.
-3. [SQL és adatbázis-objektumok](SQL.md) — táblák, lekérdezések, adatváltoztatás, nézetek.
-4. [PL/SQL programok](PLSQL.md) — blokkok, paraméterek, kivételek, kurzorok, típusok és csomagok.
-5. [Triggerek, zárolás, dinamikus SQL, jobok](HALADO.md) — a ZH3 próba fő mintái és további féléves témák.
-6. [Gyakorlás és időbeosztás](GYAKORLAS.md) — önálló feladatok és minden elérhető régi ZH gyakorlási útvonala.
+[Visszatérő feladatok](01-visszatero/README.md) · [Igazolt összetett változatok](02-igazolt-valtozatok/README.md) · [További lehetséges változatok](03-lehetseges-valtozatok/README.md)
 
-[Összpót és szabályok](SZABALYOK.md) · [Forráslefedettség és ellenőrzés](AUDIT.md)
-
-### Mit kezdj a helyőrzőkkel?
-
-A `<tabla>`, `<oszlop>`, `<feltetel>` az adott feladat adataival helyettesítendő. A csúcsos zárójelek jelölések. Az objektum nevét a feladatból vagy az adatszótárból vedd. Ha értéket adsz meg, használj a típusnak megfelelő literált, például `42`, `'minta'` vagy `DATE '2026-12-01'`. A `:p` dinamikus SQL-ben bind helye, az értéke a `USING` után érkezik.
-
-Minden feladat előtt írd le magadnak, mi az eredmény: tábla, lekérdezés, függvényérték, kimeneti paraméter, konzolos sor vagy módosított adat. Utána próbálj ki legalább egy normál és egy határesetet.
-
-## Hogyan válassz aloldalt?
-
-Először a kért kimenet alapján válassz témát. Ha egy szó vagy paraméter jelentése hiányzik, kezdd a behelyettesítési példával. Összetett kérésnél egy kisebb művelet eredményét ellenőrizd, mielőtt hozzáadod a következőt.
-
-**Két belépési pont**
-
-- [Mi kerülhet a helyőrzőbe?](BEHELYETTESITES.md)
-- [Tananyagmutató](TANANYAG.md)
+[Teljes tananyagmutató](TANANYAG.md) · [SQL](SQL.md) · [PL/SQL](PLSQL.md) · [Haladó műveletek](HALADO.md) · [Szabályok](SZABALYOK.md) · [Ellenőrzési jegyzék](AUDIT.md)

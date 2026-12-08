@@ -13,3 +13,27 @@ A RECORD a PL/SQL blokk adatszerkezete lehet, az önálló SQL objektumtípus le
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../../../ZH/zh2/02-2-dolgozohoz-tartozo-objektumlista.md) · [ZH2-POT / 2. Hiányzó szülő és üres lista](../../../ZH/zh2-pot/02-2-hianyzo-szulo-es-ures-lista.md).
+
+## Hogyan járom be a törölt elemeket tartalmazó listát?
+
+~~~sql
+DECLARE
+  TYPE szamok IS TABLE OF NUMBER;
+  t szamok := szamok(10,20,30);
+  i PLS_INTEGER;
+BEGIN
+  t.DELETE(2);
+  i := t.FIRST;
+  WHILE i IS NOT NULL LOOP
+    DBMS_OUTPUT.PUT_LINE(i || '=' || t(i));
+    i := t.NEXT(i);
+  END LOOP;
+END;
+/
+~~~
+
+1=10 és 3=30 jelenik meg. A COUNT kettő, de a második index már hiányzik. A FIRST és a NEXT a valóban létező indexeket adja.
+
+---
+
+[← 06. Elágazások, ciklusok és kurzor](../06-06-elagazasok-ciklusok-es-kurzor/README.md) · [Következő → 08. Tranzakciók, zárak és autonóm műveletek](../08-08-tranzakciok-zarak-es-autonom-muveletek/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/objektum.md)

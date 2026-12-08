@@ -19,3 +19,7 @@ Eljárásfej váz: `CREATE OR REPLACE PROCEDURE <pnev>(p_id IN NUMBER, p_uzenet 
 3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../../ZH/proba3/02-2-kozos-hibacsomag.md).
+
+---
+
+[← PL/SQL programok](README.md) · [Következő → Kurzor és csomag](02-kurzor-es-csomag.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

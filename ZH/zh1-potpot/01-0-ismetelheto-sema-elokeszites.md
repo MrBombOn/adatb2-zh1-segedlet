@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/sema.md)
+
 ```sql
 PRAGMA EXCEPTION_INIT(<kivetel>, -1918);
 ```
@@ -25,3 +27,7 @@ Csak külön kért törlésnél, eldobható gyakorlósémában használd. Admin 
 3. Újrafuttatáskor az elvárt végállapotot vizsgáld. Megőrzendő adatoknál a régi sor kulcsát és mezőit is ellenőrizd.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 0. Séma és jogok](../zh1-pot/01-0-sema-es-jogok.md).
+
+---
+
+[← ZH1 pótpót · összetett SQL](README.md) · [Következő → 1. Mezőtípusok kiválasztása](02-1-mezotipusok-kivalasztasa.md) · [Következő → 1. Mezőtípusok kiválasztása](02-1-mezotipusok-kivalasztasa.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/sema.md)

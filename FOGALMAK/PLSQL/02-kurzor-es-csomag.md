@@ -19,3 +19,7 @@ Gyakorláskor külön fordítsd a két egységet. Ellenőrizd a `USER_ERRORS` n�
 3. Két találatból két feldolgozást várj. Ha az utolsó sor ismétlődik, nézd meg, hol van a kilépés a feldolgozáshoz képest.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 3. Projektfejléc és kurzoros névsor](../../ZH/zh2/03-3-projektfejlec-es-kurzoros-nevsor.md).
+
+---
+
+[← Függvény eljárás kivétel](01-fuggveny-eljaras-kivetel.md) · [Következő → Objektumok és kollekciók](03-objektumok-es-kollekciok.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

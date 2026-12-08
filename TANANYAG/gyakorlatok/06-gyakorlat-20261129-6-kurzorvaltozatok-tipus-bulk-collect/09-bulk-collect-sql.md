@@ -28,3 +28,7 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 
 - `BULK COLLECT` – az eredménysorok összegyűjtése.
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 08_ty_vacc_type_l.tps · olvasási útmutató](08-ty-vacc-type-l-tps.md) · [Következő → 10_concat.sql · olvasási útmutató](10-concat-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -25,3 +25,7 @@ Ezek a deklarációs részbe kerülnek. Az első változó egyetlen oszlop típu
 1. A függvény deklarált visszatérési típusát, az eljárás OUT paraméterét és a konzolos üzenetet jelöld három külön kimenetként.
 2. OUT paraméterhez írható hívói változót adj. Kiírásnál nyisd meg a megfelelő kapcsolat outputját.
 3. A hívás után olvasd vissza az eredményt onnan, ahová a feladat kéri. A megjelent üzenet önmagában nem igazolja, hogy az OUT érték beállt.
+
+---
+
+[← Dátumot, típust vagy formátumot vár?](03-datumot-tipust-vagy-formatumot-var.md) · [Következő → Dinamikus SQL, alkalmazáshiba és job](05-dinamikus-sql-alkalmazashiba-es-job.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

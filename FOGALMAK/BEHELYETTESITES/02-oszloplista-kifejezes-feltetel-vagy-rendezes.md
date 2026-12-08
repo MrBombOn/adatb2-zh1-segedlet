@@ -18,3 +18,7 @@
 1. Számozd meg a céloszlopokat balról jobbra.
 2. Minden oszlop alá írj egy típust és egy elfogadható értéket.
 3. Cserélj fel gondolatban két azonos típusú mezőt. Az utasítás lefuthatna, mégis hibás helyre kerülne az adat.
+
+---
+
+[← Nevet kér vagy adatot?](01-nevet-ker-vagy-adatot.md) · [Következő → Dátumot, típust vagy formátumot vár?](03-datumot-tipust-vagy-formatumot-var.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

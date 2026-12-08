@@ -23,3 +23,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← 03_add_vacc_type_test.tst · olvasási útmutató](03-add-vacc-type-test-tst.md) · [Következő → 05_change_owner.prc · olvasási útmutató](05-change-owner-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

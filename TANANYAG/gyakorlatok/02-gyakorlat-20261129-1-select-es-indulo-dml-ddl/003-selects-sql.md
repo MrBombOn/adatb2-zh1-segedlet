@@ -19,3 +19,7 @@ Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos
 1. A FROM oldalra kerüljön a megtartandó entitás. Az ON feltételben először csak a kulcskapcsolatot vizsgáld.
 2. Adj hozzá egy szülőt gyermek nélkül. Döntsd el, hogy a gyermekre vonatkozó további szűrés az ON-ba vagy a WHERE-be való.
 3. Összesítés előtt keresd meg ezt a sort. A gyermek kulcsa NULL legyen, így a COUNT(gyermek_kulcs) értéke később 0.
+
+---
+
+[← 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Következő → 004_dml_ddl_indulo.sql · olvasási útmutató](004-dml-ddl-indulo-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

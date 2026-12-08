@@ -28,3 +28,7 @@ A 04 jelű eljárás közvetlen FOR lekérdezéssel jár be, az 05 nevesített k
 
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
 - `FETCH` – a következő sor kiolvasása.
+
+---
+
+[← 05_print_all_dogs.prc · olvasási útmutató](05-print-all-dogs-prc.md) · [Következő → 07_ty_vacc_type.typ · olvasási útmutató](07-ty-vacc-type-typ.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

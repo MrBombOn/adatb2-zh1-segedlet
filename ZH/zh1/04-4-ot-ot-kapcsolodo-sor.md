@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
 INTO <tabla> (<oszlopok>) VALUES (<ertekek>)
 ```
@@ -25,3 +27,7 @@ Az INSERT ALL után minden új sorhoz egy INTO ág kerül. A végén SELECT 1 FR
 3. Próbáld két új sorral. Ha a forráslekérdezés két sort ad, minden feltétel nélküli ág mindkét forrássorra lefut.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 3. Egy utasítás két célra](../zh1-pot/04-3-egy-utasitas-ket-celra.md).
+
+---
+
+[← 3. Névvel ellátott megszorítások](03-3-nevvel-ellatott-megszoritasok.md) · [Következő → 5. Üres másolat és ismételhető feltöltés](05-5-ures-masolat-es-ismetelheto-feltoltes.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

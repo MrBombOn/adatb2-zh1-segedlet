@@ -17,3 +17,19 @@ A nézet eredménye változhat az alaptábla adatainak módosításakor. Módos�
 1. Előbb külön futtasd a nézetbe szánt SELECT-et. Nevezd el a számított kimeneti oszlopokat.
 2. Készítsd el a nézetet, majd a nézet nevéből indított olvasással próbáld. A végeredmény megjelenítési sorrendjét a használó lekérdezésben add meg.
 3. Ugyanabban a munkamenetben változtass egy próbaalapsort és olvasd vissza a normál nézetet. A várt változásnak látszania kell.
+
+## Hogyan választom ki a rendezett első sort 11g-ben?
+
+~~~sql
+WITH m (id, pont) AS (
+  SELECT 1,9 FROM dual UNION ALL SELECT 2,14 FROM dual UNION ALL SELECT 3,14 FROM dual
+)
+SELECT id,pont FROM (SELECT id,pont FROM m ORDER BY pont DESC,id)
+WHERE ROWNUM = 1;
+~~~
+
+A 2-es ID nyer. Az azonos pontú 3-as akkor is kellene, ha minden első helyezettet kérnek. Akkor DENSE_RANK() OVER (ORDER BY pont DESC) legyen a belső lekérdezésben, és a külsőben szűrj az 1-es rangra.
+
+---
+
+[← 004_dml_ddl_indulo.sql · olvasási útmutató](../02-gyakorlat-20261129-1-select-es-indulo-dml-ddl/004-dml-ddl-indulo-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/nezet.md)

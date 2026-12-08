@@ -72,3 +72,9 @@ SELECT id,vetulet_id,nyelv FROM eg_kiadas;
 ~~~
 
 Egy sort kapsz: 1, 9, HU. Ha a 9 helyére 10 kerülne egy új kiadás beszúrásakor, a vetületre mutató FK utasítaná el a sort. A már létező HU nyelv önmagában kevés a sikeres beszúráshoz.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A külön kiadáspéldában mindkét szülőhöz érvényes a kapcsolat.
+
+[← „Adj hozzá…” · oszlopot, szabályt, sort vagy értéket?](hozzaadas.md) · [Következő → 2 · Azonosító, auditmezők és próbabetöltés](trigger.md) · [Elakadtam](../HIBAKERESO.md)

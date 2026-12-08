@@ -17,3 +17,7 @@ A sor bejárásához és az oszlopnév bejárásához eltérő adatforrás kell.
 1. Először az oszlopok listáját olvasd ki az adatszótárból.
 2. Ezután egy kiválasztott oszlopon ellenőrizd külön a darabszámot és a két szélsőértéket.
 3. Csupa NULL esetén a darab 0, a szélsőértékek NULL-ok. Egy nem támogatott típus hibáját az érintett oszloppal együtt azonosítsd.
+
+---
+
+[← Opcionális keresőfeltételek és objektumlista](opcionalis-keresofeltetelek-es-objektumlista.md) · [Következő → Gyűjtemény törléssel és XML/CLOB feldolgozással](gyujtemeny-torlessel-es-xml-clob-feldolgozassal.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

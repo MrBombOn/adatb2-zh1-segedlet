@@ -25,3 +25,7 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← 04_dog_manager_deadlock.pdc · olvasási útmutató](04-dog-manager-deadlock-pdc.md) · [Következő → 06_dog_change_owner.prc · olvasási útmutató](06-dog-change-owner-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

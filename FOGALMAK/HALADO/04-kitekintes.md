@@ -15,3 +15,7 @@
 1. Különítsd el a nézet definícióját, az ideiglenes táblában tárolt adatot és a materializált eredményt.
 2. Válassz egyetlen próbasort, és írd fel, commit vagy frissítés után milyen változást vársz.
 3. Nyiss külön kapcsolatot, és vizsgáld meg külön az objektum láthatóságát és a benne elérhető sorokat.
+
+---
+
+[← Ütemezés](03-utemezes.md) · [Következő → Oracle 11g példatár · csillagászati megfigyelések](../../PELDATAR/README.md) · [Elakadtam](../../HIBAKERESO.md)

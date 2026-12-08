@@ -19,3 +19,7 @@ Próbáld ki a név- és dátumszűrőt négy kombinációban: egyik sem, csak a
 1. Az első fordítási hibát olvasd el a USER_ERRORS nézetben. Írd fel a program nevét és típusát is, mert a csomag fejlécének és törzsének neve egyezik.
 2. A USER_DEPENDENCIES alapján ellenőrizd a hivatkozott típus vagy csomag állapotát. Előbbről indulj a függőségi láncon.
 3. A javítás után az alapprogramot és a ráépülő rutint külön fordítsd, majd hívd meg egy ismert bemenettel.
+
+---
+
+[← 02_test_list_dogs_by_birth_date.tst · olvasási útmutató](02-test-list-dogs-by-birth-date-tst.md) · [Következő → Gyakorlat-20261208 · A dátumos listázás decemberi csomagja](../11-gyakorlat-20261208-a-datumos-listazas-decemberi-csomagja/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

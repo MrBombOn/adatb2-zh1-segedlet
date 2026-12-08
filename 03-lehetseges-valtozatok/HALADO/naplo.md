@@ -29,3 +29,7 @@ A fő tranzakció módosít egy sort, a napló saját rekordját commitolja, maj
 1. Külön írd fel az üzleti változást és a naplóbejegyzést.
 2. Az autonóm napló saját tranzakciójában kezeld a naplóírás lezárását.
 3. A fő tranzakció visszavonása után új kapcsolatból kérdezd le külön az üzleti sort és a naplót.
+
+---
+
+[← HALADO · további változatok](README.md) · [Következő → Futásig ismeretlen oszlopszerkezet](dinamikus-alak.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/naplo.md)

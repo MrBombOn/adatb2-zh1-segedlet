@@ -17,3 +17,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [1. Típus és paraméter nélküli konstruktor](01-1-tipus-es-parameter-nelkuli-konstruktor.md)
 - [2. Egy objektumot visszaadó függvény](02-2-egy-objektumot-visszaado-fuggveny.md)
+
+---
+
+[← Próba ZH2 · objektumok és készlet](../proba2.md) · [Következő → 1. Típus és paraméter nélküli konstruktor](01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [Következő → 1. Típus és paraméter nélküli konstruktor](01-1-tipus-es-parameter-nelkuli-konstruktor.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

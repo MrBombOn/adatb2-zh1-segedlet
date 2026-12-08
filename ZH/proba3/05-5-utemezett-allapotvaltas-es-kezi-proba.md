@@ -6,6 +6,8 @@
 
 **Szintaktikai kapaszkodó**
 
+**Scheduler-hívások helye egy BEGIN … END; blokkban.**
+
 ```sql
 DBMS_SCHEDULER.CREATE_JOB(...)
 DBMS_SCHEDULER.RUN_JOB(...)
@@ -24,3 +26,7 @@ A job_name a job neve, job_action a futtatandó művelet. Tárolt eljárásnál 
 1. Előbb a művelet SELECT alapú előnézetét készítsd el, hogy ismerd a módosítható kulcsokat.
 2. Teszteld külön a tárolt rutint és a job kézi indítását. Írd fel, melyik séma a job tulajdonosa és milyen jogosultságot igényel.
 3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
+
+---
+
+[← 4. Dinamikus lekérdezés két bemenettel](04-4-dinamikus-lekerdezes-ket-bemenettel.md) · [Következő → ZH3-próba · öt összetett feladat levezetése](../zh3-levezetes.md) · könyvtári feladattípusok](../zh1-pot/README.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/idozites.md)

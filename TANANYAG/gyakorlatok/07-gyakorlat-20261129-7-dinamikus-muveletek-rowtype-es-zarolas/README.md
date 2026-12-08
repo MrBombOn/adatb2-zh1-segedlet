@@ -21,3 +21,24 @@ Ugyanazt a kulcsot két külön sessionben vizsgáld. Írd fel külön, ki tartj
 3. Zárd le az első tranzakciót, majd ismételd meg a második próbát. Egy másik kulccsal végzett próba segít elkülöníteni a sorok hatását.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 3. Zárolt módosítás és továbbadott hiba](../../../ZH/proba3/03-3-zarolt-modositas-es-tovabbadott-hiba.md).
+
+## Honnan tudja a változó egy lekérdezés mezőit?
+
+~~~sql
+DECLARE
+  CURSOR c IS SELECT 5 AS darab, 'V' AS sav FROM dual;
+  r c%ROWTYPE;
+BEGIN
+  OPEN c;
+  FETCH c INTO r;
+  IF c%FOUND THEN DBMS_OUTPUT.PUT_LINE(r.darab || r.sav); END IF;
+  CLOSE c;
+END;
+/
+~~~
+
+5V jelenik meg. A rekord mezőnevei a SELECT aliasai. Teljes táblasorhoz a tábla neve után írható %ROWTYPE.
+
+---
+
+[← 12_assoc_array.sql · olvasási útmutató](../06-gyakorlat-20261129-6-kurzorvaltozatok-tipus-bulk-collect/12-assoc-array-sql.md) · [Következő → 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/kereso.md)

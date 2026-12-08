@@ -6,11 +6,13 @@
 
 **Szintaktikai kapaszkodó**
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/kulcs.md)
+
 ```sql
 CREATE TABLE <tabla> (
   <oszlop1> <tipus1>,
   <oszlop2> <tipus2>
-)
+);
 ```
 
 A zárójelben oszlopnév és típus párok állnak. Az utolsó pár után nincs vessző. Egy oszlop például cimke VARCHAR2(40 CHAR). NUMBER(6,3) összesen hat számjegyet enged, ebből hármat a tizedesjel után. A DATE időrészt is tárol.
@@ -28,3 +30,7 @@ A zárójelben oszlopnév és típus párok állnak. Az utolsó pár után nincs
 3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
 
 **Hasonló művelet korábbi lapon:** [ZH1-POT / 1. Szülő és eseménytábla](../zh1-pot/02-1-szulo-es-esemenytabla.md) · [ZH1-POTPOT / 1. Mezőtípusok kiválasztása](../zh1-potpot/02-1-mezotipusok-kivalasztasa.md).
+
+---
+
+[← 1. Saját séma](01-1-sajat-sema.md) · [Következő → 3. Névvel ellátott megszorítások](03-3-nevvel-ellatott-megszoritasok.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

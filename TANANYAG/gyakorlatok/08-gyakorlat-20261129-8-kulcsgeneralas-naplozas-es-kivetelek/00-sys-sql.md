@@ -29,3 +29,7 @@ Kövesd az eseményláncot a beszúrástól a triggeren keresztül a naplóig. K
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 (8) · Kulcsgenerálás, naplózás és kivételek](README.md) · [Következő → 01_sys_grant_to_dog_manager.sql · olvasási útmutató](01-sys-grant-to-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

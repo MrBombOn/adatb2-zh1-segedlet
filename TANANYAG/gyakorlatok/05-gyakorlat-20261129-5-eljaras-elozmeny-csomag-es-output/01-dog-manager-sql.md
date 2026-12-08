@@ -28,3 +28,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 
 - `CREATE TABLE` – a táblák definiálása.
 - `INSERT INTO` – új sor felvétele.
+
+---
+
+[← 00_sys.sql · olvasási útmutató](00-sys-sql.md) · [Következő → 02_add_vacc_type.prc · olvasási útmutató](02-add-vacc-type-prc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

@@ -4,6 +4,8 @@
 
 Egy asszociatív tömbben a kulcs lehet például '10' és '30'. A köztes '11' kulcs létezésére nincs garancia. A bejárás következő állomását a tömbtől kérdezd.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/objektum.md)
+
 ```sql
 <kulcs> := <tomb>.NEXT(<kulcs>);
 ```
@@ -21,3 +23,7 @@ Egy asszociatív tömbben a kulcs lehet például '10' és '30'. A köztes '11' 
 3. Az utolsó kulcs után a NEXT eredménye NULL. A kimenetben két elem között egy elválasztónak kell állnia.
 
 **Hasonló művelet korábbi lapon:** [ZH2-POT / 3. Asszociatív tömb és OUT szöveg](../../ZH/zh2-pot/03-3-asszociativ-tomb-es-out-szoveg.md).
+
+---
+
+[← „Listát adjon vissza” és „pontosan egy jelzőelem”](02-listat-adjon-vissza-es-pontosan-egy-jelzoelem.md) · [Következő → Objektumok és listák · feladatmondatok példákkal](../PELDAK.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/objektum.md)

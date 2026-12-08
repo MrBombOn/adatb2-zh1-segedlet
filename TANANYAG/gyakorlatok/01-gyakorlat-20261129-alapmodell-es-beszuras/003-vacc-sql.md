@@ -25,3 +25,7 @@ Az admin- és a sémaszkriptek kapcsolatai eltérnek. Rajzold fel a kulcsokat, m
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Következő → 004_dog_manager_insert_data.sql · olvasási útmutató](004-dog-manager-insert-data-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

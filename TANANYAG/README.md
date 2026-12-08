@@ -11,3 +11,7 @@
 ## Hogyan válassz aloldalt?
 
 Keresd ki a PDF vagy a gyakorlati ZIP számát. Az előadásnál a fogalmat, a gyakorlati oldalon a fájl szerepét azonosítsd. A fájlok működését a saját Moodle-példányodban kövesd.
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](../README.md) · [Következő → Előadások](eloadasok/README.md) · [Elakadtam](../HIBAKERESO.md) · [Gyakorlópélda](../PELDATAR/README.md)

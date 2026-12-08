@@ -8,6 +8,8 @@
 - **Érvénytelen adat.** Az objektum létezhet, de a kért új érték sért egy szabályt. A feltételt a módosítás előtt ellenőrizd.
 - **Váratlan hiba.** Ez a fennmaradó hibák ága. A már felismert üzleti hiba saját kódjának meg kell érkeznie a hívóhoz.
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/naplo.md)
+
 ```sql
 PRAGMA EXCEPTION_INIT(<kivetelnev>, <hibakod>);
 ```
@@ -25,3 +27,7 @@ A kivételnévhez előzőleg EXCEPTION deklaráció tartozik. A PRAGMA hozzáren
 3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../proba3/02-2-kozos-hibacsomag.md).
+
+---
+
+[← 1. Hogyan függ össze a kezdőérték, a trigger és a betöltés?](01-1-hogyan-fugg-ossze-a-kezdoertek-a-trigger-es-a-betoltes.md) · [Következő → 3. Zárolt módosítás · a négy futási út](03-3-zarolt-modositas-a-negy-futasi-ut.md) · a négy futási út](03-3-zarolt-modositas-a-negy-futasi-ut.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/naplo.md)

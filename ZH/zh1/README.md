@@ -21,3 +21,7 @@ Válassz az eredeti feladatlap sorszáma szerint. Olvasd el az adott pont bemene
 
 - [1. Saját séma](01-1-sajat-sema.md)
 - [2. Két összefüggő tábla](02-2-ket-osszefuggo-tabla.md)
+
+---
+
+[← ZH1 · alap SQL](../zh1.md) · [Következő → 1. Saját séma](01-1-sajat-sema.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

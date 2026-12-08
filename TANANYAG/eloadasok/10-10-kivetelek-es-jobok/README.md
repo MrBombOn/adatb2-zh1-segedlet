@@ -13,3 +13,23 @@ A hiba kiírása, továbbadása és átalakítása eltérő hatást gyakorol a h
 3. A hívó oldalán ellenőrizd a kódot is. A konzolos szöveg helyessége mellett a hívás sikeres vagy hibás befejezése külön megfigyelés.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 2. Közös hibacsomag](../../../ZH/proba3/02-2-kozos-hibacsomag.md).
+
+## Hogyan különböztessem meg a várt hibát a váratlantól?
+
+~~~sql
+DECLARE
+  v NUMBER;
+BEGIN
+  SELECT 1 INTO v FROM dual WHERE 1=0;
+EXCEPTION
+  WHEN NO_DATA_FOUND THEN DBMS_OUTPUT.PUT_LINE('Hianyzik a kert sor');
+  WHEN OTHERS THEN DBMS_OUTPUT.PUT_LINE(SQLERRM); RAISE;
+END;
+/
+~~~
+
+A várt hiány saját üzenetet kap. A WHERE 1=0 helyén valós feladatban kulcsfeltétel állhat. Ütemezett futásnál a konzol helyett tartós naplót használj.
+
+---
+
+[← 09. Triggerek és szekvenciák](../09-09-triggerek-es-szekvenciak/README.md) · [Következő → 11. Speciális nézetek és táblák](../11-11-specialis-nezetek-es-tablak/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/idozites.md)

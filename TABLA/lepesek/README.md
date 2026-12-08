@@ -16,3 +16,7 @@ A műveletek közül válaszd ki az első olyat, amelynek az eredménye még hi�
 
 - [1. Oszlopdefiníció](01-1-oszlopdefinicio.md)
 - [2. Kulcs vagy ellenőrzés](02-2-kulcs-vagy-ellenorzes.md)
+
+---
+
+[← Táblák és megszorítások](../README.md) · [Következő → 1. Oszlopdefiníció](01-1-oszlopdefinicio.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

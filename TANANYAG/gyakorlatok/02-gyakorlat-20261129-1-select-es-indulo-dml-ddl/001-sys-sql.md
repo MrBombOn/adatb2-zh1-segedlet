@@ -29,3 +29,7 @@ Olvasd szét az adatdefiníciót és az adatváltoztatást. UPDATE előtt azonos
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261129 (1) · SELECT és induló DML/DDL](README.md) · [Következő → 002_dog_manager.sql · olvasási útmutató](002-dog-manager-sql.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

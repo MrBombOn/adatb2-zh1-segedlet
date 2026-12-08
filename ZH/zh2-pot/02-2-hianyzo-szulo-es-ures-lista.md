@@ -6,8 +6,11 @@
 
 **Szintaktikai kapaszkodó**
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](../../PELDATAR/README.md)
+
 ```sql
-CREATE TYPE <lista> AS TABLE OF <elemtipus>
+CREATE TYPE <lista> AS TABLE OF <elemtipus>;
+/
 ```
 
 A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú objektumot képezz minden sorból. BULK COLLECT INTO <lista_valtozo> az összes példányt betölti. Üres gyűjtemény, NULL objektum és egyetlen jelzőelem három különböző eredmény.
@@ -25,3 +28,7 @@ A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú ob
 3. Próbálj két különböző mezőértékű rekordot. Ellenőrizd a lista hosszát, majd mindkét elem mezőit is.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 2. Dolgozóhoz tartozó objektumlista](../zh2/02-2-dolgozohoz-tartozo-objektumlista.md).
+
+---
+
+[← 1. Kétparaméteres konstruktor](01-1-ketparameteres-konstruktor.md) · [Következő → 3. Asszociatív tömb és OUT szöveg](03-3-asszociativ-tomb-es-out-szoveg.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/README.md)

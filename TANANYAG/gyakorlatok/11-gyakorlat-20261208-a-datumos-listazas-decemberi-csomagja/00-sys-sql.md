@@ -29,3 +29,7 @@ Ugyanezt a feladattípust ellenőrizd nulla találattal is. A lista típusát é
 - `CREATE USER` – a felhasználó létrehozása.
 - `GRANT` – jogok kiosztása.
 - `CREATE TABLE` – a táblák definiálása.
+
+---
+
+[← Gyakorlat-20261208 · A dátumos listázás decemberi csomagja](README.md) · [Következő → 01_list_dogs_by_birth_date.fnc · olvasási útmutató](01-list-dogs-by-birth-date-fnc.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

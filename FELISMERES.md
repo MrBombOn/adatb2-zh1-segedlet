@@ -73,3 +73,7 @@ Kattints arra a fordulatra, amelyik a saját feladatodban is szerepel. A példá
 ## Alkalmazás gyakorlás közben
 
 Az „egy sor minden csoporthoz” mondatban a csoport a kimenet egysége. A „minden sor mellett” mondatban az eredeti tétel az egység. Ha ugyanezt az 5 és 7 értékkel próbálod, az elsőnél egy 12-es összeget, a másodiknál két tétel mellett külön-külön 12-t várj.
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](README.md) · [Következő → Oracle 11g példatár · csillagászati megfigyelések](PELDATAR/README.md) · [Elakadtam](HIBAKERESO.md)

@@ -4,6 +4,8 @@
 
 A teljes pontosságba a tizedesjegyek is beleszámítanak. A tizedesponttól balra így legfeljebb három számjegy fér.
 
+**Oszlopdefinícióban használható adattípus.**
+
 ```sql
 NUMBER(6,3)
 ```
@@ -21,3 +23,7 @@ NUMBER(6,3)
 3. Rajzolj be egy második eseménysort. A két eseménynek külön azonosítója, de ugyanaz az eszközhivatkozása lehet.
 
 **Hasonló művelet korábbi lapon:** [ZH1 / 2. Két összefüggő tábla](../../ZH/zh1/02-2-ket-osszefuggo-tabla.md) · [ZH1-POT / 1. Szülő és eseménytábla](../../ZH/zh1-pot/02-1-szulo-es-esemenytabla.md).
+
+---
+
+[← „Kötelező”, „egyedi”, „pozitív”](02-kotelezo-egyedi-pozitiv.md) · [Következő → Táblatervezés · feladatmondatok példákkal](../PELDAK.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kulcs.md)

@@ -12,6 +12,8 @@ Az adatbázis tárolja az adatot. A PL/SQL Developer kliens, amely elküldi a pa
 6. Névtelen teszthez **File → New → Test Window**, majd **Execute** és **DBMS Output**. Command Window-ban kapcsold be a kimenetet `SET SERVEROUTPUT ON` paranccsal, és futtass blokkot. Ha nincs kimenet, ellenőrizd a munkamenetet és az Output beállítását.
 7. **File → Save As**. Gyakorláskor külön fájlba mentsd a telepítést, a feladatot és a tesztet. Az éles ZH mentési rendje az aktuális kiírás szerint történik. Újrafuttatás előtt döntsd el, melyik adat már létezik, és melyik DDL lépés adott automatikus commitot.
 
+**Behelyettesítendő minta.** [Teljes példa és futtatási sorrend](PELDATAR/README.md)
+
 ~~~sql
 SELECT object_name, object_type, status
 FROM user_objects
@@ -28,3 +30,9 @@ ORDER BY type, sequence;
 ## Alkalmazás gyakorlás közben
 
 Kapcsolódás után SQL Window-ban először SELECT USER FROM dual segítségével azonosítsd a felhasználót. Egyetlen ismert lekérdezéssel próbáld az F8 futtatást. Tárolt egység fordítása után a USER_ERRORS eredményét is nézd meg, majd külön teszthívással figyeld a kimenetet.
+
+---
+
+**Ellenőrzés a továbblépés előtt.** A SELECT USER a várt kapcsolatot mutatja.
+
+[← Adatbázisok 2 · Oracle 11g](README.md) · [Következő → Saját séma · belépés, létrehozás vagy folytatás](PELDATAR/sema.md) · [Elakadtam](HIBAKERESO.md)

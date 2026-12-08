@@ -25,3 +25,7 @@ Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A
 **A saját Moodle-fájlodban kereshető műveletek**, az első szövegbeli előfordulásuk sorrendjében:
 
 - `DBMS_OUTPUT.PUT_LINE` – kimeneti sor írása.
+
+---
+
+[← 05_change_owner.prc · olvasási útmutató](05-change-owner-prc.md) · [Következő → 07_pkg_my_package_test.tst · olvasási útmutató](07-pkg-my-package-test-tst.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

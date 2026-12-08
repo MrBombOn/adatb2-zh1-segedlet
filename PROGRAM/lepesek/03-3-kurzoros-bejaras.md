@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/kurzor.md)
+
 ```sql
 CURSOR <kurzor> IS <lekerdezes>;
 FOR r IN <kurzor> LOOP
@@ -18,3 +20,7 @@ Első sor a deklarációba, második a végrehajtható részbe kerül. Az r egy 
 3. Két találatból két feldolgozást várj. Ha az utolsó sor ismétlődik, nézd meg, hol van a kilépés a feldolgozáshoz képest.
 
 **Hasonló művelet korábbi lapon:** [ZH2 / 3. Projektfejléc és kurzoros névsor](../../ZH/zh2/03-3-projektfejlec-es-kurzoros-nevsor.md).
+
+---
+
+[← 2. Háromféle kimenet](02-2-haromfele-kimenet.md) · [Következő → 4. Csomag és inicializálás](04-4-csomag-es-inicializalas.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/kurzor.md)

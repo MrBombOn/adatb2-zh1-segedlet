@@ -11,3 +11,16 @@ A kliens kapcsolatot nyit, az adatbázis tárolja az objektumokat. A céges és 
 1. Nyiss új kapcsolatot és ellenőrizd a szolgáltatást, majd az aktív ablak felhasználóját.
 2. Nyisd meg a saját táblák listáját. A USER_TABLES az aktuális felhasználóra vonatkozik.
 3. Ha az új ablakban hiányzik a tábla, nézd meg, melyik kapcsolatból futott a létrehozó utasítás.
+
+## Melyik adatbázisban fut a parancsom?
+
+~~~sql
+SELECT USER AS nev, SYS_CONTEXT('USERENV','DB_NAME') AS adatbazis,
+       SYS_CONTEXT('USERENV','CURRENT_SCHEMA') AS sema FROM dual;
+~~~
+
+Egy sort kapsz. A belépett felhasználó, az adatbázis és az aktuális séma három külön információ. Ugyanezt futtasd le kapcsolatváltás után is.
+
+---
+
+[← Előadások](../README.md) · [Következő → 01. Reláció, tárolás és séma](../01-01-relacio-tarolas-es-sema/README.md) · [Elakadtam](../../../HIBAKERESO.md) · [Gyakorlópélda](../../../PELDATAR/README.md)

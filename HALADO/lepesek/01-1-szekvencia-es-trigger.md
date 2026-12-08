@@ -2,6 +2,8 @@
 
 [Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
 
+**Utasításrészlet.** A környező SQL- vagy PL/SQL-utasításba illeszd. [Teljes példa és futtatási sorrend](../../PELDATAR/trigger.md)
+
 ```sql
 START WITH <kezdet> INCREMENT BY <lepes>
 BEFORE INSERT ON <tabla> FOR EACH ROW
@@ -18,3 +20,7 @@ Az első rész a szekvenciáé, a második a triggeré. A triggerben :NEW.<id> a
 3. Az első ténylegesen beszúrt sort kérdezd le. Utána nézd meg, hogy a kapcsolt tesztsor ugyanarra a kulcsra mutat-e.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 1. Automatikus kulcsok a betöltés előtt](../../ZH/proba3/01-1-automatikus-kulcsok-a-betoltes-elott.md).
+
+---
+
+[← Trigger, zárolás, dinamikus SQL és job](README.md) · [Következő → 2. Zárolás és hiba](02-2-zarolas-es-hiba.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/trigger.md)

@@ -19,3 +19,7 @@
 3. Nézd meg az adatváltozást és a Scheduler futási állapotát is. Lenyelt kivételnél a job sikeresnek tűnhet, miközben az adat változatlan.
 
 **Hasonló művelet korábbi lapon:** [PROBA3 / 5. Ütemezett állapotváltás és kézi próba](../proba3/05-5-utemezett-allapotvaltas-es-kezi-proba.md).
+
+---
+
+[← 4. Dinamikus SQL · két bemenet és több kimeneti oszlop](04-4-dinamikus-sql-ket-bemenet-es-tobb-kimeneti-oszlop.md) · [Következő → Gyakorlás az összpótra](../../GYAKORLAS.md) · [Következő → Gyakorlás az összpótra](../../GYAKORLAS.md) · [Elakadtam](../../HIBAKERESO.md) · [Gyakorlópélda](../../PELDATAR/idozites.md)

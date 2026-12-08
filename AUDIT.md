@@ -33,3 +33,11 @@ Előfordulás ellenőrzésekor előbb azonosítsd az eredeti feladatsort és fel
 ## Két további feladatlap
 
 Az öt és a nyolc feladategység témáit, két adatbetöltő fájlt, az inicializálót és a kapcsolati ábrát az [önálló példatár](PELDATAR/README.md) összeállításához vetettük össze. A két anyag közös témája a generált kulcs, a zárolt módosítás és az opcionális keresés. A különbségekhez külön példa tartozik, többek között auditmezőkhöz, tartós hibanaplóhoz, ütemezéshez, analitikus nézethez, archívumhoz és kurzoros listához. Oracle 11g fordítás és futtatás a példatárhoz sem volt elérhető.
+
+## Végigjárható kiadás
+
+A kliens megnyitásától a gyakorlási tervig a Következő hivatkozás 16 állomáson vezet végig. Mind a 325 Markdown-lap elérhető a kezdőlapról, és 3247 belső hivatkozás célját és horgonypontját ellenőriztük. A példatár és az előadás- és gyakorlatlapok SQL-blokkjain a lezárójeleket statikusan vizsgáltuk. A mentési pontos SQL-próba SQLite-ban 6, majd 4 értéket adott. Oracle 11g fordítási és futtatási teszt nem állt rendelkezésre.
+
+---
+
+[← Adatbázisok 2 · Oracle 11g](README.md) · [Következő → Tananyagmutató](TANANYAG.md) · [Elakadtam](HIBAKERESO.md) · [Gyakorlópélda](PELDATAR/README.md)
