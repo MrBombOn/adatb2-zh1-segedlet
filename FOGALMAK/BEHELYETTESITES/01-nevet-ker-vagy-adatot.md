@@ -1,0 +1,15 @@
+# Nevet kér vagy adatot?
+
+[Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
+
+| A minta helye | Ide illik | Miért? |
+|---|---|---|
+| `FROM <tábla>` | `meres`, `muhely.meres` | Létező objektum, a második alakban a séma is látható. Másik sémához hozzáférés kell. |
+| `SELECT <oszlop>` | `nev`, `m.nev` | Az `m` a FROM-ban felvett alias. Oracle-ben táblaalias például `FROM meres m`. |
+| `AS <oszlopalias>` | `atlag_ertek`, `"Átlag érték"` | A szóközös címke dupla idézőjelet kap. Ugyanazon lekérdezési szint WHERE részében használd az eredeti kifejezést. |
+| `VALUES (<szöveg>)` | `'Kek'`, `'O''Brien'` | Egyes idézőjel határolja a szöveget. A szövegen belüli aposztróf duplázható. |
+| `VALUES (<szám>)` | `0`, `-7`, `12.75` | SQL számliterálban a tizedesjel pont. A vessző értékeket választana el egymástól. |
+| `VALUES (<hiányzó érték>)` | `NULL` | Az oszlopnak meg kell engednie. A `'NULL'` négybetűs szöveg. |
+| `GRANT <jog> TO <név>` | `CREATE SESSION`, `CREATE TYPE` | A jogosultság kulcsszavakból áll, a TO után felhasználó vagy szerep neve következik. |
+
+**Próba fejben.** A `SELECT nev` soronként az oszlop tartalmát adja. A `SELECT 'nev'` minden eredménysorban ugyanazt a három betűt adja. Mindkettő helyes szintaxis lehet, de teljesen más eredménnyel.

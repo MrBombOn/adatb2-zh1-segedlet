@@ -1,0 +1,17 @@
+# Gyűjtemény törléssel és XML/CLOB feldolgozással
+
+[Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
+
+
+
+Képzelj el egy inicializált nested table-t az 1, 2 és 3 indexen tárolt elemekkel. A középső elem törlése után COUNT = 2, LAST = 3, EXISTS(2) hamis, NEXT(1) = 3. Emiatt az 1-től COUNT-ig tartó ciklus hézagos listához téves. Bejárás előtt ellenőrizd az üres esetet is.
+
+A bónuszpélda több átalakítást kapcsol össze: relációs sorok → objektumgyűjtemény → XML → megjelenítendő szöveg. Minden lépcső után válassz ellenőrzést. A listában legyen meg a várt elemszám. Az XML-ben az ismétlődő elem azonosítsa az egy példányhoz tartozó attribútumokat. A szöveges formázást csak ezután vizsgáld. Nagy dokumentumnál a rövid VARCHAR2-be alakítás méretkorlátot érhet el.
+
+CLOB olvasási részlet:
+
+```sql
+DBMS_LOB.SUBSTR(<clob>, <hossz>, <kezdo_pozicio>)
+```
+
+A hossz itt a kért karakterek száma, a kezdőpozíció 1-től számít. Az ABCDE szövegben 2 karakter a 3. pozíciótól CD. Hosszhoz GETLENGTH, részszöveg helyéhez INSTR használható. A találat hiányát és a NULL bemenetet külön vizsgáld.

@@ -1,5 +1,7 @@
 # Séma és belépés
 
+[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
 
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
@@ -18,53 +20,24 @@ Adminisztrátori kapcsolatban nyiss SQL Window-t. Először ellenőrizd az ablak
 - [Kapcsolatváltás és próba](#lepes-4)
 - [Ismételhető előkészítés](#lepes-5)
 
+[Mappa megnyitása](lepesek/README.md)
+
 <a id="lepes-1"></a>
 
-## 1. Felhasználó létrehozása
-
-```sql
-CREATE USER <nev> IDENTIFIED BY <jelszo>
-```
-
-A <nev> a feladatban kért sémanév. A <jelszo> a hozzá tartozó jelszó. A két helyre külön érték kerül. Egyszerű, idézőjel nélküli névre saját példa a MUHELY. A jelszó kis- és nagybetűi számítanak.
+[1. Felhasználó létrehozása](lepesek/01-1-felhasznalo-letrehozasa.md)
 
 <a id="lepes-2"></a>
 
-## 2. Táblatér és tárhely
-
-```sql
-DEFAULT TABLESPACE <tablater>
-QUOTA <meret> ON <tablater>
-```
-
-A CREATE USER végéhez kapcsolható részek. A táblatér már létező tároló neve. A méret például 10M. Ha a laborgép táblatere USERS, a név helyére USERS kerül. Táblatérhibánál ellenőrizd a környezetben megadott nevet.
+[2. Táblatér és tárhely](lepesek/02-2-tablater-es-tarhely.md)
 
 <a id="lepes-3"></a>
 
-## 3. Belépési és objektumjog
-
-```sql
-GRANT <jogok> TO <nev>
-```
-
-A <jogok> helyén vesszővel elválasztott jognevek állnak. CREATE SESSION a belépésé, CREATE TABLE a tábláé, CREATE VIEW a nézeté. A TO után ugyanaz az új felhasználó áll. A jogokat az előírt objektumok alapján válaszd.
+[3. Belépési és objektumjog](lepesek/03-3-belepesi-es-objektumjog.md)
 
 <a id="lepes-4"></a>
 
-## 4. Kapcsolatváltás és próba
-
-```sql
-SELECT USER FROM dual
-```
-
-Nyiss új kapcsolatot az új névvel és jelszóval, ugyanahhoz az adatbázishoz. File → New → SQL Window, írd be a lekérdezést, majd Execute vagy F8. Az egyetlen eredménysorban az új névnek kell állnia. A nyitva maradt adminablak továbbra is az admin nevében fut.
+[4. Kapcsolatváltás és próba](lepesek/04-4-kapcsolatvaltas-es-proba.md)
 
 <a id="lepes-5"></a>
 
-## 5. Ismételhető előkészítés
-
-```sql
-PRAGMA EXCEPTION_INIT(<kivetel>, -1918);
-```
-
-Csak külön kért törlésnél, eldobható gyakorlósémában használd. Admin kapcsolatban ellenőrizd a célnevet. A hiányzó felhasználó hibáját nevesített kivételhez lehet kötni. Egyéb hiba állítsa meg a folyamatot. A DROP USER ... CASCADE a séma objektumait is törli.
+[5. Ismételhető előkészítés](lepesek/05-5-ismetelheto-elokeszites.md)

@@ -1,5 +1,7 @@
 # Objektum és gyűjtemény
 
+[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
 
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
@@ -16,32 +18,16 @@ Különítsd el az egyetlen példányt és a több példányt befogadó gyűjtem
 - [Objektumok listája](#lepes-2)
 - [Kulcs szerinti tömb](#lepes-3)
 
+[Mappa megnyitása](lepesek/README.md)
+
 <a id="lepes-1"></a>
 
-## 1. Konstruktor
-
-```sql
-CONSTRUCTOR FUNCTION <tipus>(<parameter> VARCHAR2) RETURN SELF AS RESULT
-```
-
-A neve a típus nevével egyezik. A törzsben SELF.<attribútum> kapja az értéket. Paraméter nélküli konstruktornál nincs formális paraméter. Saját konstruktorból az egyszerű RETURN; tér vissza.
+[1. Konstruktor](lepesek/01-1-konstruktor.md)
 
 <a id="lepes-2"></a>
 
-## 2. Objektumok listája
-
-```sql
-CREATE TYPE <lista> AS TABLE OF <elemtipus>
-```
-
-A lista önálló SQL-típus. A SELECT-listában egyetlen megfelelő típusú objektumot képezz minden sorból. BULK COLLECT INTO <lista_valtozo> az összes példányt betölti. Üres gyűjtemény, NULL objektum és egyetlen jelzőelem három különböző eredmény.
+[2. Objektumok listája](lepesek/02-2-objektumok-listaja.md)
 
 <a id="lepes-3"></a>
 
-## 3. Kulcs szerinti tömb
-
-```sql
-TYPE <nev> IS TABLE OF VARCHAR2(100) INDEX BY VARCHAR2(40);
-```
-
-A bal oldali típus a tárolt értéké, a jobb oldali a kulcsé. A tömböt tömb(kulcs) := érték alakban töltheted. FIRST adja az első kulcsot, NEXT(aktuális_kulcs) a következőt. A szöveges kulcsok közt ne számlálj egyesével.
+[3. Kulcs szerinti tömb](lepesek/03-3-kulcs-szerinti-tomb.md)

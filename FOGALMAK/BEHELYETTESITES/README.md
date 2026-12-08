@@ -1,0 +1,11 @@
+# Mi kerülhet a helyőrzőbe?
+
+[Kezdőlap](../../README.md) · [Vissza egy szintet](../../BEHELYETTESITES.md)
+
+
+
+- [Nevet kér vagy adatot?](01-nevet-ker-vagy-adatot.md)
+- [Oszloplista, kifejezés, feltétel vagy rendezés?](02-oszloplista-kifejezes-feltetel-vagy-rendezes.md)
+- [Dátumot, típust vagy formátumot vár?](03-datumot-tipust-vagy-formatumot-var.md)
+- [PL/SQL-ben hová írhatok értéket?](04-pl-sql-ben-hova-irhatok-erteket.md)
+- [Dinamikus SQL, alkalmazáshiba és job](05-dinamikus-sql-alkalmazashiba-es-job.md)

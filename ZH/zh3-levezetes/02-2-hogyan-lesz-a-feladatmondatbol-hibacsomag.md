@@ -1,0 +1,17 @@
+# 2. Hogyan lesz a feladatmondatból hibacsomag?
+
+[Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
+
+**Tervezés.** Minden hiba mellé írj három dolgot: milyen esemény váltja ki, milyen nevet használ a PL/SQL hívó, milyen kódot kap a kliens. A név, a szám és a kiírt magyarázat három külön érték.
+
+- **Hiányzó adat.** A célzott egyrekordos keresés egyetlen sort sem ad. Döntsd el, hol alakítod át az Oracle beépített kivételét a feladatban kért alkalmazáshibává.
+- **Érvénytelen adat.** Az objektum létezhet, de a kért új érték sért egy szabályt. A feltételt a módosítás előtt ellenőrizd.
+- **Váratlan hiba.** Ez a fennmaradó hibák ága. A már felismert üzleti hiba saját kódjának meg kell érkeznie a hívóhoz.
+
+```sql
+PRAGMA EXCEPTION_INIT(<kivetelnev>, <hibakod>);
+```
+
+A kivételnévhez előzőleg EXCEPTION deklaráció tartozik. A PRAGMA hozzárendeli a számot, de önmagában nem vált ki hibát. Ha másik programnak is hivatkoznia kell a névre, a csomag nyilvános részében legyen elérhető.
+
+**Önellenőrzés.** Írd fel előre az egyes tesztek várt SQLCODE értékét. Ha két eltérő hibánál mindig ugyanaz az általános kód érkezik, vizsgáld át a kivételágak sorrendjét. [Hibakódok behelyettesítése](../../BEHELYETTESITES.md#halado)

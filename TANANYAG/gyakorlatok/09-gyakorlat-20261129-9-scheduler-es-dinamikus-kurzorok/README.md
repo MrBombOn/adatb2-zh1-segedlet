@@ -1,0 +1,12 @@
+# Gyakorlat-20261129 (9) · Scheduler és dinamikus kurzorok
+
+[Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
+
+Hasonlítsd össze a natív REF CURSOR, az EXECUTE IMMEDIATE és a DBMS_SQL életciklusát. A DBMS_SQL.DEFINE_COLUMN az eredmény helyét és típusát készíti elő, a COLUMN_VALUE a FETCH után olvassa ki az adott oszlopot. [Kapcsolódó magyarázat](../../../ZH/zh3-levezetes.md#dinamikus)
+
+- [00_sys.sql](00-sys-sql.md)
+- [01_sys_grant.sql](01-sys-grant-sql.md)
+- [02_job.sql](02-job-sql.md)
+- [03_dog_manager_cursor.sql](03-dog-manager-cursor-sql.md)
+- [04_dog_manager_dbms_sql.sql](04-dog-manager-dbms-sql-sql.md)
+- [05_dog_manager_execute_immediate.sql](05-dog-manager-execute-immediate-sql.md)

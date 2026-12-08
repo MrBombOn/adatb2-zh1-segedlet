@@ -1,5 +1,7 @@
 # Táblák és megszorítások
 
+[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
 
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
@@ -16,35 +18,16 @@ Rajzolj minden entitásnak saját táblát. Húzd alá, mi azonosít egy sort. A
 - [Kulcs vagy ellenőrzés](#lepes-2)
 - [Kötelező érték](#lepes-3)
 
+[Mappa megnyitása](lepesek/README.md)
+
 <a id="lepes-1"></a>
 
-## 1. Oszlopdefiníció
-
-```sql
-CREATE TABLE <tabla> (
-  <oszlop1> <tipus1>,
-  <oszlop2> <tipus2>
-)
-```
-
-A zárójelben oszlopnév és típus párok állnak. Az utolsó pár után nincs vessző. Egy oszlop például cimke VARCHAR2(40 CHAR). NUMBER(6,3) összesen hat számjegyet enged, ebből hármat a tizedesjel után. A DATE időrészt is tárol.
+[1. Oszlopdefiníció](lepesek/01-1-oszlopdefinicio.md)
 
 <a id="lepes-2"></a>
 
-## 2. Kulcs vagy ellenőrzés
-
-```sql
-ALTER TABLE <tabla> ADD CONSTRAINT <szabaly_neve> <szabaly>
-```
-
-A szabály lehet PRIMARY KEY (<id>), UNIQUE (<nev>), CHECK (<ertek> > 0) vagy FOREIGN KEY (<fk>) REFERENCES <szulo>(<pk>). A név saját azonosító, például ck_minta_suly. A szülő hivatkozott kulcsa már létezzen.
+[2. Kulcs vagy ellenőrzés](lepesek/02-2-kulcs-vagy-ellenorzes.md)
 
 <a id="lepes-3"></a>
 
-## 3. Kötelező érték
-
-```sql
-<oszlop> <tipus> CONSTRAINT <nev> NOT NULL
-```
-
-Táblalétrehozáskor ez egy oszlop teljes definíciója. Utólag az ALTER TABLE ... MODIFY (...) alakba tedd az oszlop nevét és a kötelezőségi megszorítást. Próbálj üres értéket és egy ismétlődő értéket külön.
+[3. Kötelező érték](lepesek/03-3-kotelezo-ertek.md)

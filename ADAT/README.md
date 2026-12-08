@@ -1,5 +1,7 @@
 # Beszúrás, másolat és módosítás
 
+[Szintaxis lépésenként](lepesek/README.md) · [Feladatmondatok példákkal](ertelmezes/README.md)
+
 [Behelyettesítési példák adattípus és szintaktikai hely szerint](../BEHELYETTESITES.md)
 
 [Kezdőlap](../README.md) · [Feladatmondatok](../FELISMERES.md) · [Korábbi feladatsorok](../ZH/README.md)
@@ -18,54 +20,24 @@ Azonosítsd a forrást, a cél táblát és az érintett sorok kulcsát. Írás 
 - [Dátum alapján szétválogatás](#lepes-4)
 - [Célzott módosítás](#lepes-5)
 
+[Mappa megnyitása](lepesek/README.md)
+
 <a id="lepes-1"></a>
 
-## 1. Egyszerre több sor
-
-```sql
-INTO <tabla> (<oszlopok>) VALUES (<ertekek>)
-```
-
-Az INSERT ALL után minden új sorhoz egy INTO ág kerül. A végén SELECT 1 FROM dual szolgáltat egyetlen forrássort. Az n-edik érték az n-edik megadott oszlopba jut. Szöveg egyszeres idézőjelben, szám idézőjel nélkül áll.
+[1. Egyszerre több sor](lepesek/01-1-egyszerre-tobb-sor.md)
 
 <a id="lepes-2"></a>
 
-## 2. Üres másolat és egyeztetés
-
-```sql
-CREATE TABLE <cel> AS SELECT * FROM <forras> WHERE 1 = 0
-```
-
-A csillag minden oszlopot kiválaszt. A mindig hamis feltétel miatt a cél üres lesz. PK és FK külön figyelmet igényel. A másolat létrehozása egyszeri DDL.
+[2. Üres másolat és egyeztetés](lepesek/02-2-ures-masolat-es-egyeztetes.md)
 
 <a id="lepes-3"></a>
 
-## 3. Csak hiányzó kulcs
-
-```sql
-MERGE INTO <cel> c USING <forras> f
-ON (c.<kulcs> = f.<kulcs>)
-```
-
-A c és f a táblák rövid neve. A hiányzó kulcsot a WHEN NOT MATCHED THEN INSERT ág kezeli. Az oszloplista a célhoz, az értéklista a forráshoz tartozik. Kétszeri feltöltés után is ugyanannyi különböző kulcsot várj.
+[3. Csak hiányzó kulcs](lepesek/03-3-csak-hianyzo-kulcs.md)
 
 <a id="lepes-4"></a>
 
-## 4. Dátum alapján szétválogatás
-
-```sql
-ADD_MONTHS(<datum>, <honapok>)
-```
-
-A negatív hónapszám visszafelé számol. A napi pontossághoz TRUNC használható. Az INSERT FIRST első igaz WHEN ága kapja a sort. Adj külön próbát a határ előtti, a határon levő és a határ utáni dátumhoz.
+[4. Dátum alapján szétválogatás](lepesek/04-4-datum-alapjan-szetvalogatas.md)
 
 <a id="lepes-5"></a>
 
-## 5. Célzott módosítás
-
-```sql
-UPDATE <tabla> a SET <oszlop> = <kifejezes>
-WHERE <feltetel>
-```
-
-Bal oldalon a céloszlop neve áll, jobb oldalon az új érték. Kapcsolt sor meglétére EXISTS, összegküszöbhöz csoportosított forrás használható. Százalékos növelésnél 80 egység 10%-kal növelve 88. Ismételt futás újra módosít.
+[5. Célzott módosítás](lepesek/05-5-celzott-modositas.md)

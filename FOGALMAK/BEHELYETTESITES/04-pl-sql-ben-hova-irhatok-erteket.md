@@ -1,0 +1,19 @@
+# PL/SQL-ben hová írhatok értéket?
+
+[Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
+
+```sql
+v_ertek meres.ertek%TYPE;
+v_sor   meres%ROWTYPE;
+```
+
+Ezek a deklarációs részbe kerülnek. Az első változó egyetlen oszlop típusát követi. A második egy teljes sor mezőit tartalmazza. A `v_sor.ertek` ennek egy mezője. A végrehajtható részben értékadásra `v_ertek := 8;`, összehasonlításra `v_ertek = 8` való.
+
+| Hely | Elfogadható behelyettesítés | Tipikus tévedés |
+|---|---|---|
+| `SELECT ... INTO <cél>` | Előre deklarált, megfelelő típusú változók, a SELECT-lista sorrendjében | Szövegliterál vagy felcserélt célváltozók. |
+| `INSERT INTO <cél>` | Létező céltábla és opcionális oszloplista | Változónevet használsz táblanév helyett. |
+| `RETURN <érték>` függvényben | A visszatérési típushoz illő literál, változó, objektum vagy lista | Csak konzolra írod az eredményt. |
+| `p_adat IN NUMBER` hívásakor | Számliterál, változó vagy számértékű kifejezés | A beolvasandó oszlopot és a formális paramétert azonosan nevezed el, majd véletlenül az oszlopot önmagával hasonlítod össze. |
+| `p_jel OUT VARCHAR2` hívásakor | Megfelelő hosszú, írható PL/SQL változó | Literált adsz át, például `'kesz'`. A hívott program ide nem tud visszaírni. |
+| `<lista>(<index>)` | Nested table esetén létező egész index. Szövegkulcsú asszociatív tömbnél például `'M07'` | Új nested table elemhez inicializálás vagy EXTEND hiányzik. |

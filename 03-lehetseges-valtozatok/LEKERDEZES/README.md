@@ -1,0 +1,8 @@
+# LEKERDEZES · további változatok
+
+[Vissza a témákhoz](../README.md)
+
+- [Minden első helyezett egy csoportban](holtverseny.md)
+- [Csak azok, akikhez egyetlen megfelelő esemény sem tartozik](nincs-kapcsolat.md)
+- [Két független gyermeklista összesítése](ket-ag.md)
+- [Mindkettőben szereplő vagy csak az elsőben lévő kulcsok](halmaz.md)

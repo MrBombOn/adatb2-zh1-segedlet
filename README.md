@@ -1,5 +1,14 @@
 # Adatbázisok 2 · Oracle 11g összpót
 
+## Melyik mappát nyisd meg először?
+
+1. **[Több ZH-ban visszatérő feladatok](01-visszatero/README.md)** – séma, megszorítás, lekérdezés, objektum és PL/SQL csomag. Innen indulj, ha a legtöbbször gyakorolt alapokat keresed.
+2. **[Igazolt összetett változatok és ZH3](02-igazolt-valtozatok/README.md)** – ha a feladat több lépést köt össze, vagy a ZH3-próba öt levezetését keresed.
+3. **[További lehetséges változatok](03-lehetseges-valtozatok/README.md)** – külön feladatlap holtversenyre, több gyermeklista összesítésére, hiányzó kapcsolatra, mentési pontra és más határesetekre.
+
+**Közvetlenül a tananyagba:** [Behelyettesítés és fogalmak](FOGALMAK/README.md) · [14 előadás, 12 gyakorlati csomag és fájlonkénti útmutatók](TANANYAG/README.md).
+
+
 **Gyors ugrás:** [Mit írhatok a helyőrzőbe?](BEHELYETTESITES.md) · [A ZH3 öt feladatának levezetése](ZH/zh3-levezetes.md) · [Minden előadás és gyakorlati csomag](TANANYAG.md)
 
 **ZH közben az oktató engedélye alapján ezt a publikus repót olvashatod.** Segédforrásként csak ezt használd. AI használata, a repó módosítása és teljes kódblokkok másolása tilos. A feladat saját megoldását a kijelölt ZH-mappában írd.

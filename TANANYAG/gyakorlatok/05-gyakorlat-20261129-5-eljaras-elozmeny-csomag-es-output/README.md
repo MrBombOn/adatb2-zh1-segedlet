@@ -1,0 +1,16 @@
+# Gyakorlat-20261129 (5) · Eljárás, előzmény, csomag és output
+
+[Kezdőlap](../../../README.md) · [Vissza egy szintet](../README.md)
+
+Kövesd végig a módosított kulcsot az eredeti és a történeti táblában. A tesztfájlban különítsd el a hívás paramétereit és a megfigyelt kimenetet. [Kapcsolódó magyarázat](../../../PROGRAM/README.md)
+
+- [00_sys.sql](00-sys-sql.md)
+- [01_dog_manager.sql](01-dog-manager-sql.md)
+- [02_add_vacc_type.prc](02-add-vacc-type-prc.md)
+- [03_add_vacc_type_test.tst](03-add-vacc-type-test-tst.md)
+- [04_dog_owner_hist.sql](04-dog-owner-hist-sql.md)
+- [05_change_owner.prc](05-change-owner-prc.md)
+- [06_pkg_my_package.pck](06-pkg-my-package-pck.md)
+- [07_pkg_my_package_test.tst](07-pkg-my-package-test-tst.md)
+- [08_all_dog_details.prc](08-all-dog-details-prc.md)
+- [09_dbms_output.sql](09-dbms-output-sql.md)

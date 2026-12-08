@@ -1,0 +1,23 @@
+# Futásig ismeretlen oszlopszerkezet
+
+[Kezdőlap](../../README.md) · [Vissza a változatokhoz](README.md)
+
+**Előfordulás.** Kiegészítő gyakorlás. Ezt a pontos feladatváltozatot a hét különböző korábbi lapon nem azonosítottuk.
+
+## Miről ismered fel?
+
+A feladat változtatható értéket vagy változtatható kimeneti szerkezetet kérhet. A név szerint és típus szerint is ismeretlen kimenethez oszlopleírásra és a típusok szerinti kiolvasásra lehet szükség.
+
+## Melyik szintaxist keresd?
+
+```sql
+DBMS_SQL.DESCRIBE_COLUMNS(<kurzor>, <darab>, <leiras>)
+```
+
+Előbb nyisd és parse-old a kurzort. Az oszlopleírás alapján készítsd elő a DEFINE_COLUMN hívásokat. Az EXECUTE után soronként FETCH_ROWS, majd COLUMN_VALUE olvas. Hiba esetén csak a még nyitott kurzort zárd.
+
+## Milyen eredményt vársz?
+
+Egy számot és egy dátumot tartalmazó vetületet cserélj fel. A kiolvasás helyét és típusát az új leírás igazítsa. A megjelenítés szöveges formázása a típushelyes olvasás után következik.
+
+[Alapfogalmak és helyőrzők](../../HALADO/README.md)

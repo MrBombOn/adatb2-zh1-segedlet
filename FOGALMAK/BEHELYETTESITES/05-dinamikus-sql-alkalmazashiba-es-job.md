@@ -1,0 +1,9 @@
+# Dinamikus SQL, alkalmazáshiba és job
+
+[Kezdőlap](../../README.md) · [Vissza egy szintet](README.md)
+
+- A `WHERE nev = :1` futáskor érkező **adatértéket** vár. Az `OPEN ... USING 'Kek'` ehhez szöveget, egy dátumos feltételnél a USING megfelelő DATE változót adhat. A `FROM :1` nem helyettesít táblanevet. Változó táblanévhez válassz ellenőrzött nevet az ismert sémából.
+- A `PRAGMA EXCEPTION_INIT(e_sajat, -20042)` első helyén deklarált kivételnév, a másodikon számkód van. Saját alkalmazáshibához a −20000 és −20999 közötti tartományból a feladat által előírt kódot válaszd. A `RAISE_APPLICATION_ERROR` második argumentuma ezzel szemben **szöveges üzenet**.
+- A `FOR UPDATE WAIT 3` végén a 3 másodperc. `NOWAIT` rögtön jelez foglaltságnál. A konkrét feladatban döntsd el, mi az elvárt várakozási viselkedés.
+- A Schedulerben `job_name => 'MINTA_JOB'` egy API-hívás szövegargumentuma. Ugyanezért szöveg a `job_type => 'STORED_PROCEDURE'`, míg az `enabled => FALSE` logikai érték. Az `=>` a formális paraméternévhez rendel argumentumot. A `:=` PL/SQL változó értékadására való.
+- `repeat_interval => 'FREQ=DAILY;BYHOUR=7;BYMINUTE=30;BYSECOND=0'` naponta 07:30-ra ír le mintát. Az órát a job időzónájával együtt értelmezd. A gyakoriságot a saját feladatod ütemezési követelményéből vedd.
