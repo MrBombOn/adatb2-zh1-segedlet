@@ -150,3 +150,8 @@
 01–03: kötelező alapok. 04: gyakran visszatérő SQL-lekérdezés. 05–07: rövidebb PL/SQL, kurzor, típus. 08–11: összetett csomag, zárolás, dinamikus SQL, ütemezés. Ezt a sorrendet a nehézség és a feladatsorok alapján választottuk, nem hivatalos ponthatár alapján. A vizsgán elérhető tényleges pontozás és a segédanyagok engedélyezése az oktatótól függ.
 
 [Az összes fejezet és forrás megfeleltetése](FORRAS-TERKEP.md) · [Gyakorló init](gyakorlas/init.sql) · [Önálló feladatok](gyakorlas/README.md) · [Ellenőrzési korlátok](AUDIT.md)
+
+## Új: újrafuttatás, létező objektumok, NO LISTENER
+- [Oracle kapcsolat: ORA-12541, Docker, port, listener](01-kornyezet.md#4-ora-12541-no-listener)
+- [Sémareset aktív munkamenetekkel vagy adatmegőrzéssel](01-kornyezet.md#5-ha-a-sema-mar-letezik)
+- [Újrafuttatási döntési táblázat minden objektumhoz](UJRAFUTTATAS.md)

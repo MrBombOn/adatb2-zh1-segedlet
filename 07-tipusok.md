@@ -144,3 +144,6 @@ SELECT * FROM TABLE(fnc_allomas_leletek(999));
 Létező állomás műszer nélkül: üres lista. Nem létező állomás: egy alapértelmezett elem. Ha a feladat nem kér szülőellenőrzést vagy külön hibaelemet, akkor az első SELECT és kivételág nem szükséges.
 
 Hibák: ORA-06531 uninitialized collection (lista konstruktor hiányzik), ORA-06533 index a határon túl (EXTEND hiányzik), PLS-00306 rossz konstruktorargumentum, ORA-02303 függő objektumok miatt nem módosítható típus (először a függő programok/listák kezelése szükséges).
+
+## Újrafuttatás
+SQL TYPE csere függő listák vagy táblák mellett ORA-02303 lehet; a típusokat ne töröld adatok ellenőrzése nélkül. TYPE BODY önmagában újrafordítható. [Részletes útmutató](UJRAFUTTATAS.md).

@@ -108,3 +108,6 @@ ALTER TABLE muszer DROP CONSTRAINT muszer_tipus_ck;
 ```
 
 ON DELETE CASCADE csak ha előírt: szülő törlésekor a gyermekek is törlődnek. ON DELETE SET NULL csak opcionális FK esetén. Hiba: ORA-02291 nincs szülő; ORA-02292 van gyermek; ORA-00001 duplikált kulcs; ORA-02290 CHECK sérült; ORA-01400 kötelező mező hiányzik; ORA-01438 túl nagy szám; ORA-12899 túl hosszú szöveg.
+
+## Újrafuttatás
+CREATE TABLE nem OR REPLACE; ha létezik, ellenőrizd a szerkezetet, vagy saját eldobható táblát resetelj; függő gyermek előbb. [Részletes útmutató](UJRAFUTTATAS.md).

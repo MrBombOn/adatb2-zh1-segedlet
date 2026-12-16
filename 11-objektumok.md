@@ -151,3 +151,6 @@ CREATE TABLE labor_jegyzet(id NUMBER PRIMARY KEY,leiras CLOB);
 INSERT INTO labor_jegyzet VALUES(1,TO_CLOB('Kalibracio elvegezve'));
 SELECT DBMS_LOB.GETLENGTH(leiras) FROM labor_jegyzet WHERE id=1;
 ```
+
+## Újrafuttatás
+Job újralétrehozása előtt ellenőrizd USER_SCHEDULER_JOBS; meglévő jobot állíts le vagy módosítsd, csak saját eldobható jobot törölj. A CREATE INDEX/GTT/MV nem OR REPLACE. [Részletes útmutató](UJRAFUTTATAS.md).

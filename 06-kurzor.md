@@ -125,3 +125,6 @@ Variáció: ha nincs IN paraméter, csak egy OUT, töröld a p_id paramétert é
 
 ## Ciklusváltozatok
 FOR i IN 1..5 LOOP … END LOOP; REVERSE csökkenő; WHILE feltétel LOOP … END LOOP; LOOP … EXIT WHEN feltétel; END LOOP;. Inicializáld a számlálókat. Tömb indexét ne léptesd automatikusan számmal, ha a kulcs szöveg.
+
+## Újrafuttatás
+CREATE OR REPLACE PROCEDURE ismételhető; a lokális tömb és kurzor új hívásonként jön létre. [Részletes útmutató](UJRAFUTTATAS.md).

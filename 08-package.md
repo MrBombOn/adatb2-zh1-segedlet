@@ -138,3 +138,6 @@ INSERT INTO HIVASNAPLO_TABLA(ELJARAS_NEV,PARAMETEREK,STATUSZ)
 VALUES('CSOMAG.ELJARAS','azonosito='||TO_CHAR(p_id),'OK');
 ```
 A dátumoszlopot kihagyva a default lép életbe. Az UPDATE és a naplózás ugyanabban a tranzakcióban visszavonható. A teljes naplózásos, zárolásos package a [09. fejezetben](09-tranzakcio.md) szerepel.
+
+## Újrafuttatás
+CREATE OR REPLACE PACKAGE és BODY ismételhető; mindkettőt fordítsd, új sessionben inicializálódik. A naplótábla nem OR REPLACE. [Részletes útmutató](UJRAFUTTATAS.md).

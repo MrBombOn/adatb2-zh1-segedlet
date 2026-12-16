@@ -175,3 +175,6 @@ SELECT COUNT(*) FROM meres_archiv;
 ```
 
 A darabszám az eredeti forráséval egyezik, második hívás nem duplikál. Hibák: ORA-30926 nem stabil illesztés, ORA-38104 ON oszlop nem frissíthető, ORA-02291 hiányzó FK szülő. Az archívum létesítése egyszeri DDL.
+
+## Újrafuttatás
+INSERT ismétlése duplikálhat; MERGE ismételhető, ha a kulcs stabil. Sequence ne legyen újrakezdve meglévő rekordok mellett; teljes resetnél előbb trigger, tábla, sequence függőségeit vizsgáld. [Részletes útmutató](UJRAFUTTATAS.md).

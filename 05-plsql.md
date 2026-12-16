@@ -152,3 +152,6 @@ EXCEPTION
        RAISE;
 ```
 OTHERS mindig utolsó. RAISE; az eredeti hibát továbbadja; ha a feladat csak kiírást kér, a továbbdobás nem feltétlenül kell. A konzolos log nem automatikusan rollback. PLS-00306: hibás paraméterlista; ORA-06503: függvény érték nélkül ért véget; ORA-06502: érték/konverzió, túl rövid változó.
+
+## Újrafuttatás
+CREATE OR REPLACE FUNCTION/PROCEDURE ismételhető; USER_ERRORS ellenőrzés minden fordítás után. [Részletes útmutató](UJRAFUTTATAS.md).

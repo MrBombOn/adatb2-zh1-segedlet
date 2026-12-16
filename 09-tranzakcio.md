@@ -169,3 +169,6 @@ BEGIN pkg_attelepites.prc_attelepit(101,3,-1); END;
 SELECT allomas_id,tartomany FROM muszer WHERE id=101;
 ```
 Siker: állomás 3, tartomány 70, OK napló; rollback után eredeti adatok. Hibás hívások nem módosítanak. A segédtábla üresen is zárolható. A napló táblában a hívásidőt kihagyjuk az INSERT-ből, ezért a default működik. Hibák: ORA-00054 foglalt erőforrás, ORA-00060 holtpont, ORA-01086 nincs érvényes savepoint (pl. közben commitoltál).
+
+## Újrafuttatás
+DDL implicit commit; zárolt táblánál először zárd le a saját tranzakciót. Naplótábla meglévő rekordjait ne töröld automatikusan. [Részletes útmutató](UJRAFUTTATAS.md).

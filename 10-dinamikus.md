@@ -165,3 +165,6 @@ END;
 /
 ```
 Hiba: ORA-01008 kevesebb bind érték; ORA-01006 nem létező bind; ORA-00933 hibás SQL-szöveg; ORA-01001 lezárt vagy nem megnyitott kurzor. A dinamikus SQL szövegének ellenőrzésére írd ki v_sql-t, az érzékeny értékeket ne naplózd.
+
+## Újrafuttatás
+A függvény újrafordítható, a függő SQL objektumtípus csere előtt ellenőrizd a dependenciákat. [Részletes útmutató](UJRAFUTTATAS.md).

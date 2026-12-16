@@ -80,3 +80,6 @@ Hibakereséskor először a tényleges oszlopneveket ellenőrizd. PLS-00103 eset
 
 ## Tesztelési sorrend minden feladathoz
 1. USER helyes? 2. Alaptáblák léteznek? 3. INSERT adatok és kapcsolatok stimmelnek? 4. Futtasd a saját egységet. 5. USER_ERRORS üres és objektum VALID? 6. Egy sikeres, egy nem létező, egy NULL/határérték bemenet. 7. DML-nél nézd meg az előtte-utána eredményt, tesztet rollbackeld. 8. Mentsd a forrásfájlt. Eljáráskonzolhoz SET SERVEROUTPUT ON. A hivatalos szabály szerint INVALID/szintaktikai hiba az adott feladatot 0 pontossá teszi; részpont nem garantált.
+
+## Kapcsolat és újrafuttatás
+ORA-12541 (NO LISTENER), ORA-12154, ORA-12514: [kapcsolati hibák](01-kornyezet.md#4-ora-12541-no-listener). ORA-01940, ORA-01920, ORA-01918: [séma reset](01-kornyezet.md#5-ha-a-sema-mar-letezik). ORA-00955, ORA-00001, ORA-02303, ismételt futás: [objektumtípusonkénti döntési útmutató](UJRAFUTTATAS.md).

@@ -90,3 +90,80 @@ A grant és revoke DCL. Más sémában lévő objektumokhoz közvetlen objektumj
 - ORA-01031: hiányzó jogosultság; megfelelő adminisztrátor adjon konkrét jogot.
 - ORA-01950: nincs tablespace-kvóta.
 - ORA-12154/12514/12541: kapcsolat, alias, szolgáltatás vagy listener hibája; ellenőrizd a helyi konfigurációt.
+
+## 4. ORA-12541 NO LISTENER
+
+Windows PowerShell (nem SQL Window), Docker Desktop elindítása után:
+
+```powershell
+docker ps -a
+docker start adatb2-oracle
+docker ps
+docker port adatb2-oracle
+Test-NetConnection 127.0.0.1 -Port 1521
+docker logs --tail 80 adatb2-oracle
+```
+
+A konténer neve telepítésenként eltérhet. Up és a 1521/TCP hostport hozzárendelése szükséges. Ha a portteszt False, nézd meg a logot; ha a DB indul, várd meg a kész állapotot. Ha a konténer fut, a szolgáltatás mégsem elérhető, a saját gyakorlókörnyezetben megpróbálható a docker restart adatb2-oracle. Ne töröld a konténert. Ha a hostport nincs publikálva, az újralétrehozás előtt mentsd az adatokat, ne próbálkozz vakon. Konténerben ellenőrzés: docker exec adatb2-oracle bash -lc "lsnrctl status"; egyes image-eknél Oracle környezeti változók vagy az oracle felhasználó szükségesek. ORA-12514: listener elérhető, de a kért szolgáltatás nincs regisztrálva; ellenőrizd a szolgáltatásnevet. ORA-12154: alias nem feloldható; használd a saját ellenőrzött Easy Connect címet. ORA-01017: rossz hitelesítő adat.
+
+PL/SQL Developer: SYSTEM, a saját telepítéskor beállított adminjelszó, Database: saját TNS alias (pl. XE_LOCAL) vagy 127.0.0.1:1521/XE, Connect as Normal. A valódi adminjelszót ne publikáld. File → New → SQL Window → SELECT USER FROM dual; → F8. Várt: SYSTEM.
+
+## 5. Ha a séma már létezik
+
+### A. Megőrzés – nincs DROP-követelmény
+
+SYSTEM-ként ellenőrizd:
+
+```sql
+SELECT username,account_status FROM dba_users WHERE username='KUTATOLAB';
+```
+
+Ha létezik és használható, csatlakozz hozzá; ne futtass CREATE USER-t még egyszer. Ha az oktató a séma újralétrehozását írja elő, ez nem helyettesíti a resetet. Jelszócsere saját gyakorlósémához: ALTER USER KUTATOLAB IDENTIFIED BY "UjFiktivJelszo"; szükség esetén a megfelelő GRANT ismételhető. Alternatív sémanév csak szabad gyakorláskor, nem rögzített névvel kért feladatban.
+
+### B. Törlés, ha létezik – aktív session nélkül
+
+Az előző 2. fejezet COUNT + EXECUTE IMMEDIATE mintája. Más megoldás, amely kizárólag a nem létező user hibáját nyeli el:
+
+```sql
+BEGIN
+    EXECUTE IMMEDIATE 'DROP USER KUTATOLAB CASCADE';
+EXCEPTION
+    WHEN OTHERS THEN
+        IF SQLCODE != -1918 THEN RAISE; END IF;
+END;
+/
+```
+
+A CREATE USER és GRANT ez után következik. Aktív session esetén ORA-01940-et nem szabad elnyelni; zárd be a kapcsolatokat. Ha a Command Window a hiba után is folytatja a scriptet, ellenőrizd a hibát, ne folytasd a fejlesztést sikertelen reset után.
+
+### C. Aktív saját gyakorló session is van (adminisztráció)
+
+Előbb zárd be a saját KUTATOLAB ablakokat és kapcsolatokat, mentsd a munkát. Ha még maradt session, SYSTEM-ként:
+
+```sql
+SELECT sid,serial#,status FROM v$session WHERE username='KUTATOLAB';
+```
+
+Az alábbi blokk csak a konkrét saját, eldobható gyakorlósémára vonatkozik. A session kill megszakíthatja és visszagörgetheti annak munkáját. ALTER SYSTEM jogosultság kell.
+
+```sql
+DECLARE
+    v_db NUMBER;
+BEGIN
+    FOR r IN (SELECT sid,serial# FROM v$session WHERE username='KUTATOLAB') LOOP
+        BEGIN
+            EXECUTE IMMEDIATE 'ALTER SYSTEM KILL SESSION '''||
+                r.sid||','||r.serial#||''' IMMEDIATE';
+        EXCEPTION WHEN OTHERS THEN
+            IF SQLCODE NOT IN (-30,-31) THEN RAISE; END IF;
+        END;
+    END LOOP;
+    SELECT COUNT(*) INTO v_db FROM dba_users WHERE username='KUTATOLAB';
+    IF v_db>0 THEN EXECUTE IMMEDIATE 'DROP USER KUTATOLAB CASCADE'; END IF;
+END;
+/
+```
+
+A -30 eltűnt session, -31 megjelölt megszüntetésre. A megjelölt session még létezhet, és a DROP ORA-01940-et kaphat; ilyenkor zárd le a klienst, ellenőrizd a sessionöket, és csak utána futtasd újra. Ne ismételd vakon a teljes scriptet. A sikeres DROP után az előző fejezet CREATE USER + GRANT része fut. A törlés és újralétrehozás szándékosan elveszíti a séma objektumait.
+
+[További objektumok újrafuttatása](UJRAFUTTATAS.md)

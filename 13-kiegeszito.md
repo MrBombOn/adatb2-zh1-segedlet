@@ -42,3 +42,6 @@ SELECT x.nev,x.ertek FROM labor_xml t,
                ertek NUMBER PATH 'ertek') x;
 ```
 Elvárt Sensor A, 12. Hibás XML esetén ORA-31011 vagy XML parsing hiba: ellenőrizd a lezáró tageket, escape-elést és az útvonalat. A MongoDB és XML példákat külön környezetben kell kipróbálni; nem részei a közös Oracle initnek.
+
+## Újrafuttatás
+A MongoDB rögzített _id beszúrása újra duplikációt okozhat; az XML táblát ne hozd létre ismét, ha már létezik. [Részletes útmutató](UJRAFUTTATAS.md).

@@ -154,3 +154,6 @@ SELECT * FROM (
 ) WHERE rang=1;
 ```
 Hiba: ORA-00979 GROUP BY hiány; ORA-01489 túl hosszú LISTAGG; ORA-00918 nem egyértelmű oszlop; ORA-00904 rossz oszlop vagy nem használható alias.
+
+## Újrafuttatás
+CREATE OR REPLACE VIEW általában ismételhető; meglévő tábla névütközése esetén nem helyettesíti a DROP-ot. [Részletes útmutató](UJRAFUTTATAS.md).
