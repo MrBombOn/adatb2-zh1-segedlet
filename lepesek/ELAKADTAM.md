@@ -80,3 +80,8 @@ XML: ellenőrizd a tag-ek és XPath írásmódját. MongoDB: külön mongosh, ne
 
 ## Ha még mindig nem sikerül (otthoni gyakorlás)
 Jegyezd fel a fejezet/lépés számát, a futtatás helyét, a teljes hibaüzenetet, a várt és tényleges eredményt. A saját mentett kódodat nézd át. Ne publikálj jelszót, személyes vagy oktatói bizalmas adatot. A segédlet nem futtatja az Oracle-t és nem érzékeli automatikusan az eredményedet.
+
+<a name="statisztika"></a>
+
+## Dynamic Performance Tables not accessible / Automatic Statistics disabled
+Ha a pontos üzenet ez és az SQL eredménye megjelenik, opcionális kliens-statisztika hiányzó jogosultsága lehet. OK, ha elérhető Don't show this message again. Ne adj emiatt adminjogot a saját sémának. Új kapcsolat ellenőrzése: SELECT USER, SYS_CONTEXT('USERENV','CURRENT_SCHEMA') FROM dual; mindkettőnek a várt sémanévnek kell lennie. [Kapcsolatváltás és .sql mentés](../01-kornyezet.md#6-új-kapcsolat-sql-fájl-mentése-és-dynamic-performance-tables-figyelmeztetés). Ha más hibát látsz, a teljes üzenetet ellenőrizd.

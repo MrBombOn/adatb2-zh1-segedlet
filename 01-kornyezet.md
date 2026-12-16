@@ -169,3 +169,21 @@ END;
 A -30 eltűnt session, -31 megjelölt megszüntetésre. A megjelölt session még létezhet, és a DROP ORA-01940-et kaphat; ilyenkor zárd le a klienst, ellenőrizd a sessionöket, és csak utána futtasd újra. Ne ismételd vakon a teljes scriptet. A sikeres DROP után az előző fejezet CREATE USER + GRANT része fut. A törlés és újralétrehozás szándékosan elveszíti a séma objektumait.
 
 [További objektumok újrafuttatása](UJRAFUTTATAS.md)
+
+## 6. Új kapcsolat, SQL-fájl mentése és Dynamic Performance Tables figyelmeztetés
+
+A séma elkészülte után **ne futtasd újra a reset scriptet**. Mentsd a Command Window Editor tartalmát File → Save As segítségével .sql fájlba (pl. 01.sql). Ha a program más kiterjesztést ajánl, válassz SQL vagy All files típust, ha van; ellenőrizd a tényleges kiterjesztést a Windows Intézőben. A PL/SQL egységeket követő külön / sorokat tartsd meg. Ha nem engedi a kívánt kiterjesztést, a szerkesztő forrását másold egyszerű szövegszerkesztőbe és mentsd .sql-ként. Megnyitás után Command Window-ban futtatható. A konzolos kimenet nem helyettesíti a forráskódot.
+
+A PL/SQL Developer felső Session lapján válaszd a Log on gombot, majd add meg az új séma nevét és a létrehozáskor megadott jelszavát, azonos adatbázis címmel, Normal módban. A fiktív példa: KUTATOLAB / LaborPelda2026 / XE_LOCAL (vagy a működő Easy Connect cím) / Normal. Ezzel az alapértelmezett kapcsolatot változtatod; a már nyitott ablakok megőrizhetik a régi kapcsolatukat. Nyiss **új** SQL Window-t, F8-cal futtasd:
+
+```sql
+SELECT USER AS bejelentkezett_user,
+       SYS_CONTEXT('USERENV','CURRENT_SCHEMA') AS aktualis_sema
+FROM dual;
+```
+
+Mindkét oszlopban a feladat pontos sémanévét várjuk. Ha eltérnek, ne folytasd a DDL-t: az ALTER SESSION SET CURRENT_SCHEMA nem valódi új belépés. Ha nem találod a kapcsoló menüt, a mentés után zárd be és nyisd újra az IDE-t, majd jelentkezz be közvetlenül a saját sémával. Ezzel a régi kapcsolatok is lezárhatók.
+
+Ha a pontos üzenet **Dynamic Performance Tables not accessible / Automatic Statistics disabled for this session**, az általában a kliens opcionális statisztikáihoz szükséges V$ nézetek olvasási jogának hiánya. Ha a fenti SELECT sikerül, nem szükséges plusz adminisztratív jogosultságot adni emiatt. OK; a Don't show this message again opció használható, ha megjelenik. Más ORA/PLS hibát ne hagyj figyelmen kívül. [Hibakeresés](lepesek/ELAKADTAM.md#statisztika).
+
+A PL/SQL Developer 12 gyártói kézikönyve: https://www.manualzz.com/doc/31790024/allround-automations-12.0-pl-sql-developer-user-s-guide (Connection List és Command Window fejezetek). A helyi felületet és konkrét hibaüzenetet külön ellenőrizd.

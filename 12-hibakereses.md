@@ -85,3 +85,6 @@ Hibakereséskor először a tényleges oszlopneveket ellenőrizd. PLS-00103 eset
 
 ## Kapcsolat és újrafuttatás
 ORA-12541 (NO LISTENER), ORA-12154, ORA-12514: [kapcsolati hibák](01-kornyezet.md#4-ora-12541-no-listener). ORA-01940, ORA-01920, ORA-01918: [séma reset](01-kornyezet.md#5-ha-a-séma-már-létezik). ORA-00955, ORA-00001, ORA-02303, ismételt futás: [objektumtípusonkénti döntési útmutató](UJRAFUTTATAS.md).
+
+## Dynamic Performance Tables not accessible
+Ha az üzenet Automatic Statistics disabled for this session, és a SELECT USER FROM dual; rendesen eredményt ad, valószínűleg opcionális kliens-statisztikai jogosultság hiányzik. Ez nem önmagában hibás séma vagy sikertelen lekérdezés. OK / Don't show this message again (ha van). Nem kell emiatt szélesebb jogosultságot adni. [Kapcsolatváltás és mentés](01-kornyezet.md#6-új-kapcsolat-sql-fájl-mentése-és-dynamic-performance-tables-figyelmeztetés) · [Elakadtam](lepesek/ELAKADTAM.md#statisztika).
