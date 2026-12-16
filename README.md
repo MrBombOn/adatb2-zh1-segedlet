@@ -159,3 +159,11 @@
 - [Oracle kapcsolat: ORA-12541, Docker, port, listener](01-kornyezet.md#4-ora-12541-no-listener)
 - [Sémareset aktív munkamenetekkel vagy adatmegőrzéssel](01-kornyezet.md#5-ha-a-séma-már-létezik)
 - [Újrafuttatási döntési táblázat minden objektumhoz](UJRAFUTTATAS.md)
+
+## Tábla már létezik, törlés vagy újrakezdés
+| Feladatszöveg / probléma | Megoldás | Útmutató |
+|---|---|---|
+| „Table created”, majd ORA-00955 | Meglévő objektum ellenőrzése, DESC, SELECT | [Hibajavítás](lepesek/ELAKADTAM.md#ora-00955) |
+| „Töröld a táblát”, „ha létezik, előbb töröld” | DROP TABLE, EXECUTE IMMEDIATE | [Táblatörlés lépésenként](lepesek/TABLATORLES.md) |
+| „Ürítsd ki”, „csak a rekordokat töröld” | TRUNCATE / DELETE | [Táblatörlés lépésenként](lepesek/TABLATORLES.md) |
+| „Külső kulcs miatt nem törölhető” / ORA-02449 | Függőségek ellenőrzése, gyermek előbb, CASCADE CONSTRAINTS csak szükség esetén | [Táblatörlés lépésenként](lepesek/TABLATORLES.md) |

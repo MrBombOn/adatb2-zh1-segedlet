@@ -123,3 +123,36 @@ Ha megjelenik, sikerült, ne ismételd meg a CREATE-t. Ha ORA-00955 jön, ellen�
 Ha a konzol `SQL> CREATE TABLE ...`, majd egy-egy oszlopdeklaráció előtt ismét `SQL>` promptot mutat, a kliens valószínűleg több külön utasításként dolgozza fel a bemásolt kódot. A `2`, `3` stb. folytatási sorszámok és az `SQL>` prompt nem a forráskód részei. Nyiss új Command Window-t, válaszd az **Editor** fület (ne a Dialog fület), illeszd be a teljes CREATE TABLE utasítást egyszerre, pontosvesszővel a végén, és nyomj F8-at. A futtatás ezután a Dialog fülre válthat, ez normális. Az előző SELECT-et is pontosvesszővel zárd, ha Command Window-ban használod. Egy SQL Window-ban alternatívaként egyetlen teljes utasítást futtass. Ellenőrizd a USER_TABLES-ben az eredményt; ne ismételd meg a sikeres CREATE-t. A konkrét tördelési ok a szerkesztő megtekintése nélkül nem bizonyított.
 
 [PL/SQL Developer 12 kézikönyv – Command Window](https://www.manualzz.com/doc/31790024/allround-automations-12.0-pl-sql-developer-user-s-guide).
+
+<a name="ora-00955"></a>
+
+## ORA-00955 a sikeres CREATE TABLE után
+
+Ha először `Table created` jelent meg, majd ORA-00955, a második CREATE valószínűleg ugyanazt a már létrehozott objektumot próbálta létrehozni. Nem kell automatikusan törölni vagy elölről kezdeni.
+
+1. Command Window **Dialog** fülén írj be egyetlen parancsot, pontosvesszővel, majd Enter (ne F8, ha az Editorban még a CREATE script van).
+2. A SELECT és a DESC külön futtatandó; a SELECT végén ne maradjon le a pontosvessző a Dialogban.
+
+```sql
+SELECT * FROM muszer;
+```
+
+```sql
+DESC muszer;
+```
+
+A DESC a kliens parancsa, az oszlopneveket/típusokat mutatja. Új SQL Window-ban F8-cal önálló SELECT-et futtass, például:
+
+```sql
+SELECT object_name,object_type,status
+FROM user_objects WHERE object_name='MUSZER'
+```
+
+```sql
+SELECT column_name,data_type,data_length,data_precision,data_scale,nullable
+FROM user_tab_columns WHERE table_name='MUSZER' ORDER BY column_id
+```
+
+**Table created**: siker. **0 rows selected**: a lekérdezés sikerült, a tábla üres. **ORA-00955**: a név már foglalt (nem feltétlenül tábla; ellenőrizd USER_OBJECTS-ban). Ha a megfelelő tábla és oszlopok léteznek, térj vissza a következő létrehozandó objektumhoz. A sikeres DDL-t őrizd meg a mentett SQL-forrásban, de ne futtasd újra. A teljes konzolkimenet és a pontos kattintások ismerete nélkül a megismételt futtatás konkrét mechanizmusa nem bizonyított.
+
+[Ha valóban törlést kér a feladat: lépésenkénti DROP/DELETE/TRUNCATE](lepesek/TABLATORLES.md).

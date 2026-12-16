@@ -139,3 +139,8 @@ WHERE c.table_name='KALIBRACIOS_MINTA'
 ORDER BY c.constraint_name,cc.position;
 ```
 A tábla neve helyőrző jellegű fiktív példa. P=PK, R=FK, U=UNIQUE, C=CHECK vagy NOT NULL; ENABLED a bekapcsolt megszorítás.
+
+## Sikeres CREATE, ellenőrzés, ORA-00955 és táblatörlés
+A Table created üzenet után a CREATE-t ne futtasd újra. Command Window Dialog: SELECT * FROM muszer; és külön DESC muszer; (Enter). Az üres tábla normális, ha az INSERT még nem történt meg. [Részletes ORA-00955 hibakeresés](12-hibakereses.md#ora-00955).
+
+[DROP TABLE, DELETE, TRUNCATE, CASCADE CONSTRAINTS, PURGE, feltételes törlés – külön léptető](lepesek/TABLATORLES.md). Törlés előtt nézd meg a sémát és a külsőkulcs-kapcsolatokat; a DDL nem visszavonható ROLLBACK-kal.

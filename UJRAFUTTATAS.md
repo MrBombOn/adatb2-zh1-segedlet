@@ -54,3 +54,6 @@ SELECT name,type,line,position,text FROM user_errors ORDER BY name,sequence;
 SELECT object_name,object_type,status FROM user_objects WHERE status='INVALID';
 ```
 A tényleges futtatás Oracle 11g R2 saját tesztkörnyezetben ellenőrizendő.
+
+## Táblák megőrzése vagy törlése
+[Teljes táblatörlési léptető](lepesek/TABLATORLES.md): ORA-00955 ellenőrzése, DROP TABLE, CASCADE CONSTRAINTS, PURGE, TRUNCATE, DELETE, feltételes DROP, függőségek, lomtár. A már helyes objektumot őrizd meg. Csak a feladat szerinti saját eldobható objektumot töröld.

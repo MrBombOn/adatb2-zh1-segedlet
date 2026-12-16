@@ -40,3 +40,6 @@ A közös előfeltétel a kapcsolat, majd az alaptáblák és adatok. Ha a felad
 
 ## 4. Saját ellenőrzőpont
 A GitHub Markdown statikus: a link nem futtat SQL-t, nem méri az eredményt, nem menti automatikusan a haladásodat. A lenyitható magyarázatok és ugrólinkek helyben működő dokumentációt adnak. A valódi Oracle-eredményt te ellenőrzöd; a következő linket csak utána használd. A szín mellett szöveges címke is mutatja, mit kell változtatni. A példák új, fiktív gyakorlóadatokon alapulnak, a teljes ismeretlen vizsgafeladatsorra nincs eredménygarancia.
+
+## Tábla létezik vagy törölni kell
+[ORA-00955 – Table created után](ELAKADTAM.md#ora-00955) · [Táblatörlési léptető: DROP, DELETE, TRUNCATE, CASCADE](TABLATORLES.md).
