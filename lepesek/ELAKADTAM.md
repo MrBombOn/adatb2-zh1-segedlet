@@ -102,3 +102,8 @@ A CREATE sikerült, majd a névütközés jelent meg. Dialogban SELECT * FROM mu
 
 ## Az összes CREATE és ALTER hibát dob, mert már létezik
 ORA-00955 / ORA-02260 / ORA-02275 / ORA-02261 / ORA-02264 együtt gyakran a sikeresen lefutott script ismételt futását jelzi. Ne törölj! Új SQL Window → önálló USER_CONSTRAINTS lekérdezés → F8. Dialogban pontosvessző + Enter, ne F8-cal futtasd újra a régi Editort. [Részletes ellenőrzés és hibakódok](../12-hibakereses.md#ismetelt-ddl).
+
+<a name="automatikus-id"></a>
+
+## Automatikus ID nem a kért értéken indul / INSERT hibázik
+A NEXTVAL és a próba INSERT fogyasztja a szekvencia értékét; ROLLBACK nem állítja vissza. Új NOCACHE sequence ellenőrzése USER_SEQUENCES.LAST_NUMBER, CACHE_SIZE, INCREMENT_BY. Trigger: USER_OBJECTS VALID és USER_TRIGGERS ENABLED. ORA-02291 esetén ellenőrizd a szülő ID-t, ORA-01400 esetén a kitöltést, ORA-04098 esetén USER_ERRORS, ORA-00001 esetén a már meglévő adatokat. Ne futtasd újra vagy COMMIT-old a részben sikertelen betöltést. [Teljes diagnosztika és óvatos helyreállítás](../03-dml.md#id-ellenorzes).

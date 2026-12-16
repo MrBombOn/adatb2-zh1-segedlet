@@ -180,3 +180,36 @@ A darabszám az eredeti forráséval egyezik, második hívás nem duplikál. Hi
 
 ## Újrafuttatás
 INSERT ismétlése duplikálhat; MERGE ismételhető, ha a kulcs stabil. Sequence ne legyen újrakezdve meglévő rekordok mellett; teljes resetnél előbb trigger, tábla, sequence függőségeit vizsgáld. [Részletes útmutató](UJRAFUTTATAS.md).
+
+<a name="id-ellenorzes"></a>
+
+## Automatikus ID: ellenőrzés fogyasztás nélkül, INSERT fájl és hibák
+
+Ha a mellékelt INSERT fájl konkrét szülőazonosítókra hivatkozik, az előírt kezdőérték megőrzése kritikus. A táblák létezzenek, a PK/FK legyen kész. Mielőtt létrehozod a sequence-eket, ellenőrizd a táblák darabszámát és a már létező objektumokat. Ne ismételd meg a sikeres CREATE SEQUENCE-t.
+
+Fiktív példa a kalibrációs táblához, START WITH 700, INCREMENT BY 1, NOCACHE:
+
+```sql
+SELECT sequence_name,increment_by,cache_size,last_number
+FROM user_sequences WHERE sequence_name='SEQ_KALIBRACIO'
+```
+
+Új, még nem használt NOCACHE sequence esetén LAST_NUMBER=700, CACHE_SIZE=0. CACHE esetén a LAST_NUMBER nem feltétlenül a következő kiosztott szám. Ne hívd meg a NEXTVAL-t ellenőrzésképpen: fogyasztja az értéket, a ROLLBACK sem adja vissza. A CURRVAL csak ugyanabban a munkamenetben az első NEXTVAL után használható. A saját tesztadat beszúrása is fogyaszt értéket.
+
+```sql
+SELECT object_name,status FROM user_objects
+WHERE object_type='TRIGGER' AND object_name='TRG_KALIBRACIO_ID'
+```
+
+```sql
+SELECT trigger_name,table_name,status FROM user_triggers
+WHERE trigger_name='TRG_KALIBRACIO_ID'
+```
+
+Elvárt VALID és ENABLED; ezek nem azonos állapotok. INVALID esetén USER_ERRORS. A CREATE OR REPLACE trigger blokkot teljes egészében, külön / lezárással futtasd Command Window Editor-ban. A szekvencia DDL-jét ne futtasd újra emiatt.
+
+### Az eredeti INSERT betöltése
+A már elkészült sequence/trigger után a mellékelt scriptet módosítás nélkül, egyszer futtasd saját sémában, Command Window Editor → F8. Szülők a gyermekek előtt. Minden beszúrás kimenetét ellenőrizd; hiba esetén ne COMMIT-olj és ne ismételd vakon a teljes scriptet. Ha a teljes adatfeltöltés sikeres, ugyanabban a sessionben COMMIT; (Dialogban Enter). A külön SQL Window-k nem feltétlenül ugyanazon sessionben futnak. A beszúrás utáni ellenőrzés SELECT * FROM tábla ORDER BY id, illetve COUNT(*) és az azonosítók összevetése az előírással.
+
+### Ha rossz ID-val indult vagy részben futott le
+ORA-02291: ellenőrizd a hivatkozott szülő ID létezését. ORA-01400: ellenőrizd a trigger VALID és ENABLED állapotát és hogy az ID kitöltődik-e. ORA-04098: a trigger érvénytelen; USER_ERRORS alapján javítsd. ORA-00001: ütköző PK/UNIQUE; nézd meg a már betöltött sorokat. A ROLLBACK a még nem commitolt adatokat visszavonhatja, a sequence értékét nem. Ha pontos kezdőérték szükséges és az összes érintett tábla igazoltan üres, saját eldobható gyakorlóadatbázisban a konkrét sequence törlése és eredeti kezdőértékkel létrehozása lehet a helyreállítás; a függő trigger érvényességét újra ellenőrizd. Meglévő adatok mellett ne állítsd vissza vakon a számozást. Oracle 11g-ben ne használj újabb verziók RESTART szintaxisát. [Újrafuttatás](UJRAFUTTATAS.md) · [Táblák törlése, csak ha szükséges](lepesek/TABLATORLES.md).
