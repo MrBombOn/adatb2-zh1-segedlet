@@ -113,3 +113,29 @@ ON DELETE CASCADE csak ha előírt: szülő törlésekor a gyermekek is törlőd
 
 ## Újrafuttatás
 CREATE TABLE nem OR REPLACE; ha létezik, ellenőrizd a szerkezetet, vagy saját eldobható táblát resetelj; függő gyermek előbb. [Részletes útmutató](UJRAFUTTATAS.md).
+
+## INSERT fájlból visszafejtés – hiányzó ID és adattípusok
+
+Ha a feladat mellékelt INSERT scriptet ad, előbb olvasd el, de még ne futtasd. A CREATE TABLE neve az INSERT INTO utáni név; a zárójelből jön az oszloplista. Ha az INSERT nem tartalmaz ID-t, de a feladat azonosítót és automatikus kitöltést kér, az ID oszlopot akkor is létre kell hozni. A sequence/trigger legyen kész az adatfeltöltés előtt.
+
+Fiktív példa: INSERT INTO kalibracios_minta(kod,telefonszam,jel,mertek,megjegyzes,datum) VALUES('12/3','+3612345678','H',12.50,NULL,DATE '2026-01-15');.
+
+- A kód és telefonszám szöveg (VARCHAR2), akkor is, ha számjegyeket tartalmaz: /, + és vezető nullák megőrzése.
+- A fix egy karakteres jel CHAR(1), ha a feladat így írja elő.
+- A NUMBER(6,2) összesen hat számjegyet enged, ebből kettő tizedes; a pozitív tartomány maximuma 9999.99. Nem pontosan hat számjegy kötelező.
+- A NULL érték az opcionális mezőre utalhat, de a kötelezőségről a feladat dönt. DATE literál → DATE.
+- A nem előírt VARCHAR2 hossz saját ésszerű választás; CHAR hosszszemantika ékezetes neveknél is karakterszámot jelent.
+- Ha minden megszorításnak beszédes név kell, a NOT NULL-t is nevezd el az oszlop deklarációjában: MEZO VARCHAR2(100 CHAR) CONSTRAINT TABLA_MEZO_NN NOT NULL. A többit külön ALTER TABLE utasítással add hozzá, ha ezt kérik.
+- Sorrend: CREATE minden tábla → PK → FK → UNIQUE → CHECK → ellenőrzés. Ne futtasd az INSERT-et addig, amíg az előírt automatikus ID-k nincsenek készen.
+
+### Újrafuttatás és ellenőrzés
+Ha egy CREATE vagy ALTER már sikerült, a következő lépés futtatásakor ne futtasd újra a teljes eddigi scriptet. A sikeres forrásblokkokat egy .sql fájlban őrizd meg sorrendben; teszteléskor csak az aktuális blokkot futtasd külön szerkesztőben. ORA-00955 esetén ellenőrizd a USER_TABLES / USER_OBJECTS nézetet. ORA-02260 (már van PK), ORA-02264 (név foglalt), ORA-02261 (már létező egyedi vagy elsődleges kulcs) esetén ellenőrizd a USER_CONSTRAINTS és USER_CONS_COLUMNS nézeteket. Ne töröld automatikusan a meglévő helyes objektumot.
+
+```sql
+SELECT c.table_name,c.constraint_name,c.constraint_type,cc.column_name,c.status
+FROM user_constraints c
+JOIN user_cons_columns cc ON cc.constraint_name=c.constraint_name
+WHERE c.table_name='KALIBRACIOS_MINTA'
+ORDER BY c.constraint_name,cc.position;
+```
+A tábla neve helyőrző jellegű fiktív példa. P=PK, R=FK, U=UNIQUE, C=CHECK vagy NOT NULL; ENABLED a bekapcsolt megszorítás.
