@@ -1,0 +1,110 @@
+# 02 – Táblák, adattípusok, megszorítások
+
+[Vissza](README.md)
+
+## Adattípusválasztás
+
+| Feladatban | Oracle típus | Jelentés / variáció |
+|---|---|---|
+| Azonosító, egész szám | NUMBER vagy NUMBER(10,0) | 10 számjegy egész; NUMBER megadott pontosság nélkül rugalmas |
+| 6 számjegy, ebből 2 tizedes | NUMBER(6,2) | négy egész + két tizedes; 9999.99 a max pozitív |
+| Pénz | NUMBER(12,2) | decimális pontosság; a méretet a követelményhez igazítsd |
+| változó hosszú név, kód | VARCHAR2(100 CHAR) | legfeljebb 100 karakter; telefonszám, sorozatszám is szöveg |
+| fix kód | CHAR(1 CHAR) | 1 karakter; kitöltés szóközzel |
+| dátum és másodperc pontosság | DATE | időrészt is tárol |
+| nagyobb időpontpontosság | TIMESTAMP | tört másodpercek; időzónás változat is van |
+| nagy szöveg / bináris adat | CLOB / BLOB | LOB, nem VARCHAR2 helyettesítő minden esetben |
+| logikai PL/SQL változó | BOOLEAN | 11g-ben nem SQL táblaoszlop |
+
+NULL = hiányzó/ismeretlen érték; nem 0. Oracle-ben az üres karakterlánc NULL-ként viselkedik. Kötelező mező: NOT NULL. A szám SQL literálja ponttal írandó, a szöveg egyszeres idézőjelben, a nevek általában idézőjel nélkül.
+
+## Általános helyőrzős megoldás
+
+**Felismerés:** hozz létre szülőtáblát, kapcsolódó gyermektáblát, az oszlopneveket az INSERT alapján válaszd. Ha ALTER TABLE-t kérnek, NOT NULL kivételével utólag add a megszorításokat.
+
+```sql
+CREATE TABLE SZULO_TABLA (
+    ELSODLEGES_KULCS NUMBER,
+    MEGNEVEZES VARCHAR2(100 CHAR)
+        CONSTRAINT SZULO_NEV_NN NOT NULL,
+    EGYEDI_KOD VARCHAR2(30 CHAR) NOT NULL,
+    FIX_KOD CHAR(1 CHAR) NOT NULL,
+    MERTEK NUMBER(6,2),
+    LETREHOZAS DATE DEFAULT SYSDATE,
+    OPCIONALIS_LEIRAS VARCHAR2(500 CHAR)
+);
+CREATE TABLE GYERMEK_TABLA (
+    ELSODLEGES_KULCS NUMBER,
+    HIVATKOZO_KULCS NUMBER NOT NULL,
+    NUMERIKUS_ERTEK NUMBER NOT NULL
+);
+ALTER TABLE SZULO_TABLA ADD CONSTRAINT SZULO_ID_PK
+    PRIMARY KEY (ELSODLEGES_KULCS);
+ALTER TABLE GYERMEK_TABLA ADD CONSTRAINT GYERMEK_ID_PK
+    PRIMARY KEY (ELSODLEGES_KULCS);
+ALTER TABLE GYERMEK_TABLA ADD CONSTRAINT GYERMEK_SZULO_FK
+    FOREIGN KEY (HIVATKOZO_KULCS) REFERENCES SZULO_TABLA(ELSODLEGES_KULCS);
+ALTER TABLE SZULO_TABLA ADD CONSTRAINT SZULO_KOD_UK UNIQUE (EGYEDI_KOD);
+ALTER TABLE GYERMEK_TABLA ADD CONSTRAINT GYERMEK_ERTEK_CK CHECK (NUMERIKUS_ERTEK > 0);
+ALTER TABLE SZULO_TABLA ADD CONSTRAINT SZULO_NEV_CK CHECK (LENGTH(MEGNEVEZES) >= 4);
+```
+
+PK = egyedi és nem NULL; FK = létező szülőre mutat (NULL csak ha megengedett); UNIQUE = egyedi nem NULL értékek; CHECK = igaz vagy ismeretlen, ezért pozitív *kötelező* számhoz NOT NULL is kell. Constraint neve legyen egyedi, beszédes, 11g-ben max. 30 bájt.
+
+## Teljes új példa – kutatóállomások és műszerek
+
+Feladat: állomásoknak egyedi kód, legalább 4 karakteres név; műszereknek kötelező állomás, fix típusbetű, pozitív mérési tartomány. Az azonosító legyen mindkét táblában PK. Az init már tartalmazza ezeket, ezért ezt külön, üres gyakorló sémában vagy az init helyett futtasd.
+
+```sql
+CREATE TABLE allomas (
+    id NUMBER,
+    nev VARCHAR2(100 CHAR) CONSTRAINT allomas_nev_nn NOT NULL,
+    kod VARCHAR2(20 CHAR) CONSTRAINT allomas_kod_nn NOT NULL
+);
+CREATE TABLE muszer (
+    id NUMBER,
+    allomas_id NUMBER CONSTRAINT muszer_allomas_nn NOT NULL,
+    sorozatszam VARCHAR2(30 CHAR) CONSTRAINT muszer_sorszam_nn NOT NULL,
+    tipus CHAR(1 CHAR) CONSTRAINT muszer_tipus_nn NOT NULL,
+    tartomany NUMBER(6,2) CONSTRAINT muszer_tartomany_nn NOT NULL,
+    allapot VARCHAR2(20 CHAR) DEFAULT 'UZEMEL' NOT NULL,
+    uzembe_datum DATE NOT NULL
+);
+ALTER TABLE allomas ADD CONSTRAINT allomas_id_pk PRIMARY KEY(id);
+ALTER TABLE muszer ADD CONSTRAINT muszer_id_pk PRIMARY KEY(id);
+ALTER TABLE allomas ADD CONSTRAINT allomas_kod_uk UNIQUE(kod);
+ALTER TABLE allomas ADD CONSTRAINT allomas_nev_ck CHECK(LENGTH(nev)>=4);
+ALTER TABLE muszer ADD CONSTRAINT muszer_allomas_fk
+    FOREIGN KEY(allomas_id) REFERENCES allomas(id);
+ALTER TABLE muszer ADD CONSTRAINT muszer_sorszam_uk UNIQUE(sorozatszam);
+ALTER TABLE muszer ADD CONSTRAINT muszer_tartomany_ck CHECK(tartomany>0);
+```
+
+Ellenőrzés:
+```sql
+SELECT table_name, constraint_name, constraint_type, status
+FROM user_constraints ORDER BY table_name, constraint_name;
+SELECT table_name,column_name,data_type,data_precision,data_scale,nullable
+FROM user_tab_columns ORDER BY table_name,column_id;
+```
+
+## Variációk
+
+```sql
+-- összetett egyediség: egy állomáson egy sorozatkód
+ALTER TABLE muszer ADD CONSTRAINT muszer_allomas_sor_uk
+UNIQUE(allomas_id,sorozatszam);
+-- megengedett értékek
+ALTER TABLE muszer ADD CONSTRAINT muszer_tipus_ck CHECK(tipus IN ('H','N','P'));
+-- tábla módosítása
+ALTER TABLE muszer ADD megjegyzes VARCHAR2(500 CHAR);
+ALTER TABLE muszer MODIFY megjegyzes VARCHAR2(1000 CHAR);
+ALTER TABLE muszer RENAME COLUMN megjegyzes TO leiras;
+ALTER TABLE muszer DROP COLUMN leiras;
+-- megszorítás kezelése (nem vizsgamegoldás kerülőút)
+ALTER TABLE muszer DISABLE CONSTRAINT muszer_tipus_ck;
+ALTER TABLE muszer ENABLE CONSTRAINT muszer_tipus_ck;
+ALTER TABLE muszer DROP CONSTRAINT muszer_tipus_ck;
+```
+
+ON DELETE CASCADE csak ha előírt: szülő törlésekor a gyermekek is törlődnek. ON DELETE SET NULL csak opcionális FK esetén. Hiba: ORA-02291 nincs szülő; ORA-02292 van gyermek; ORA-00001 duplikált kulcs; ORA-02290 CHECK sérült; ORA-01400 kötelező mező hiányzik; ORA-01438 túl nagy szám; ORA-12899 túl hosszú szöveg.

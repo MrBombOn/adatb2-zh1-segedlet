@@ -1,0 +1,82 @@
+# 12 – Hibakeresés, gyors javítás
+[Vissza](README.md)
+
+## Minden CREATE után ellenőrizd
+
+SQL Window, F8:
+```sql
+SELECT USER FROM dual;
+SELECT object_name,object_type,status
+FROM user_objects WHERE status='INVALID' ORDER BY object_type,object_name;
+SELECT name,type,line,position,text
+FROM user_errors ORDER BY name,type,sequence;
+```
+A Done üzenet nem bizonyítja, hogy a PL/SQL program VALID. Ha INVALID, javítsd a forráskódban a konkrét hibás sort, ments, futtasd újra a CREATE OR REPLACE utasítást. Ne csak újrafordítsd a változatlan hibás kódot.
+
+```sql
+SELECT table_name FROM user_tables ORDER BY table_name;
+SELECT table_name,column_name,data_type,data_length,nullable
+FROM user_tab_columns WHERE table_name='MUSZER' ORDER BY column_id;
+SELECT table_name,constraint_name,constraint_type,status
+FROM user_constraints ORDER BY table_name,constraint_name;
+SELECT sequence_name FROM user_sequences;
+SELECT trigger_name,status FROM user_triggers;
+SELECT object_name,object_type,status FROM user_objects ORDER BY object_type,object_name;
+```
+
+## Feladat közben kapott hibaüzenetek
+
+| Kód | Mi történt? | Mit ellenőrizz? |
+|---|---|---|
+| ORA-00942 | tábla/nézet hiányzik | USER, table_name, helyes schema, GRANT |
+| ORA-00904 | érvénytelen azonosító | pontos oszlopnév, alias, idézőjel |
+| ORA-00918 | nem egyértelmű oszlop | t.id, u.id különböző táblaaliasok |
+| ORA-00907 | zárójel hiányzik | függvények, CREATE TABLE zárójelek |
+| ORA-00933 | hibás SQL-vég | ; /, rossz szintaxis, 11g-ben nincs LIMIT |
+| ORA-00979 | nem GROUP BY kifejezés | minden nem aggregált oszlop csoportosítva |
+| ORA-00955 | objektumnév már foglalt | user_objects, egyszeri DDL vagy OR REPLACE ahol támogatott |
+| ORA-01031 | nincs jog | megfelelő GRANT adminisztrátortól |
+| ORA-01950 | nincs kvóta | tablespace-kvóta |
+| ORA-01940 | user aktív | a saját törlendő user kapcsolatait zárd be |
+| ORA-00001 | PK/UNIQUE duplikált | azonosító, sequence kezdőérték, duplikált INSERT |
+| ORA-01400 | kötelező mező NULL | INSERT oszloplista, trigger |
+| ORA-01438 | NUMBER pontosság túllépése | NUMBER(p,s), szám nagysága |
+| ORA-01722 | nem szám | TO_NUMBER, adattípus, implicit konverzió |
+| ORA-01861 | dátummaszk eltér | DATE literál vagy TO_DATE pontos maszkkal |
+| ORA-12899 | túl hosszú szöveg | VARCHAR2 hossz, bájt/karakter |
+| ORA-02290 | CHECK megsértve | pozitivitás, LENGTH, megengedett értékek |
+| ORA-02291 | FK szülő hiányzik | szülő beszúrása, pontos ID |
+| ORA-02292 | gyerek miatt törlés tilos | kapcsolat, helyes törlési sorrend |
+| ORA-01403 | NO_DATA_FOUND | SELECT INTO nulla találat, kezelj külön ágat |
+| ORA-01422 | TOO_MANY_ROWS | SELECT INTO több találat, helyes WHERE vagy kurzor |
+| ORA-01489 | LISTAGG túl hosszú | 11g SQL 4000 bájt, szöveghossz/alternatív CLOB |
+| ORA-06502 | PL/SQL értékhiba | változóhossz, típus, konverzió |
+| ORA-06503 | FUNCTION nem tért vissza | minden normál ág RETURN érték |
+| ORA-06531 | nem inicializált kollekció | v_lista := TIPUS_LISTA() |
+| ORA-06533 | túl nagy index | EXTEND, LAST |
+| ORA-06530 | nem inicializált objektum | konstruktor meghívása |
+| ORA-01008 | nincs minden bind megadva | SQL :b és USING sorrend, darab |
+| ORA-01001 | invalid cursor | OPEN, FETCH, CLOSE sorrend |
+| ORA-00054 | zárolt erőforrás | saját tranzakció lezárása, NOWAIT |
+| ORA-00060 | holtpont | azonos zárolási sorrend, tranzakció újrakezelése |
+| ORA-01086 | savepoint nem él | COMMIT/DDL után eltűnik |
+| ORA-04063 / 06575 | függő objektum invalid | user_errors az érintett objektumra |
+| ORA-04091 | mutating table | row trigger ne olvassa saját tábláját |
+| ORA-04068 | package állapot elveszett | új session / újrapróbálás módosítás után |
+| ORA-02303 | függő SQL-típus | függő objektumok miatt típuscsere akadályozott |
+| PLS-00103 | szintaktikai tokenhiba | előző sor ;, BEGIN/END, IF/LOOP |
+| PLS-00201 | nem deklarált név | deklaráció, séma, jogosultság |
+| PLS-00306 | hibás paraméterlista | típus, sorrend, darab, OUT változó |
+| PLS-00323 | hiányzó csomagbeli implementáció | spec és body aláírások |
+
+## Új példa – hibás oszlopnév, javítás
+```sql
+-- Hibás (szándékosan, külön futtasd): SELECT tartomanyy FROM muszer;
+SELECT column_name FROM user_tab_columns WHERE table_name='MUSZER';
+-- Javított:
+SELECT tartomany FROM muszer;
+```
+Hibakereséskor először a tényleges oszlopneveket ellenőrizd. PLS-00103 esetén gyakran az előző sor hibás, nem az, amelyre mutat.
+
+## Tesztelési sorrend minden feladathoz
+1. USER helyes? 2. Alaptáblák léteznek? 3. INSERT adatok és kapcsolatok stimmelnek? 4. Futtasd a saját egységet. 5. USER_ERRORS üres és objektum VALID? 6. Egy sikeres, egy nem létező, egy NULL/határérték bemenet. 7. DML-nél nézd meg az előtte-utána eredményt, tesztet rollbackeld. 8. Mentsd a forrásfájlt. Eljáráskonzolhoz SET SERVEROUTPUT ON. A hivatalos szabály szerint INVALID/szintaktikai hiba az adott feladatot 0 pontossá teszi; részpont nem garantált.

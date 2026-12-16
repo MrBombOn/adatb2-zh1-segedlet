@@ -1,0 +1,92 @@
+# 01 – Környezet, SQL Window, séma, jogosultság
+
+[Vissza](README.md)
+
+## Alapfogalmak
+
+Adatbázis = a tárolt adatok és kiszolgáló rendszer; séma = egy felhasználó által birtokolt objektumok névtere; tábla = oszlopokból és sorokból áll. SYSTEM adminisztrációra, a saját séma fejlesztésre szolgál. SQL adatokkal és objektumokkal dolgozik, PL/SQL változókkal, ciklusokkal és hibakezeléssel egészíti ki.
+
+## 1. Hol futtasd?
+
+Otthoni Oracle XE környezetben indítsd a már telepített adatbázist (ha a saját Docker-konténer neve adatb2-oracle: PowerShellben `docker start adatb2-oracle`). A PL/SQL Developerben bejelentkezés SYSTEM-ként, a saját adatbázis kapcsolat adataival. File → New → SQL Window; a szerkesztőbe írd a SELECT-et, F8. Az eredmény az alsó rácsban. Több SQL/PLSQL utasításhoz File → New → Command Window → Editor, F8; mentsd Ctrl+S-sel. A Command Window-ban a PL/SQL egységek után külön sorban / szükséges, egyszerű SQL után ;. SQL Window-ban egyetlen PL/SQL blokkot / nélkül futtass. A konzolhoz Command Window-ban SET SERVEROUTPUT ON. A billentyűk testre szabhatók.
+
+```sql
+SELECT USER FROM dual;
+SELECT SYS_CONTEXT('USERENV','CURRENT_SCHEMA') FROM dual;
+```
+
+A USER a kapcsolat felhasználója, a CURRENT_SCHEMA az alapértelmezett névtér; nem feltétlenül ugyanaz. A DUAL egy egysoros Oracle segédtábla. DDL/DCL utasításnál a Done üzenet normális, nincs eredménytábla.
+
+## 2. Séma létrehozása, újrafuttathatóság
+
+**Felismerés:** „séma”, „jelszó”, „fejlesztési jogosultságok”, „ha létezik, törölje”.
+
+**Általános minta (helyőrzők: sématulajdonos neve, jelszó, tablespace):**
+
+```sql
+DECLARE
+    v_darabszam NUMBER;
+BEGIN
+    SELECT COUNT(*) INTO v_darabszam
+    FROM dba_users
+    WHERE username = 'SEMA_TULAJDONOS';
+    IF v_darabszam > 0 THEN
+        EXECUTE IMMEDIATE 'DROP USER SEMA_TULAJDONOS CASCADE';
+    END IF;
+END;
+/
+CREATE USER SEMA_TULAJDONOS IDENTIFIED BY "JelszoHelye"
+DEFAULT TABLESPACE users QUOTA UNLIMITED ON users;
+GRANT CREATE SESSION, CREATE TABLE, CREATE VIEW,
+      CREATE SEQUENCE, CREATE TRIGGER, CREATE PROCEDURE,
+      CREATE TYPE TO SEMA_TULAJDONOS;
+```
+
+A COUNT aggregátum mindig egy sort ad. A DROP DDL, ezért PL/SQL-ből EXECUTE IMMEDIATE szükséges. CASCADE a séma objektumait is törli. A dba_users olvasásához és a felhasználó törléséhez adminisztrátori jog kell. A script csak az aktív kapcsolatok lezárása után futtatható újra. Nem törlünk idegen vagy éles sémát! Csak a kért saját fejlesztési sémát.
+
+### Teljes új példa – műszerlabor
+
+Feladat: hozz létre KUTATOLAB sémát, amelyben a gyakorlópéldák futnak.
+
+```sql
+DECLARE
+    v_db NUMBER;
+BEGIN
+    SELECT COUNT(*) INTO v_db FROM dba_users
+    WHERE username = 'KUTATOLAB';
+    IF v_db > 0 THEN
+        EXECUTE IMMEDIATE 'DROP USER KUTATOLAB CASCADE';
+    END IF;
+END;
+/
+CREATE USER KUTATOLAB IDENTIFIED BY "LaborPelda2026"
+DEFAULT TABLESPACE users QUOTA UNLIMITED ON users;
+GRANT CREATE SESSION, CREATE TABLE, CREATE VIEW,
+      CREATE SEQUENCE, CREATE TRIGGER, CREATE PROCEDURE,
+      CREATE TYPE TO KUTATOLAB;
+```
+
+SYSTEM-ként futtasd, majd Session → Log on, KUTATOLAB névvel és a fenti fiktív gyakorlójelszóval. Új SQL Window, SELECT USER FROM dual; eredmény KUTATOLAB. Ezután csak itt dolgozz. A [gyakorló init](gyakorlas/init.sql) a táblákat is felépíti, de csak a KUTATOLAB kapcsolatban futtatandó.
+
+## 3. Jogosultságvariációk
+
+CREATE SESSION: belépés; CREATE TABLE: tábla (kvóta is szükséges); CREATE VIEW: nézet; CREATE PROCEDURE: eljárás, függvény és package; CREATE TYPE: SQL objektumtípus; CREATE TRIGGER, CREATE SEQUENCE: trigger és sequence; CREATE JOB: saját ütemezett job; CREATE MATERIALIZED VIEW: materializált nézet. A szükséges jogokat add, ne DBA szerepet.
+
+```sql
+-- SYSTEM kapcsolat:
+GRANT CREATE JOB TO KUTATOLAB;
+-- objektumtulajdonos kapcsolat, ha létezik OLVASO_SEMA:
+GRANT SELECT ON muszer TO OLVASO_SEMA;
+REVOKE SELECT ON muszer FROM OLVASO_SEMA;
+```
+
+A grant és revoke DCL. Más sémában lévő objektumokhoz közvetlen objektumjog kellhet tárolt program fordításakor; szerepen keresztüli jog nem mindig elég.
+
+## Hibaelhárítás
+
+- ORA-01918: nem létező felhasználó; a feltételes törlés ezt előzi meg.
+- ORA-01940: bejelentkezett felhasználó nem törölhető; zárd be a saját kapcsolatait.
+- ORA-01017: rossz név/jelszó; idézőjeles jelszó kis/nagybetű érzékeny.
+- ORA-01031: hiányzó jogosultság; megfelelő adminisztrátor adjon konkrét jogot.
+- ORA-01950: nincs tablespace-kvóta.
+- ORA-12154/12514/12541: kapcsolat, alias, szolgáltatás vagy listener hibája; ellenőrizd a helyi konfigurációt.
