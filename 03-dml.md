@@ -1,5 +1,7 @@
 # 03 – Adatmódosítás, dátum, azonosító, CTAS, MERGE
 
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/03.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
+
 [Vissza](README.md)
 
 Minden példát a saját gyakorló sémában futtass; a sorszámok a [gyakorló init](gyakorlas/init.sql) adataira hivatkoznak. Egymást kizáró variációk. A DDL commitol, a DML tesztelhető rollbackkel.

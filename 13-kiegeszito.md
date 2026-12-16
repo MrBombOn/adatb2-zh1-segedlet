@@ -1,4 +1,6 @@
 # 13 – Kiegészítő témák: NoSQL, MongoDB, XML
+
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/13.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
 [Vissza](README.md)
 
 Az Oracle-től eltérő témák a félév végi tananyagban is megjelennek; az ismert SQL/PLSQL feladatsorokhoz képest alacsonyabb prioritású kiegészítés. A következő példák külön MongoDB-környezetet vagy Oracle XMLType támogatást igényelnek.

@@ -1,5 +1,7 @@
 # 00 – Több követelmény egy feladatszövegben
 
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/00.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
+
 [Vissza a feladatszöveg-keresőbe](README.md)
 
 A feladat kérdésének minden igéjéhez válassz egy konstrukciót, majd rendezd azokat a megfelelő SQL-sorrendbe. Ezek önálló, új kutatólabos gyakorló példák; nem a korábbi feladatok kódjai.

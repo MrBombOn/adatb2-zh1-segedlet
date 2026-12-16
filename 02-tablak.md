@@ -1,5 +1,7 @@
 # 02 – Táblák, adattípusok, megszorítások
 
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/02.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
+
 [Vissza](README.md)
 
 ## Adattípusválasztás

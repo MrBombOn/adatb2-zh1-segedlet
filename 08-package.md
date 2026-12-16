@@ -1,5 +1,7 @@
 # 08 – Package, globális változó, naplózás
 
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/08.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
+
 [Vissza](README.md)
 
 ## „Hozz létre egy csomagot (fejléc és törzs)”, „privát/publikus változó”, „inicializációs blokk”

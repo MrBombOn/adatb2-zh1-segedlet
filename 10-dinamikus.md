@@ -1,4 +1,6 @@
 # 10 – Dinamikus SQL, bind paraméterek, REF CURSOR
+
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/10.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
 [Vissza](README.md)
 
 ## „Dinamikus SQL segítségével”, „ne közvetlen szövegösszefűzéssel”

@@ -1,4 +1,6 @@
 # 11 – Ütemezés, triggerek, index, nézetek és speciális táblák
+
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/11.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
 [Vissza](README.md)
 
 ## „Hozz létre ütemezett feladatot”, „lejárt határidő”, „kézzel is indítható”

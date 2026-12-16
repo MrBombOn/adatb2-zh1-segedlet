@@ -1,5 +1,7 @@
 # 01 – Környezet, SQL Window, séma, jogosultság
 
+> **Most először csinálod?** [Számozott lépések, külön futtatható kódok és piros behelyettesítési jelölések](lepesek/01.md). Minden lépéshez ott a futtatási ablak, a kód, a feladatból kiolvasandó értékek és az elvárt eredmény; a teljes megoldás és variációi itt lent maradtak.
+
 [Vissza](README.md)
 
 ## Alapfogalmak
