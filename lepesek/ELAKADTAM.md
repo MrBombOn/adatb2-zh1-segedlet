@@ -107,3 +107,8 @@ ORA-00955 / ORA-02260 / ORA-02275 / ORA-02261 / ORA-02264 együtt gyakran a sike
 
 ## Automatikus ID nem a kért értéken indul / INSERT hibázik
 A NEXTVAL és a próba INSERT fogyasztja a szekvencia értékét; ROLLBACK nem állítja vissza. Új NOCACHE sequence ellenőrzése USER_SEQUENCES.LAST_NUMBER, CACHE_SIZE, INCREMENT_BY. Trigger: USER_OBJECTS VALID és USER_TRIGGERS ENABLED. ORA-02291 esetén ellenőrizd a szülő ID-t, ORA-01400 esetén a kitöltést, ORA-04098 esetén USER_ERRORS, ORA-00001 esetén a már meglévő adatokat. Ne futtasd újra vagy COMMIT-old a részben sikertelen betöltést. [Teljes diagnosztika és óvatos helyreállítás](../03-dml.md#id-ellenorzes).
+
+<a name="ismetelt-insert"></a>
+
+## ORA-00001, de néhány INSERT sikeres
+Az ismételt betöltésnél a UNIQUE megakadályozhatja a szülőrekordok duplikációját, miközben a gyermekrekordok új ID-val bekerülnek. Ellenőrizd az adatokat ugyanabban a sessionben. Csak az igazolt ismételt sorokat töröld; ne reseteld az egész sémát. Dialog: COMMIT; + Enter, ne F8. [Fiktív példa és biztonságos javítás](../03-dml.md#ismetelt-insert).

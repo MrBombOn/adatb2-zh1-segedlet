@@ -213,3 +213,36 @@ A már elkészült sequence/trigger után a mellékelt scriptet módosítás né
 
 ### Ha rossz ID-val indult vagy részben futott le
 ORA-02291: ellenőrizd a hivatkozott szülő ID létezését. ORA-01400: ellenőrizd a trigger VALID és ENABLED állapotát és hogy az ID kitöltődik-e. ORA-04098: a trigger érvénytelen; USER_ERRORS alapján javítsd. ORA-00001: ütköző PK/UNIQUE; nézd meg a már betöltött sorokat. A ROLLBACK a még nem commitolt adatokat visszavonhatja, a sequence értékét nem. Ha pontos kezdőérték szükséges és az összes érintett tábla igazoltan üres, saját eldobható gyakorlóadatbázisban a konkrét sequence törlése és eredeti kezdőértékkel létrehozása lehet a helyreállítás; a függő trigger érvényességét újra ellenőrizd. Meglévő adatok mellett ne állítsd vissza vakon a számozást. Oracle 11g-ben ne használj újabb verziók RESTART szintaxisát. [Újrafuttatás](UJRAFUTTATAS.md) · [Táblák törlése, csak ha szükséges](lepesek/TABLATORLES.md).
+
+<a name="ismetelt-insert"></a>
+
+## ORA-00001 és közben sikeres beszúrások – ismételt INSERT fájl
+
+Ha ugyanazt a több utasításos INSERT scriptet ismét futtatod, az egyedi üzleti kulcsokkal védett sorok ORA-00001 hibát adhatnak, miközben más táblákban a sequence és a trigger új azonosítóval ismét beszúrhatják ugyanazokat az adatokat. Egyetlen hibás SQL utasítás nem jelenti automatikusan a teljes script visszavonását. A későbbi utasításokat a kliens folytathatja. A COMMIT, ha ténylegesen végrehajtódott, a korábbi sikeres műveleteket véglegesítheti.
+
+1. Állj meg; ne ismételd meg a betöltést, ne töröld a táblákat, és ne COMMIT-olj ellenőrzés nélkül. A jelenlegi munkamenetben (Command Window Dialog: pontosvessző + Enter, nem F8) nézd meg az adatokat. F8 a régi Editor teljes scriptjét ismét futtathatja. Egy külön SQL Window másik session lehet, ezért a még nem commitolt sorok nem feltétlenül láthatók ott.
+2. ORA-00001 üzenetben a zárójelben szereplő megszorítás neve azonosítja az ütközést. USER_CONSTRAINTS és USER_CONS_COLUMNS segítségével nézd meg az érintett oszlopokat. Ez lehet üzleti UNIQUE, nem csak PK.
+3. Ellenőrizd a gyermekrekordok darabszámát és teljes tartalmát az előírt adatokkal. Fiktív kutatólabos példa: a MERES táblában az eredeti sorok 1–5, és az ismételt betöltés pontosan 6–10 azonosítóval ugyanazokat a műszer-, mérési érték- és dátumadatokat hozta létre. A következő kód csak akkor helyes, ha ezt ténylegesen igazoltad, és nincs megőrzendő további adat vagy függőség:
+
+```sql
+SELECT id,muszer_id,ertek,meres_datum FROM meres ORDER BY id;
+```
+
+```sql
+DELETE FROM meres WHERE id IN (6,7,8,9,10);
+```
+
+```sql
+SELECT COUNT(*) FROM meres;
+```
+
+Elvárt öt eredeti sor. Ellenőrizd a teljes eredeti adatokat és az FK-kat is. Csak sikeres ellenőrzés után COMMIT; a törléssel azonos sessionben, Dialogban Enterrel, ne F8-cal. Ha az első betöltés már commitolt, és kizárólag a második, ismételt betöltés van még függőben, ROLLBACK is szóba jöhet; bizonytalan tranzakcióállapotban ne rollbackelj vakon, mert az első, még nem commitolt betöltést is elveszítheted.
+4. A sequence NEXTVAL fogyasztása nem vonható vissza, akár az INSERT hibás, akár törlöd a sikeres rekordot. Az eredeti rekordok helyes ID-jai ettől nem változnak. NOCACHE esetén USER_SEQUENCES.LAST_NUMBER alapján ellenőrizhető a következő érték; ne hívd meg a NEXTVAL-t puszta ellenőrzésre. Ha a követelmény csak a kezdeti adatok pontos ID-jait írja elő, az azok utáni hézag önmagában nem probléma. Ha kifejezetten hézagmentes további kezdés szükséges, külön, ellenőrzött sequence-helyreállítást igényel; ne állítsd vissza vakon meglévő adatok mellett.
+
+**Piros behelyettesítési minta (nem futtatandó):**
+```diff
+- meres → A DUPLIKÁLT SOROKAT TARTALMAZÓ TÁBLA
+- 6,7,8,9,10 → A TÉNYLEGESEN AZONOSÍTOTT FELESLEGES REKORDOK ID-JAI
+```
+
+A példabeli azonosítók nem általános törlési szabályok. Minden adatbázis állapota külön ellenőrzendő. [Táblák és rekordok törlése](lepesek/TABLATORLES.md) · [Sequence ellenőrzése](#id-ellenorzes).

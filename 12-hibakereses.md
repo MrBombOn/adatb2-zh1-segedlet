@@ -184,3 +184,6 @@ WHERE constraint_type='C' AND table_name IN ('ALLOMAS','MUSZER','MERES')
 ```
 
 A P/R/U/C darabszám a konkrét követelményekből számítandó. A C típus a NOT NULL és CHECK megszorításokat egyaránt tartalmazza; a PK nem igényel külön NOT NULL megszorítást. ENABLED és VALIDATED állapotot várunk. A darabszám nem igazolja a konkrét oszlopokat vagy a CHECK kifejezéseket. Ha minden helyes, mentsd a forrásfájlt, és lépj tovább. A helyi kliens pontos viselkedése és az adatbázis állapota a konzolkimenetből csak következtethető.
+
+## ORA-00001 és sikeres INSERT vegyesen
+Ismételt betöltéskor a UNIQUE/PK-val védett rekordok hibázhatnak, más táblákba új ID-val ismét bekerülhetnek az adatok. Ne futtasd újra az INSERT fájlt. Az eredeti és ismételt rekordokat azonosítsd ugyanabban a sessionben, csak a bizonyított felesleges ID-kat töröld, ellenőrizd az eredményt, utána COMMIT. A sequence fogyasztását a hibás INSERT és ROLLBACK sem állítja vissza. [Részletes helyreállítás](03-dml.md#ismetelt-insert).
