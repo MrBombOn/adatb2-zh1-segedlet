@@ -85,3 +85,8 @@ Jegyezd fel a fejezet/lépés számát, a futtatás helyét, a teljes hibaüzene
 
 ## Dynamic Performance Tables not accessible / Automatic Statistics disabled
 Ha a pontos üzenet ez és az SQL eredménye megjelenik, opcionális kliens-statisztika hiányzó jogosultsága lehet. OK, ha elérhető Don't show this message again. Ne adj emiatt adminjogot a saját sémának. Új kapcsolat ellenőrzése: SELECT USER, SYS_CONTEXT('USERENV','CURRENT_SCHEMA') FROM dual; mindkettőnek a várt sémanévnek kell lennie. [Kapcsolatváltás és .sql mentés](../01-kornyezet.md#6-új-kapcsolat-sql-fájl-mentése-és-dynamic-performance-tables-figyelmeztetés). Ha más hibát látsz, a teljes üzenetet ellenőrizd.
+
+<a name="ora-00900"></a>
+
+## ORA-00900 CREATE TABLE esetén
+Próbáld a teljes utasítást új SQL Window-ban, F8-cal, pontosvessző és / nélkül. Command Window Editor-ban a pontosvessző szükséges, a / nem. A Markdown/diff jelöléseket ne futtasd. Ellenőrizd USER_TABLES-ben, nem jött-e már létre az objektum. [Részletes diagnosztika és fiktív példa](../12-hibakereses.md#ora-00900).

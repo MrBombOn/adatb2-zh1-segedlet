@@ -88,3 +88,31 @@ ORA-12541 (NO LISTENER), ORA-12154, ORA-12514: [kapcsolati hibák](01-kornyezet.
 
 ## Dynamic Performance Tables not accessible
 Ha az üzenet Automatic Statistics disabled for this session, és a SELECT USER FROM dual; rendesen eredményt ad, valószínűleg opcionális kliens-statisztikai jogosultság hiányzik. Ez nem önmagában hibás séma vagy sikertelen lekérdezés. OK / Don't show this message again (ha van). Nem kell emiatt szélesebb jogosultságot adni. [Kapcsolatváltás és mentés](01-kornyezet.md#6-új-kapcsolat-sql-fájl-mentése-és-dynamic-performance-tables-figyelmeztetés) · [Elakadtam](lepesek/ELAKADTAM.md#statisztika).
+
+<a name="ora-00900"></a>
+
+## ORA-00900 – invalid SQL statement, CREATE TABLE futtatásakor
+
+A hibakód nem bizonyítja önmagában, hogy a CREATE TABLE szerkezete hibás: az Oracle nem ismerte fel a ténylegesen elküldött utasítást. Először ellenőrizd a futtatási ablakot, a kijelölést és a másolt szöveget.
+
+1. File → New → SQL Window; a saját gyakorlósémában futtasd F8-cal a SELECT USER FROM dual utasítást.
+2. Tiszta SQL Window-ban, kijelölés nélkül, egyetlen teljes CREATE TABLE utasítást próbálj ki, pontosvessző és / nélkül. Példa (új fiktív tábla, nem ZH-megoldás):
+
+```sql
+CREATE TABLE labor_sql_proba (
+    id NUMBER,
+    nev VARCHAR2(100) CONSTRAINT labor_sql_proba_nev_nn NOT NULL
+)
+```
+
+3. Command Window → Editor esetén az SQL utasítás végére pontosvessző kerül: CREATE TABLE ... (...);. A / külön sorban a PL/SQL egységek lezárásához kell, egyszerű CREATE TABLE után ne add hozzá.
+4. Ne másolj Markdown kódkeretet (három backtick), diff jelölést, felsorolást vagy magyarázatot a futtatandó SQL-be. Ne futtass csak egy oszlopdeklarációt vagy a CREATE TABLE utasítás egy részét.
+5. Ellenőrizd, hogy létrejött-e a tábla, külön SQL Window-ban:
+
+```sql
+SELECT table_name FROM user_tables WHERE table_name='LABOR_SQL_PROBA'
+```
+
+Ha megjelenik, sikerült, ne ismételd meg a CREATE-t. Ha ORA-00955 jön, ellenőrizd a már létező objektumot, ne töröld automatikusan. Ha ORA-00900 továbbra is fennáll, ellenőrizd a teljes ténylegesen elküldött utasítást, a kliens ablakát és a kijelölést; a hiba pontos oka ezek nélkül nem állapítható meg. A teszt táblát csak saját eldobható gyakorlósémában hozd létre, és csak akkor töröld, ha biztosan a saját tesztobjektumod.
+
+[Oracle hivatalos hibaleírás](https://docs.oracle.com/error-help/db/ora-00900/).
