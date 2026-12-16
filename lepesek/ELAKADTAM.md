@@ -90,3 +90,5 @@ Ha a pontos üzenet ez és az SQL eredménye megjelenik, opcionális kliens-stat
 
 ## ORA-00900 CREATE TABLE esetén
 Próbáld a teljes utasítást új SQL Window-ban, F8-cal, pontosvessző és / nélkül. Command Window Editor-ban a pontosvessző szükséges, a / nem. A Markdown/diff jelöléseket ne futtasd. Ellenőrizd USER_TABLES-ben, nem jött-e már létre az objektum. [Részletes diagnosztika és fiktív példa](../12-hibakereses.md#ora-00900).
+
+**Ha minden oszlop előtt SQL> prompt jelenik meg:** ne a Dialog konzolba illessz be több soros CREATE TABLE-t. Új Command Window → Editor → teljes kód pontosvesszővel → F8. [Részletes diagnosztika](../12-hibakereses.md#ora-00900).

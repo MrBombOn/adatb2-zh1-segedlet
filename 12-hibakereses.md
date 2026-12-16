@@ -116,3 +116,10 @@ SELECT table_name FROM user_tables WHERE table_name='LABOR_SQL_PROBA'
 Ha megjelenik, sikerült, ne ismételd meg a CREATE-t. Ha ORA-00955 jön, ellenőrizd a már létező objektumot, ne töröld automatikusan. Ha ORA-00900 továbbra is fennáll, ellenőrizd a teljes ténylegesen elküldött utasítást, a kliens ablakát és a kijelölést; a hiba pontos oka ezek nélkül nem állapítható meg. A teszt táblát csak saját eldobható gyakorlósémában hozd létre, és csak akkor töröld, ha biztosan a saját tesztobjektumod.
 
 [Oracle hivatalos hibaleírás](https://docs.oracle.com/error-help/db/ora-00900/).
+
+
+### Árulkodó jel: minden oszlop előtt új SQL> prompt jelenik meg
+
+Ha a konzol `SQL> CREATE TABLE ...`, majd egy-egy oszlopdeklaráció előtt ismét `SQL>` promptot mutat, a kliens valószínűleg több külön utasításként dolgozza fel a bemásolt kódot. A `2`, `3` stb. folytatási sorszámok és az `SQL>` prompt nem a forráskód részei. Nyiss új Command Window-t, válaszd az **Editor** fület (ne a Dialog fület), illeszd be a teljes CREATE TABLE utasítást egyszerre, pontosvesszővel a végén, és nyomj F8-at. A futtatás ezután a Dialog fülre válthat, ez normális. Az előző SELECT-et is pontosvesszővel zárd, ha Command Window-ban használod. Egy SQL Window-ban alternatívaként egyetlen teljes utasítást futtass. Ellenőrizd a USER_TABLES-ben az eredményt; ne ismételd meg a sikeres CREATE-t. A konkrét tördelési ok a szerkesztő megtekintése nélkül nem bizonyított.
+
+[PL/SQL Developer 12 kézikönyv – Command Window](https://www.manualzz.com/doc/31790024/allround-automations-12.0-pl-sql-developer-user-s-guide).
