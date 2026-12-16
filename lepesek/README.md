@@ -2,6 +2,8 @@
 
 [Vissza a feladatszöveg-keresőbe](../README.md) · [Behelyettesítési útmutató](BEHELYETTESITES.md) · [Hibakeresés](../12-hibakereses.md)
 
+**[Közös léptető – gyors vagy magyarázatos út](START.md)** · [Fogalomtár](FOGALMAK.md) · [Elakadtam](ELAKADTAM.md)
+
 ## Használat
 1. Keresd ki a feladat jellemző magyar mondatrészét a főoldalon.
 2. Nyisd meg az adott témakört, vagy az alábbi számozott lépéseket.

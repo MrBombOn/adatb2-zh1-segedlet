@@ -4,6 +4,8 @@
 
 ## START – ne a parancsot keresd, hanem a feladat mondatát!
 
+**[Közös léptető – innen indulj](lepesek/START.md)** · [Kattintható fogalomtár](lepesek/FOGALMAK.md) · [Elakadtam / hibajavítás](lepesek/ELAKADTAM.md). Minden számozott lépésben a gyors kód és eredmény látható, a hosszabb magyarázat lenyitható.
+
 **Új: [Lépésről lépésre – minden fejezethez külön kódok és piros behelyettesítési jelölések](lepesek/README.md)**. [Mit kell a feladat szövegéből kiolvasni?](lepesek/BEHELYETTESITES.md) A lenti keresőből közvetlenül a lépésekre és a teljes szintaxisra is eljutsz.
 
 1. Olvasd el a teljes feladatot; az alábbi táblában Ctrl+F-fel keresd a jellemző magyar kifejezést (pl. „akkor is”, „minden sor mellett”, „kimenő paraméter”, „újrafuttatható”).

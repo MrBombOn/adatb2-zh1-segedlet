@@ -10,3 +10,6 @@
 
 ## Lépésről lépésre kiegészítés
 A 00–13. fejezetekhez külön számozott útmutató készült a `lepesek/` mappában. Ezek előzetes SELECT-eket, külön létrehozó egységeket, teszthívásokat, elvárt eredményeket és hiba esetén teendőket tartalmaznak. A teljes megoldások és variációk megmaradtak. A behelyettesítendő nevek és értékcsoportok külön diff-blokkban jelöltek, amelyet nem szabad futtatni. A piros megjelenítés a GitHub témájától és kódkiemelésétől függ; a szöveges címke szín nélkül is egyértelmű. A külön PL/SQL program egységeket (FUNCTION, PROCEDURE, TYPE BODY, PACKAGE BODY) egyben kell lefordítani; az összetett példák építőelemei külön tesztelhetők, de nem minden belső kódrész önálló utasítás. Oracle-példányon a lépéseket még nem futtattuk le. Az elvárt eredmények a tiszta kutatólabos init adataiból számolt ellenőrzési célok.
+
+## Kétsebességes navigáció
+136 számozott lépés: látható kód, behelyettesítési jelölés, várt eredmény; előző/következő ugrólink, lenyitható magyarázat, fogalomtár és hibakeresési út. A navigáció statikus Markdown, nincs SQL-futtatás vagy automatikus haladásmentés. Az elvárt eredmények továbbra is kézzel ellenőrizendők. A meglévő példák és magyarázatok megmaradtak, csak a megjelenítés és navigáció változott.
