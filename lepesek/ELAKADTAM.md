@@ -97,3 +97,8 @@ Próbáld a teljes utasítást új SQL Window-ban, F8-cal, pontosvessző és / n
 
 ## Table created, majd ORA-00955
 A CREATE sikerült, majd a névütközés jelent meg. Dialogban SELECT * FROM muszer; → Enter, külön DESC muszer; → Enter. Ha a helyes tábla megvan, ne futtasd újra a CREATE-t. SQL Window-ban egyetlen önálló SELECT → F8. Az Editorban maradt régi scriptet ne futtasd újra véletlenül. [Részletes diagnosztika](../12-hibakereses.md#ora-00955) · [Törlés, ha valóban szükséges](TABLATORLES.md) · [Vissza a táblákhoz](02.md).
+
+<a name="ismetelt-ddl"></a>
+
+## Az összes CREATE és ALTER hibát dob, mert már létezik
+ORA-00955 / ORA-02260 / ORA-02275 / ORA-02261 / ORA-02264 együtt gyakran a sikeresen lefutott script ismételt futását jelzi. Ne törölj! Új SQL Window → önálló USER_CONSTRAINTS lekérdezés → F8. Dialogban pontosvessző + Enter, ne F8-cal futtasd újra a régi Editort. [Részletes ellenőrzés és hibakódok](../12-hibakereses.md#ismetelt-ddl).

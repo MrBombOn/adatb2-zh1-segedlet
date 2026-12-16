@@ -156,3 +156,31 @@ FROM user_tab_columns WHERE table_name='MUSZER' ORDER BY column_id
 **Table created**: siker. **0 rows selected**: a lekérdezés sikerült, a tábla üres. **ORA-00955**: a név már foglalt (nem feltétlenül tábla; ellenőrizd USER_OBJECTS-ban). Ha a megfelelő tábla és oszlopok léteznek, térj vissza a következő létrehozandó objektumhoz. A sikeres DDL-t őrizd meg a mentett SQL-forrásban, de ne futtasd újra. A teljes konzolkimenet és a pontos kattintások ismerete nélkül a megismételt futtatás konkrét mechanizmusa nem bizonyított.
 
 [Ha valóban törlést kér a feladat: lépésenkénti DROP/DELETE/TRUNCATE](lepesek/TABLATORLES.md).
+
+<a name="ismetelt-ddl"></a>
+
+## Egyszerre ORA-00955, ORA-02260, ORA-02275, ORA-02261, ORA-02264
+
+Ha egy korábban sikeresen futtatott CREATE/ALTER script ismét lefut, az összes objektumra névütközés vagy meglévő megszorítás hibája jöhet. Ez nem igazolja önmagában a megszorítások helyességét; ellenőrizd a tényleges állapotot. ORA-00955: objektumnév foglalt; ORA-02260: a táblának már van PK-ja; ORA-02275: ilyen FK már létezik; ORA-02261: ilyen egyedi vagy elsődleges kulcs már létezik; ORA-02264: megszorításnév foglalt. Ne törölj és ne futtasd újra automatikusan a scriptet.
+
+**Futtatási csapda:** ha a Dialogban a SELECT végéről lemarad a pontosvessző, az utasítás befejezésére várhat. F8 a Command Window Editor scriptjét ismét futtathatja. Dialog: egy teljes parancs pontosvesszővel, Enter; Editor: teljes script F8; külön SQL Window: önálló SELECT F8. Ellenőrzésre a legbiztosabb egy új SQL Window.
+
+Fiktív kutatólabos példa (a saját táblanevekhez igazítandó):
+
+```sql
+SELECT c.table_name,c.constraint_name,c.constraint_type,cc.column_name,c.status,c.validated
+FROM user_constraints c
+JOIN user_cons_columns cc ON cc.constraint_name=c.constraint_name
+WHERE c.table_name IN ('ALLOMAS','MUSZER','MERES')
+ORDER BY c.table_name,c.constraint_type,c.constraint_name,cc.position
+```
+
+Külön ellenőrizd a feltételeket:
+
+```sql
+SELECT table_name,constraint_name,search_condition
+FROM user_constraints
+WHERE constraint_type='C' AND table_name IN ('ALLOMAS','MUSZER','MERES')
+```
+
+A P/R/U/C darabszám a konkrét követelményekből számítandó. A C típus a NOT NULL és CHECK megszorításokat egyaránt tartalmazza; a PK nem igényel külön NOT NULL megszorítást. ENABLED és VALIDATED állapotot várunk. A darabszám nem igazolja a konkrét oszlopokat vagy a CHECK kifejezéseket. Ha minden helyes, mentsd a forrásfájlt, és lépj tovább. A helyi kliens pontos viselkedése és az adatbázis állapota a konzolkimenetből csak következtethető.
